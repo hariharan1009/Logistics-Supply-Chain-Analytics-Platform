@@ -10,46 +10,37 @@ CREATE OR REPLACE DYNAMIC TABLE DIM_VEHICLE
 TARGET_LAG = '1 minute'
 WAREHOUSE = LOGISTICS_WH
 AS
-
 SELECT
-
     vehicleId,
     vehicleType,
     capacity,
     availabilityStatus
-
 FROM LOGISTICS_CORE.VEHICLE_CORE;
 
 
-
+-- CREATE THE DIM_DRIVER
 CREATE OR REPLACE DYNAMIC TABLE DIM_DRIVER
 TARGET_LAG = '1 minute'
 WAREHOUSE = LOGISTICS_WH
 AS
-
 SELECT
-
     driverId,
     driverName,
     licenseNumber,
     contactNumber
-
 FROM LOGISTICS_CORE.DRIVER_CORE;
 
 
-
+-- CREATE DIM_WAREHOUSE
 CREATE OR REPLACE DYNAMIC TABLE DIM_WAREHOUSE
 TARGET_LAG = '1 minute'
 WAREHOUSE = LOGISTICS_WH
 AS
-
 SELECT
-
     warehouseId,
     warehouseName,
     city,
     storageCapacity
-
 FROM LOGISTICS_CORE.WAREHOUSE_CORE;
 
 
@@ -58,15 +49,10 @@ CREATE OR REPLACE DYNAMIC TABLE DIM_DATE
 TARGET_LAG = '1 minute'
 WAREHOUSE = LOGISTICS_WH
 AS
-
 SELECT DISTINCT
-
     dispatchDate,
     deliveryDate
-
 FROM LOGISTICS_CORE.SHIPMENT_CORE;
-
-
 
 -- STEP 2 : CREATE FACT TABLE
 
@@ -74,9 +60,7 @@ CREATE OR REPLACE DYNAMIC TABLE FACT_SHIPMENT
 TARGET_LAG = '1 minute'
 WAREHOUSE = LOGISTICS_WH
 AS
-
 SELECT
-
     shipmentId,
     sourceLocation,
     destinationLocation,
@@ -86,26 +70,16 @@ SELECT
     vehicleId,
     loadWeight,
     capacity,
-
     CASE
-
         WHEN shipmentStatus = 'Delayed'
         THEN 'ALERT'
-
         ELSE 'NORMAL'
-
     END AS delayedShipmentAlert,
-
-
     CASE
-
         WHEN shipmentStatus = 'Delivered'
         THEN 'READ_ONLY'
-
         ELSE 'EDITABLE'
-
     END AS deliveryEditStatus
-
 FROM LOGISTICS_CORE.SHIPMENT_CORE;
 
 
@@ -114,9 +88,7 @@ CREATE OR REPLACE DYNAMIC TABLE FACT_FUEL_TRANSACTION
 TARGET_LAG = '1 minute'
 WAREHOUSE = LOGISTICS_WH
 AS
-
 SELECT
-
     transactionId,
     vehicleId,
     fuelAmount,
@@ -124,14 +96,10 @@ SELECT
     transactionDate,
 
     CASE
-
         WHEN fuelCost > 0
         THEN 'VALID'
-
         ELSE 'INVALID'
-
     END AS fuelValidationStatus
-
 FROM LOGISTICS_CORE.FUEL_TRANSACTION_CORE;
 
 
