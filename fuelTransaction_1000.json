@@ -1,0 +1,7002 @@
+[
+    {
+        "transactionId": "FT0001",
+        "vehicleId": "VEH0853",
+        "fuelAmount": 35.24,
+        "fuelCost": 7671.39,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0002",
+        "vehicleId": "VEH0967",
+        "fuelAmount": 40.42,
+        "fuelCost": 12599.35,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0003",
+        "vehicleId": "VEH0783",
+        "fuelAmount": 46.79,
+        "fuelCost": 9759.44,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0004",
+        "vehicleId": "VEH0088",
+        "fuelAmount": 292.87,
+        "fuelCost": 18459.22,
+        "transactionDate": "2026-04-07"
+    },
+    {
+        "transactionId": "FT0005",
+        "vehicleId": "VEH0321",
+        "fuelAmount": 269.22,
+        "fuelCost": 14327.23,
+        "transactionDate": "2026-02-02"
+    },
+    {
+        "transactionId": "FT0006",
+        "vehicleId": "VEH0064",
+        "fuelAmount": 277.35,
+        "fuelCost": 9675.49,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0007",
+        "vehicleId": "VEH0626",
+        "fuelAmount": 195.33,
+        "fuelCost": 2717.12,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0008",
+        "vehicleId": "VEH0058",
+        "fuelAmount": 176.59,
+        "fuelCost": 6955.96,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0009",
+        "vehicleId": "VEH0412",
+        "fuelAmount": 46.83,
+        "fuelCost": 15411.32,
+        "transactionDate": "2026-03-01"
+    },
+    {
+        "transactionId": "FT0010",
+        "vehicleId": "VEH0886",
+        "fuelAmount": 187.88,
+        "fuelCost": 13704.89,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0011",
+        "vehicleId": "VEH0465",
+        "fuelAmount": 127.5,
+        "fuelCost": 16210.55,
+        "transactionDate": "2026-06-08"
+    },
+    {
+        "transactionId": "FT0012",
+        "vehicleId": "VEH0635",
+        "fuelAmount": 48.36,
+        "fuelCost": 13542.05,
+        "transactionDate": "2026-06-22"
+    },
+    {
+        "transactionId": "FT0013",
+        "vehicleId": "VEH0802",
+        "fuelAmount": 27.27,
+        "fuelCost": 11068.44,
+        "transactionDate": "2026-05-31"
+    },
+    {
+        "transactionId": "FT0014",
+        "vehicleId": "VEH0198",
+        "fuelAmount": 50.24,
+        "fuelCost": 1727.34,
+        "transactionDate": "2026-01-18"
+    },
+    {
+        "transactionId": "FT0015",
+        "vehicleId": "VEH0608",
+        "fuelAmount": 241.04,
+        "fuelCost": 5081.87,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0016",
+        "vehicleId": "VEH0130",
+        "fuelAmount": 198.46,
+        "fuelCost": 6241.29,
+        "transactionDate": "2026-04-18"
+    },
+    {
+        "transactionId": "FT0017",
+        "vehicleId": "VEH0493",
+        "fuelAmount": 222.89,
+        "fuelCost": 9725.55,
+        "transactionDate": "2026-03-04"
+    },
+    {
+        "transactionId": "FT0018",
+        "vehicleId": "VEH0141",
+        "fuelAmount": 243.17,
+        "fuelCost": 2619.09,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0019",
+        "vehicleId": "VEH0599",
+        "fuelAmount": 142.04,
+        "fuelCost": 19255.22,
+        "transactionDate": "2026-04-02"
+    },
+    {
+        "transactionId": "FT0020",
+        "vehicleId": "VEH0319",
+        "fuelAmount": 183.43,
+        "fuelCost": 11511.16,
+        "transactionDate": "2026-02-07"
+    },
+    {
+        "transactionId": "FT0021",
+        "vehicleId": "VEH0151",
+        "fuelAmount": 151.47,
+        "fuelCost": 12661.6,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0022",
+        "vehicleId": "VEH0378",
+        "fuelAmount": 291.68,
+        "fuelCost": 11077.09,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0023",
+        "vehicleId": "VEH0695",
+        "fuelAmount": 60.49,
+        "fuelCost": 5891.67,
+        "transactionDate": "2026-05-24"
+    },
+    {
+        "transactionId": "FT0024",
+        "vehicleId": "VEH0880",
+        "fuelAmount": 35.29,
+        "fuelCost": 7860.6,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0025",
+        "vehicleId": "VEH0656",
+        "fuelAmount": 274.38,
+        "fuelCost": 16027.38,
+        "transactionDate": "2026-03-29"
+    },
+    {
+        "transactionId": "FT0026",
+        "vehicleId": "VEH0194",
+        "fuelAmount": 207.0,
+        "fuelCost": 14353.46,
+        "transactionDate": "2026-04-30"
+    },
+    {
+        "transactionId": "FT0027",
+        "vehicleId": "VEH0615",
+        "fuelAmount": 213.88,
+        "fuelCost": 17262.16,
+        "transactionDate": "2026-05-25"
+    },
+    {
+        "transactionId": "FT0028",
+        "vehicleId": "VEH0987",
+        "fuelAmount": 113.98,
+        "fuelCost": 7043.18,
+        "transactionDate": "2026-03-26"
+    },
+    {
+        "transactionId": "FT0029",
+        "vehicleId": "VEH0167",
+        "fuelAmount": 49.36,
+        "fuelCost": 17707.95,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0030",
+        "vehicleId": "VEH0508",
+        "fuelAmount": 81.43,
+        "fuelCost": 1568.4,
+        "transactionDate": "2026-02-27"
+    },
+    {
+        "transactionId": "FT0031",
+        "vehicleId": "VEH0710",
+        "fuelAmount": 84.48,
+        "fuelCost": 13042.52,
+        "transactionDate": "2026-03-03"
+    },
+    {
+        "transactionId": "FT0032",
+        "vehicleId": "VEH0493",
+        "fuelAmount": 225.68,
+        "fuelCost": 19122.88,
+        "transactionDate": "2026-03-26"
+    },
+    {
+        "transactionId": "FT0033",
+        "vehicleId": "VEH0827",
+        "fuelAmount": 227.22,
+        "fuelCost": 5298.35,
+        "transactionDate": "2026-02-17"
+    },
+    {
+        "transactionId": "FT0034",
+        "vehicleId": "VEH0846",
+        "fuelAmount": 297.17,
+        "fuelCost": 8212.12,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0035",
+        "vehicleId": "VEH0367",
+        "fuelAmount": 28.4,
+        "fuelCost": 3631.0,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0036",
+        "vehicleId": "VEH0451",
+        "fuelAmount": 74.43,
+        "fuelCost": 12335.2,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0037",
+        "vehicleId": "VEH0045",
+        "fuelAmount": 293.09,
+        "fuelCost": 5183.77,
+        "transactionDate": "2026-03-14"
+    },
+    {
+        "transactionId": "FT0038",
+        "vehicleId": "VEH0179",
+        "fuelAmount": 81.3,
+        "fuelCost": 6346.98,
+        "transactionDate": "2026-02-14"
+    },
+    {
+        "transactionId": "FT0039",
+        "vehicleId": "VEH0348",
+        "fuelAmount": 257.31,
+        "fuelCost": 6050.34,
+        "transactionDate": "2026-02-20"
+    },
+    {
+        "transactionId": "FT0040",
+        "vehicleId": "VEH0023",
+        "fuelAmount": 69.3,
+        "fuelCost": 6343.09,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0041",
+        "vehicleId": "VEH0022",
+        "fuelAmount": 252.8,
+        "fuelCost": 4039.01,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0042",
+        "vehicleId": "VEH0807",
+        "fuelAmount": 267.8,
+        "fuelCost": 7760.09,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0043",
+        "vehicleId": "VEH0313",
+        "fuelAmount": 147.74,
+        "fuelCost": 8338.35,
+        "transactionDate": "2026-04-06"
+    },
+    {
+        "transactionId": "FT0044",
+        "vehicleId": "VEH0677",
+        "fuelAmount": 67.98,
+        "fuelCost": 11248.14,
+        "transactionDate": "2026-06-09"
+    },
+    {
+        "transactionId": "FT0045",
+        "vehicleId": "VEH0903",
+        "fuelAmount": 141.44,
+        "fuelCost": 14652.43,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0046",
+        "vehicleId": "VEH0148",
+        "fuelAmount": 267.16,
+        "fuelCost": 3919.7,
+        "transactionDate": "2026-02-18"
+    },
+    {
+        "transactionId": "FT0047",
+        "vehicleId": "VEH0197",
+        "fuelAmount": 169.12,
+        "fuelCost": 14345.55,
+        "transactionDate": "2026-03-23"
+    },
+    {
+        "transactionId": "FT0048",
+        "vehicleId": "VEH0614",
+        "fuelAmount": 140.27,
+        "fuelCost": 13268.64,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0049",
+        "vehicleId": "VEH0782",
+        "fuelAmount": 192.49,
+        "fuelCost": 4998.39,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0050",
+        "vehicleId": "VEH0302",
+        "fuelAmount": 241.08,
+        "fuelCost": 7562.09,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0051",
+        "vehicleId": "VEH0645",
+        "fuelAmount": 242.77,
+        "fuelCost": 17647.75,
+        "transactionDate": "2026-05-11"
+    },
+    {
+        "transactionId": "FT0052",
+        "vehicleId": "VEH0992",
+        "fuelAmount": 183.54,
+        "fuelCost": 10546.33,
+        "transactionDate": "2026-01-21"
+    },
+    {
+        "transactionId": "FT0053",
+        "vehicleId": "VEH0804",
+        "fuelAmount": 151.79,
+        "fuelCost": 13774.79,
+        "transactionDate": "2026-01-17"
+    },
+    {
+        "transactionId": "FT0054",
+        "vehicleId": "VEH0172",
+        "fuelAmount": 162.41,
+        "fuelCost": 15399.2,
+        "transactionDate": "2026-06-15"
+    },
+    {
+        "transactionId": "FT0055",
+        "vehicleId": "VEH0770",
+        "fuelAmount": 162.56,
+        "fuelCost": 10723.87,
+        "transactionDate": "2026-04-29"
+    },
+    {
+        "transactionId": "FT0056",
+        "vehicleId": "VEH0184",
+        "fuelAmount": 110.11,
+        "fuelCost": 8416.76,
+        "transactionDate": "2026-06-27"
+    },
+    {
+        "transactionId": "FT0057",
+        "vehicleId": "VEH0495",
+        "fuelAmount": 220.38,
+        "fuelCost": 10653.65,
+        "transactionDate": "2026-03-10"
+    },
+    {
+        "transactionId": "FT0058",
+        "vehicleId": "VEH0596",
+        "fuelAmount": 132.26,
+        "fuelCost": 18541.93,
+        "transactionDate": "2026-05-30"
+    },
+    {
+        "transactionId": "FT0059",
+        "vehicleId": "VEH0666",
+        "fuelAmount": 30.25,
+        "fuelCost": 5561.24,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0060",
+        "vehicleId": "VEH0463",
+        "fuelAmount": 261.69,
+        "fuelCost": 8824.15,
+        "transactionDate": "2026-03-20"
+    },
+    {
+        "transactionId": "FT0061",
+        "vehicleId": "VEH0436",
+        "fuelAmount": 268.84,
+        "fuelCost": 12070.35,
+        "transactionDate": "2026-04-06"
+    },
+    {
+        "transactionId": "FT0062",
+        "vehicleId": "VEH0261",
+        "fuelAmount": 174.15,
+        "fuelCost": 3985.11,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0063",
+        "vehicleId": "VEH0303",
+        "fuelAmount": 144.46,
+        "fuelCost": 8004.14,
+        "transactionDate": "2026-05-30"
+    },
+    {
+        "transactionId": "FT0064",
+        "vehicleId": "VEH0043",
+        "fuelAmount": 150.27,
+        "fuelCost": 12990.83,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0065",
+        "vehicleId": "VEH0462",
+        "fuelAmount": 150.91,
+        "fuelCost": 9065.63,
+        "transactionDate": "2026-05-08"
+    },
+    {
+        "transactionId": "FT0066",
+        "vehicleId": "VEH0325",
+        "fuelAmount": 96.45,
+        "fuelCost": 1957.29,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0067",
+        "vehicleId": "VEH0240",
+        "fuelAmount": 94.37,
+        "fuelCost": 2903.94,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0068",
+        "vehicleId": "VEH0302",
+        "fuelAmount": 255.93,
+        "fuelCost": 10986.63,
+        "transactionDate": "2026-06-14"
+    },
+    {
+        "transactionId": "FT0069",
+        "vehicleId": "VEH0081",
+        "fuelAmount": 240.04,
+        "fuelCost": 18642.21,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0070",
+        "vehicleId": "VEH0122",
+        "fuelAmount": 39.98,
+        "fuelCost": 2208.21,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0071",
+        "vehicleId": "VEH0342",
+        "fuelAmount": 75.06,
+        "fuelCost": 7590.96,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0072",
+        "vehicleId": "VEH0764",
+        "fuelAmount": 248.36,
+        "fuelCost": 14145.48,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0073",
+        "vehicleId": "VEH0196",
+        "fuelAmount": 217.58,
+        "fuelCost": 19962.92,
+        "transactionDate": "2026-05-20"
+    },
+    {
+        "transactionId": "FT0074",
+        "vehicleId": "VEH0935",
+        "fuelAmount": 93.12,
+        "fuelCost": 15746.41,
+        "transactionDate": "2026-03-14"
+    },
+    {
+        "transactionId": "FT0075",
+        "vehicleId": "VEH0843",
+        "fuelAmount": 117.06,
+        "fuelCost": 19941.58,
+        "transactionDate": "2026-04-14"
+    },
+    {
+        "transactionId": "FT0076",
+        "vehicleId": "VEH0842",
+        "fuelAmount": 182.39,
+        "fuelCost": 13623.21,
+        "transactionDate": "2026-05-01"
+    },
+    {
+        "transactionId": "FT0077",
+        "vehicleId": "VEH0670",
+        "fuelAmount": 163.54,
+        "fuelCost": 15581.47,
+        "transactionDate": "2026-02-08"
+    },
+    {
+        "transactionId": "FT0078",
+        "vehicleId": "VEH0887",
+        "fuelAmount": 131.3,
+        "fuelCost": 5698.14,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0079",
+        "vehicleId": "VEH0486",
+        "fuelAmount": 85.44,
+        "fuelCost": 12359.57,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT0080",
+        "vehicleId": "VEH0776",
+        "fuelAmount": 151.25,
+        "fuelCost": 16566.36,
+        "transactionDate": "2026-03-29"
+    },
+    {
+        "transactionId": "FT0081",
+        "vehicleId": "VEH0811",
+        "fuelAmount": 44.05,
+        "fuelCost": 17147.33,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0082",
+        "vehicleId": "VEH0789",
+        "fuelAmount": 283.74,
+        "fuelCost": 9227.23,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0083",
+        "vehicleId": "VEH0461",
+        "fuelAmount": 258.82,
+        "fuelCost": 2056.93,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0084",
+        "vehicleId": "VEH0592",
+        "fuelAmount": 264.65,
+        "fuelCost": 7153.08,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0085",
+        "vehicleId": "VEH0512",
+        "fuelAmount": 246.91,
+        "fuelCost": 16934.53,
+        "transactionDate": "2026-03-28"
+    },
+    {
+        "transactionId": "FT0086",
+        "vehicleId": "VEH0231",
+        "fuelAmount": 137.36,
+        "fuelCost": 14186.61,
+        "transactionDate": "2026-04-14"
+    },
+    {
+        "transactionId": "FT0087",
+        "vehicleId": "VEH0782",
+        "fuelAmount": 238.02,
+        "fuelCost": 11445.67,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0088",
+        "vehicleId": "VEH0602",
+        "fuelAmount": 26.51,
+        "fuelCost": 16029.12,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0089",
+        "vehicleId": "VEH0158",
+        "fuelAmount": 293.63,
+        "fuelCost": 19893.76,
+        "transactionDate": "2026-05-26"
+    },
+    {
+        "transactionId": "FT0090",
+        "vehicleId": "VEH0645",
+        "fuelAmount": 243.76,
+        "fuelCost": 18404.42,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0091",
+        "vehicleId": "VEH0888",
+        "fuelAmount": 129.45,
+        "fuelCost": 8554.39,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0092",
+        "vehicleId": "VEH0066",
+        "fuelAmount": 169.66,
+        "fuelCost": 4984.27,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0093",
+        "vehicleId": "VEH0337",
+        "fuelAmount": 179.46,
+        "fuelCost": 9853.4,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0094",
+        "vehicleId": "VEH0096",
+        "fuelAmount": 68.0,
+        "fuelCost": 13985.38,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0095",
+        "vehicleId": "VEH0033",
+        "fuelAmount": 251.41,
+        "fuelCost": 12662.23,
+        "transactionDate": "2026-01-07"
+    },
+    {
+        "transactionId": "FT0096",
+        "vehicleId": "VEH0192",
+        "fuelAmount": 75.72,
+        "fuelCost": 18359.89,
+        "transactionDate": "2026-04-09"
+    },
+    {
+        "transactionId": "FT0097",
+        "vehicleId": "VEH0291",
+        "fuelAmount": 77.65,
+        "fuelCost": 6885.45,
+        "transactionDate": "2026-05-15"
+    },
+    {
+        "transactionId": "FT0098",
+        "vehicleId": "VEH0072",
+        "fuelAmount": 147.31,
+        "fuelCost": 8320.07,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0099",
+        "vehicleId": "VEH0176",
+        "fuelAmount": 111.5,
+        "fuelCost": 18331.53,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0100",
+        "vehicleId": "VEH0161",
+        "fuelAmount": 297.09,
+        "fuelCost": 3889.05,
+        "transactionDate": "2026-04-18"
+    },
+    {
+        "transactionId": "FT0101",
+        "vehicleId": "VEH0490",
+        "fuelAmount": 228.08,
+        "fuelCost": 8696.37,
+        "transactionDate": "2026-02-22"
+    },
+    {
+        "transactionId": "FT0102",
+        "vehicleId": "VEH0134",
+        "fuelAmount": 263.73,
+        "fuelCost": 7230.51,
+        "transactionDate": "2026-06-20"
+    },
+    {
+        "transactionId": "FT0103",
+        "vehicleId": "VEH0487",
+        "fuelAmount": 64.46,
+        "fuelCost": 12139.19,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0104",
+        "vehicleId": "VEH0602",
+        "fuelAmount": 76.83,
+        "fuelCost": 14760.28,
+        "transactionDate": "2026-04-28"
+    },
+    {
+        "transactionId": "FT0105",
+        "vehicleId": "VEH0283",
+        "fuelAmount": 76.48,
+        "fuelCost": 19835.07,
+        "transactionDate": "2026-04-25"
+    },
+    {
+        "transactionId": "FT0106",
+        "vehicleId": "VEH0066",
+        "fuelAmount": 250.88,
+        "fuelCost": 12689.7,
+        "transactionDate": "2026-03-05"
+    },
+    {
+        "transactionId": "FT0107",
+        "vehicleId": "VEH0539",
+        "fuelAmount": 112.09,
+        "fuelCost": 12030.74,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0108",
+        "vehicleId": "VEH0472",
+        "fuelAmount": 149.55,
+        "fuelCost": 2223.07,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0109",
+        "vehicleId": "VEH0295",
+        "fuelAmount": 200.96,
+        "fuelCost": 18499.57,
+        "transactionDate": "2026-03-30"
+    },
+    {
+        "transactionId": "FT0110",
+        "vehicleId": "VEH0718",
+        "fuelAmount": 255.94,
+        "fuelCost": 16158.42,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0111",
+        "vehicleId": "VEH0628",
+        "fuelAmount": 250.56,
+        "fuelCost": 17222.11,
+        "transactionDate": "2026-04-17"
+    },
+    {
+        "transactionId": "FT0112",
+        "vehicleId": "VEH0256",
+        "fuelAmount": 70.28,
+        "fuelCost": 12928.13,
+        "transactionDate": "2026-04-21"
+    },
+    {
+        "transactionId": "FT0113",
+        "vehicleId": "VEH0469",
+        "fuelAmount": 127.71,
+        "fuelCost": 13692.98,
+        "transactionDate": "2026-06-28"
+    },
+    {
+        "transactionId": "FT0114",
+        "vehicleId": "VEH0583",
+        "fuelAmount": 46.75,
+        "fuelCost": 14424.93,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0115",
+        "vehicleId": "VEH0246",
+        "fuelAmount": 267.95,
+        "fuelCost": 4421.75,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0116",
+        "vehicleId": "VEH0551",
+        "fuelAmount": 101.73,
+        "fuelCost": 18451.48,
+        "transactionDate": "2026-06-28"
+    },
+    {
+        "transactionId": "FT0117",
+        "vehicleId": "VEH0744",
+        "fuelAmount": 222.27,
+        "fuelCost": 5519.22,
+        "transactionDate": "2026-05-07"
+    },
+    {
+        "transactionId": "FT0118",
+        "vehicleId": "VEH0422",
+        "fuelAmount": 297.87,
+        "fuelCost": 11727.24,
+        "transactionDate": "2026-04-05"
+    },
+    {
+        "transactionId": "FT0119",
+        "vehicleId": "VEH0079",
+        "fuelAmount": 231.51,
+        "fuelCost": 10831.3,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0120",
+        "vehicleId": "VEH0420",
+        "fuelAmount": 146.26,
+        "fuelCost": 6176.18,
+        "transactionDate": "2026-05-10"
+    },
+    {
+        "transactionId": "FT0121",
+        "vehicleId": "VEH0046",
+        "fuelAmount": 149.41,
+        "fuelCost": 2854.12,
+        "transactionDate": "2026-06-27"
+    },
+    {
+        "transactionId": "FT0122",
+        "vehicleId": "VEH0692",
+        "fuelAmount": 229.93,
+        "fuelCost": 8551.38,
+        "transactionDate": "2026-04-13"
+    },
+    {
+        "transactionId": "FT0123",
+        "vehicleId": "VEH0877",
+        "fuelAmount": 74.43,
+        "fuelCost": 2198.83,
+        "transactionDate": "2026-03-06"
+    },
+    {
+        "transactionId": "FT0124",
+        "vehicleId": "VEH0118",
+        "fuelAmount": 218.55,
+        "fuelCost": 4024.89,
+        "transactionDate": "2026-06-21"
+    },
+    {
+        "transactionId": "FT0125",
+        "vehicleId": "VEH0767",
+        "fuelAmount": 149.99,
+        "fuelCost": 10035.1,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0126",
+        "vehicleId": "VEH0562",
+        "fuelAmount": 203.97,
+        "fuelCost": 14701.26,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0127",
+        "vehicleId": "VEH0144",
+        "fuelAmount": 151.82,
+        "fuelCost": 6664.12,
+        "transactionDate": "2026-02-11"
+    },
+    {
+        "transactionId": "FT0128",
+        "vehicleId": "VEH0175",
+        "fuelAmount": 254.78,
+        "fuelCost": 12729.29,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0129",
+        "vehicleId": "VEH0302",
+        "fuelAmount": 54.76,
+        "fuelCost": 15216.76,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0130",
+        "vehicleId": "VEH0080",
+        "fuelAmount": 207.99,
+        "fuelCost": 1707.4,
+        "transactionDate": "2026-03-11"
+    },
+    {
+        "transactionId": "FT0131",
+        "vehicleId": "VEH0158",
+        "fuelAmount": 143.38,
+        "fuelCost": 4791.89,
+        "transactionDate": "2026-01-09"
+    },
+    {
+        "transactionId": "FT0132",
+        "vehicleId": "VEH0915",
+        "fuelAmount": 209.01,
+        "fuelCost": 5499.08,
+        "transactionDate": "2026-06-28"
+    },
+    {
+        "transactionId": "FT0133",
+        "vehicleId": "VEH0049",
+        "fuelAmount": 254.22,
+        "fuelCost": 16512.97,
+        "transactionDate": "2026-06-14"
+    },
+    {
+        "transactionId": "FT0134",
+        "vehicleId": "VEH0679",
+        "fuelAmount": 220.59,
+        "fuelCost": 18094.68,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0135",
+        "vehicleId": "VEH0707",
+        "fuelAmount": 106.33,
+        "fuelCost": 2469.68,
+        "transactionDate": "2026-01-02"
+    },
+    {
+        "transactionId": "FT0136",
+        "vehicleId": "VEH0050",
+        "fuelAmount": 236.27,
+        "fuelCost": 15691.61,
+        "transactionDate": "2026-03-05"
+    },
+    {
+        "transactionId": "FT0137",
+        "vehicleId": "VEH0384",
+        "fuelAmount": 274.45,
+        "fuelCost": 5199.74,
+        "transactionDate": "2026-01-05"
+    },
+    {
+        "transactionId": "FT0138",
+        "vehicleId": "VEH0432",
+        "fuelAmount": 27.82,
+        "fuelCost": 1769.36,
+        "transactionDate": "2026-02-19"
+    },
+    {
+        "transactionId": "FT0139",
+        "vehicleId": "VEH0697",
+        "fuelAmount": 207.31,
+        "fuelCost": 5580.51,
+        "transactionDate": "2026-01-25"
+    },
+    {
+        "transactionId": "FT0140",
+        "vehicleId": "VEH0817",
+        "fuelAmount": 253.91,
+        "fuelCost": 13786.01,
+        "transactionDate": "2026-02-12"
+    },
+    {
+        "transactionId": "FT0141",
+        "vehicleId": "VEH0046",
+        "fuelAmount": 136.39,
+        "fuelCost": 3492.15,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0142",
+        "vehicleId": "VEH0331",
+        "fuelAmount": 177.38,
+        "fuelCost": 5006.63,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0143",
+        "vehicleId": "VEH0957",
+        "fuelAmount": 171.68,
+        "fuelCost": 18870.08,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0144",
+        "vehicleId": "VEH0238",
+        "fuelAmount": 79.86,
+        "fuelCost": 8096.66,
+        "transactionDate": "2026-02-14"
+    },
+    {
+        "transactionId": "FT0145",
+        "vehicleId": "VEH0016",
+        "fuelAmount": 132.6,
+        "fuelCost": 7350.44,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0146",
+        "vehicleId": "VEH0218",
+        "fuelAmount": 148.46,
+        "fuelCost": 2721.3,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0147",
+        "vehicleId": "VEH0666",
+        "fuelAmount": 194.69,
+        "fuelCost": 2312.87,
+        "transactionDate": "2026-02-25"
+    },
+    {
+        "transactionId": "FT0148",
+        "vehicleId": "VEH0421",
+        "fuelAmount": 104.43,
+        "fuelCost": 12579.08,
+        "transactionDate": "2026-01-27"
+    },
+    {
+        "transactionId": "FT0149",
+        "vehicleId": "VEH0730",
+        "fuelAmount": 170.13,
+        "fuelCost": 19824.83,
+        "transactionDate": "2026-05-26"
+    },
+    {
+        "transactionId": "FT0150",
+        "vehicleId": "VEH0176",
+        "fuelAmount": 90.54,
+        "fuelCost": 3252.77,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0151",
+        "vehicleId": "VEH0647",
+        "fuelAmount": 214.97,
+        "fuelCost": 14041.16,
+        "transactionDate": "2026-06-27"
+    },
+    {
+        "transactionId": "FT0152",
+        "vehicleId": "VEH0137",
+        "fuelAmount": 112.97,
+        "fuelCost": 13254.04,
+        "transactionDate": "2026-06-26"
+    },
+    {
+        "transactionId": "FT0153",
+        "vehicleId": "VEH0326",
+        "fuelAmount": 293.85,
+        "fuelCost": 13827.86,
+        "transactionDate": "2026-01-18"
+    },
+    {
+        "transactionId": "FT0154",
+        "vehicleId": "VEH0344",
+        "fuelAmount": 24.94,
+        "fuelCost": 18373.91,
+        "transactionDate": "2026-04-25"
+    },
+    {
+        "transactionId": "FT0155",
+        "vehicleId": "VEH0392",
+        "fuelAmount": 163.09,
+        "fuelCost": 15223.56,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0156",
+        "vehicleId": "VEH0602",
+        "fuelAmount": 217.3,
+        "fuelCost": 1745.9,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0157",
+        "vehicleId": "VEH0632",
+        "fuelAmount": 232.5,
+        "fuelCost": 3795.04,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0158",
+        "vehicleId": "VEH0756",
+        "fuelAmount": 139.98,
+        "fuelCost": 6005.6,
+        "transactionDate": "2026-01-21"
+    },
+    {
+        "transactionId": "FT0159",
+        "vehicleId": "VEH0062",
+        "fuelAmount": 58.52,
+        "fuelCost": 10726.44,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0160",
+        "vehicleId": "VEH0156",
+        "fuelAmount": 125.21,
+        "fuelCost": 13377.72,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0161",
+        "vehicleId": "VEH0946",
+        "fuelAmount": 223.09,
+        "fuelCost": 19788.2,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0162",
+        "vehicleId": "VEH0757",
+        "fuelAmount": 265.65,
+        "fuelCost": 3983.94,
+        "transactionDate": "2026-03-23"
+    },
+    {
+        "transactionId": "FT0163",
+        "vehicleId": "VEH0660",
+        "fuelAmount": 240.35,
+        "fuelCost": 2232.74,
+        "transactionDate": "2026-04-17"
+    },
+    {
+        "transactionId": "FT0164",
+        "vehicleId": "VEH0664",
+        "fuelAmount": 247.56,
+        "fuelCost": 15385.19,
+        "transactionDate": "2026-02-28"
+    },
+    {
+        "transactionId": "FT0165",
+        "vehicleId": "VEH0868",
+        "fuelAmount": 225.2,
+        "fuelCost": 7840.48,
+        "transactionDate": "2026-02-22"
+    },
+    {
+        "transactionId": "FT0166",
+        "vehicleId": "VEH0553",
+        "fuelAmount": 35.14,
+        "fuelCost": 18477.05,
+        "transactionDate": "2026-03-05"
+    },
+    {
+        "transactionId": "FT0167",
+        "vehicleId": "VEH0821",
+        "fuelAmount": 212.46,
+        "fuelCost": 14810.79,
+        "transactionDate": "2026-06-05"
+    },
+    {
+        "transactionId": "FT0168",
+        "vehicleId": "VEH0894",
+        "fuelAmount": 126.82,
+        "fuelCost": 7450.28,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0169",
+        "vehicleId": "VEH0645",
+        "fuelAmount": 21.69,
+        "fuelCost": 17592.53,
+        "transactionDate": "2026-01-18"
+    },
+    {
+        "transactionId": "FT0170",
+        "vehicleId": "VEH0977",
+        "fuelAmount": 73.89,
+        "fuelCost": 13235.79,
+        "transactionDate": "2026-02-06"
+    },
+    {
+        "transactionId": "FT0171",
+        "vehicleId": "VEH0961",
+        "fuelAmount": 77.18,
+        "fuelCost": 3197.55,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0172",
+        "vehicleId": "VEH0563",
+        "fuelAmount": 252.74,
+        "fuelCost": 18738.53,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0173",
+        "vehicleId": "VEH0520",
+        "fuelAmount": 41.89,
+        "fuelCost": 14912.3,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0174",
+        "vehicleId": "VEH0169",
+        "fuelAmount": 222.07,
+        "fuelCost": 6031.11,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0175",
+        "vehicleId": "VEH0621",
+        "fuelAmount": 89.71,
+        "fuelCost": 6779.03,
+        "transactionDate": "2026-04-25"
+    },
+    {
+        "transactionId": "FT0176",
+        "vehicleId": "VEH0991",
+        "fuelAmount": 197.97,
+        "fuelCost": 6529.42,
+        "transactionDate": "2026-05-04"
+    },
+    {
+        "transactionId": "FT0177",
+        "vehicleId": "VEH0082",
+        "fuelAmount": 286.28,
+        "fuelCost": 8152.27,
+        "transactionDate": "2026-04-07"
+    },
+    {
+        "transactionId": "FT0178",
+        "vehicleId": "VEH0172",
+        "fuelAmount": 151.8,
+        "fuelCost": 9319.9,
+        "transactionDate": "2026-06-06"
+    },
+    {
+        "transactionId": "FT0179",
+        "vehicleId": "VEH0753",
+        "fuelAmount": 141.36,
+        "fuelCost": 4383.75,
+        "transactionDate": "2026-05-04"
+    },
+    {
+        "transactionId": "FT0180",
+        "vehicleId": "VEH0021",
+        "fuelAmount": 233.34,
+        "fuelCost": 9406.85,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0181",
+        "vehicleId": "VEH0778",
+        "fuelAmount": 273.81,
+        "fuelCost": 7054.28,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0182",
+        "vehicleId": "VEH0157",
+        "fuelAmount": 174.8,
+        "fuelCost": 4750.44,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0183",
+        "vehicleId": "VEH0475",
+        "fuelAmount": 105.64,
+        "fuelCost": 6739.68,
+        "transactionDate": "2026-05-24"
+    },
+    {
+        "transactionId": "FT0184",
+        "vehicleId": "VEH0621",
+        "fuelAmount": 154.64,
+        "fuelCost": 7664.83,
+        "transactionDate": "2026-05-01"
+    },
+    {
+        "transactionId": "FT0185",
+        "vehicleId": "VEH0201",
+        "fuelAmount": 63.32,
+        "fuelCost": 5008.08,
+        "transactionDate": "2026-01-04"
+    },
+    {
+        "transactionId": "FT0186",
+        "vehicleId": "VEH0883",
+        "fuelAmount": 160.2,
+        "fuelCost": 14918.89,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0187",
+        "vehicleId": "VEH0415",
+        "fuelAmount": 279.19,
+        "fuelCost": 18895.27,
+        "transactionDate": "2026-04-06"
+    },
+    {
+        "transactionId": "FT0188",
+        "vehicleId": "VEH0394",
+        "fuelAmount": 157.07,
+        "fuelCost": 13359.4,
+        "transactionDate": "2026-05-31"
+    },
+    {
+        "transactionId": "FT0189",
+        "vehicleId": "VEH0073",
+        "fuelAmount": 134.46,
+        "fuelCost": 2218.3,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0190",
+        "vehicleId": "VEH0395",
+        "fuelAmount": 281.0,
+        "fuelCost": 4503.7,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0191",
+        "vehicleId": "VEH0981",
+        "fuelAmount": 91.47,
+        "fuelCost": 18392.09,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0192",
+        "vehicleId": "VEH0522",
+        "fuelAmount": 218.56,
+        "fuelCost": 13247.13,
+        "transactionDate": "2026-04-05"
+    },
+    {
+        "transactionId": "FT0193",
+        "vehicleId": "VEH0714",
+        "fuelAmount": 36.16,
+        "fuelCost": 8628.66,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0194",
+        "vehicleId": "VEH0754",
+        "fuelAmount": 89.1,
+        "fuelCost": 10337.92,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0195",
+        "vehicleId": "VEH0647",
+        "fuelAmount": 217.84,
+        "fuelCost": 2022.74,
+        "transactionDate": "2026-06-20"
+    },
+    {
+        "transactionId": "FT0196",
+        "vehicleId": "VEH0661",
+        "fuelAmount": 61.41,
+        "fuelCost": 12700.56,
+        "transactionDate": "2026-06-24"
+    },
+    {
+        "transactionId": "FT0197",
+        "vehicleId": "VEH0151",
+        "fuelAmount": 91.2,
+        "fuelCost": 12639.76,
+        "transactionDate": "2026-06-19"
+    },
+    {
+        "transactionId": "FT0198",
+        "vehicleId": "VEH0862",
+        "fuelAmount": 65.2,
+        "fuelCost": 3659.52,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0199",
+        "vehicleId": "VEH0660",
+        "fuelAmount": 219.25,
+        "fuelCost": 8610.43,
+        "transactionDate": "2026-06-30"
+    },
+    {
+        "transactionId": "FT0200",
+        "vehicleId": "VEH0601",
+        "fuelAmount": 292.76,
+        "fuelCost": 2986.44,
+        "transactionDate": "2026-02-18"
+    },
+    {
+        "transactionId": "FT0201",
+        "vehicleId": "VEH0898",
+        "fuelAmount": 138.42,
+        "fuelCost": 16850.37,
+        "transactionDate": "2026-03-06"
+    },
+    {
+        "transactionId": "FT0202",
+        "vehicleId": "VEH0709",
+        "fuelAmount": 104.62,
+        "fuelCost": 19402.14,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0203",
+        "vehicleId": "VEH0908",
+        "fuelAmount": 127.18,
+        "fuelCost": 7197.61,
+        "transactionDate": "2026-04-16"
+    },
+    {
+        "transactionId": "FT0204",
+        "vehicleId": "VEH0771",
+        "fuelAmount": 265.39,
+        "fuelCost": 14961.56,
+        "transactionDate": "2026-01-23"
+    },
+    {
+        "transactionId": "FT0205",
+        "vehicleId": "VEH0112",
+        "fuelAmount": 198.13,
+        "fuelCost": 15868.79,
+        "transactionDate": "2026-03-30"
+    },
+    {
+        "transactionId": "FT0206",
+        "vehicleId": "VEH0834",
+        "fuelAmount": 59.96,
+        "fuelCost": 15351.51,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0207",
+        "vehicleId": "VEH0716",
+        "fuelAmount": 106.27,
+        "fuelCost": 19759.97,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0208",
+        "vehicleId": "VEH0002",
+        "fuelAmount": 47.12,
+        "fuelCost": 15814.26,
+        "transactionDate": "2026-04-17"
+    },
+    {
+        "transactionId": "FT0209",
+        "vehicleId": "VEH0538",
+        "fuelAmount": 136.72,
+        "fuelCost": 6834.29,
+        "transactionDate": "2026-04-21"
+    },
+    {
+        "transactionId": "FT0210",
+        "vehicleId": "VEH0175",
+        "fuelAmount": 69.39,
+        "fuelCost": 4948.4,
+        "transactionDate": "2026-02-04"
+    },
+    {
+        "transactionId": "FT0211",
+        "vehicleId": "VEH0203",
+        "fuelAmount": 156.21,
+        "fuelCost": 10798.35,
+        "transactionDate": "2026-01-29"
+    },
+    {
+        "transactionId": "FT0212",
+        "vehicleId": "VEH0462",
+        "fuelAmount": 178.79,
+        "fuelCost": 5432.61,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0213",
+        "vehicleId": "VEH0061",
+        "fuelAmount": 229.98,
+        "fuelCost": 16469.8,
+        "transactionDate": "2026-02-19"
+    },
+    {
+        "transactionId": "FT0214",
+        "vehicleId": "VEH0266",
+        "fuelAmount": 295.23,
+        "fuelCost": 17624.89,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0215",
+        "vehicleId": "VEH0642",
+        "fuelAmount": 275.63,
+        "fuelCost": 3520.12,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0216",
+        "vehicleId": "VEH0171",
+        "fuelAmount": 42.35,
+        "fuelCost": 3085.58,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0217",
+        "vehicleId": "VEH0284",
+        "fuelAmount": 37.99,
+        "fuelCost": 2048.83,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0218",
+        "vehicleId": "VEH0490",
+        "fuelAmount": 155.85,
+        "fuelCost": 15569.87,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0219",
+        "vehicleId": "VEH0063",
+        "fuelAmount": 94.5,
+        "fuelCost": 19171.45,
+        "transactionDate": "2026-06-20"
+    },
+    {
+        "transactionId": "FT0220",
+        "vehicleId": "VEH0597",
+        "fuelAmount": 240.98,
+        "fuelCost": 2274.4,
+        "transactionDate": "2026-02-24"
+    },
+    {
+        "transactionId": "FT0221",
+        "vehicleId": "VEH0535",
+        "fuelAmount": 241.7,
+        "fuelCost": 8449.82,
+        "transactionDate": "2026-05-14"
+    },
+    {
+        "transactionId": "FT0222",
+        "vehicleId": "VEH0986",
+        "fuelAmount": 233.18,
+        "fuelCost": 18744.38,
+        "transactionDate": "2026-05-02"
+    },
+    {
+        "transactionId": "FT0223",
+        "vehicleId": "VEH0776",
+        "fuelAmount": 114.37,
+        "fuelCost": 9444.89,
+        "transactionDate": "2026-04-05"
+    },
+    {
+        "transactionId": "FT0224",
+        "vehicleId": "VEH0699",
+        "fuelAmount": 269.24,
+        "fuelCost": 19989.74,
+        "transactionDate": "2026-03-03"
+    },
+    {
+        "transactionId": "FT0225",
+        "vehicleId": "VEH0964",
+        "fuelAmount": 121.14,
+        "fuelCost": 8871.72,
+        "transactionDate": "2026-06-06"
+    },
+    {
+        "transactionId": "FT0226",
+        "vehicleId": "VEH0059",
+        "fuelAmount": 293.09,
+        "fuelCost": 17651.93,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0227",
+        "vehicleId": "VEH0004",
+        "fuelAmount": 147.94,
+        "fuelCost": 14418.7,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0228",
+        "vehicleId": "VEH0027",
+        "fuelAmount": 188.53,
+        "fuelCost": 17576.6,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0229",
+        "vehicleId": "VEH0974",
+        "fuelAmount": 215.79,
+        "fuelCost": 16578.46,
+        "transactionDate": "2026-04-05"
+    },
+    {
+        "transactionId": "FT0230",
+        "vehicleId": "VEH0463",
+        "fuelAmount": 193.14,
+        "fuelCost": 13689.21,
+        "transactionDate": "2026-05-02"
+    },
+    {
+        "transactionId": "FT0231",
+        "vehicleId": "VEH0528",
+        "fuelAmount": 135.68,
+        "fuelCost": 4976.8,
+        "transactionDate": "2026-06-13"
+    },
+    {
+        "transactionId": "FT0232",
+        "vehicleId": "VEH0981",
+        "fuelAmount": 283.74,
+        "fuelCost": 7460.4,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0233",
+        "vehicleId": "VEH0369",
+        "fuelAmount": 264.56,
+        "fuelCost": 19437.56,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0234",
+        "vehicleId": "VEH0695",
+        "fuelAmount": 144.41,
+        "fuelCost": 12725.12,
+        "transactionDate": "2026-04-13"
+    },
+    {
+        "transactionId": "FT0235",
+        "vehicleId": "VEH0757",
+        "fuelAmount": 191.53,
+        "fuelCost": 3005.33,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0236",
+        "vehicleId": "VEH0962",
+        "fuelAmount": 280.82,
+        "fuelCost": 18720.62,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0237",
+        "vehicleId": "VEH0878",
+        "fuelAmount": 215.86,
+        "fuelCost": 3358.43,
+        "transactionDate": "2026-04-09"
+    },
+    {
+        "transactionId": "FT0238",
+        "vehicleId": "VEH0301",
+        "fuelAmount": 190.01,
+        "fuelCost": 14670.93,
+        "transactionDate": "2026-05-14"
+    },
+    {
+        "transactionId": "FT0239",
+        "vehicleId": "VEH0898",
+        "fuelAmount": 180.13,
+        "fuelCost": 17350.85,
+        "transactionDate": "2026-05-10"
+    },
+    {
+        "transactionId": "FT0240",
+        "vehicleId": "VEH0033",
+        "fuelAmount": 55.8,
+        "fuelCost": 16241.18,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0241",
+        "vehicleId": "VEH0853",
+        "fuelAmount": 208.46,
+        "fuelCost": 11651.81,
+        "transactionDate": "2026-04-30"
+    },
+    {
+        "transactionId": "FT0242",
+        "vehicleId": "VEH0173",
+        "fuelAmount": 270.99,
+        "fuelCost": 19168.45,
+        "transactionDate": "2026-05-04"
+    },
+    {
+        "transactionId": "FT0243",
+        "vehicleId": "VEH0679",
+        "fuelAmount": 171.39,
+        "fuelCost": 6002.09,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0244",
+        "vehicleId": "VEH0772",
+        "fuelAmount": 284.38,
+        "fuelCost": 14448.32,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0245",
+        "vehicleId": "VEH0446",
+        "fuelAmount": 298.14,
+        "fuelCost": 2040.6,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0246",
+        "vehicleId": "VEH0925",
+        "fuelAmount": 127.38,
+        "fuelCost": 6686.62,
+        "transactionDate": "2026-03-07"
+    },
+    {
+        "transactionId": "FT0247",
+        "vehicleId": "VEH0682",
+        "fuelAmount": 153.36,
+        "fuelCost": 18103.95,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0248",
+        "vehicleId": "VEH0682",
+        "fuelAmount": 58.01,
+        "fuelCost": 11389.05,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0249",
+        "vehicleId": "VEH0093",
+        "fuelAmount": 242.75,
+        "fuelCost": 7656.82,
+        "transactionDate": "2026-02-27"
+    },
+    {
+        "transactionId": "FT0250",
+        "vehicleId": "VEH0955",
+        "fuelAmount": 181.27,
+        "fuelCost": 18591.18,
+        "transactionDate": "2026-01-17"
+    },
+    {
+        "transactionId": "FT0251",
+        "vehicleId": "VEH0660",
+        "fuelAmount": 116.1,
+        "fuelCost": 18338.09,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0252",
+        "vehicleId": "VEH0670",
+        "fuelAmount": 199.79,
+        "fuelCost": 11895.15,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0253",
+        "vehicleId": "VEH0828",
+        "fuelAmount": 85.34,
+        "fuelCost": 6293.24,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0254",
+        "vehicleId": "VEH0090",
+        "fuelAmount": 51.19,
+        "fuelCost": 7794.4,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0255",
+        "vehicleId": "VEH0960",
+        "fuelAmount": 72.68,
+        "fuelCost": 18927.14,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0256",
+        "vehicleId": "VEH0377",
+        "fuelAmount": 55.68,
+        "fuelCost": 7297.39,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0257",
+        "vehicleId": "VEH0591",
+        "fuelAmount": 226.34,
+        "fuelCost": 7249.78,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0258",
+        "vehicleId": "VEH0549",
+        "fuelAmount": 73.16,
+        "fuelCost": 8680.69,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0259",
+        "vehicleId": "VEH0328",
+        "fuelAmount": 235.96,
+        "fuelCost": 16254.09,
+        "transactionDate": "2026-02-02"
+    },
+    {
+        "transactionId": "FT0260",
+        "vehicleId": "VEH0533",
+        "fuelAmount": 205.85,
+        "fuelCost": 12429.36,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0261",
+        "vehicleId": "VEH0405",
+        "fuelAmount": 22.57,
+        "fuelCost": 17268.7,
+        "transactionDate": "2026-03-22"
+    },
+    {
+        "transactionId": "FT0262",
+        "vehicleId": "VEH0149",
+        "fuelAmount": 248.52,
+        "fuelCost": 6991.24,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0263",
+        "vehicleId": "VEH0512",
+        "fuelAmount": 210.39,
+        "fuelCost": 4227.37,
+        "transactionDate": "2026-03-14"
+    },
+    {
+        "transactionId": "FT0264",
+        "vehicleId": "VEH0150",
+        "fuelAmount": 229.18,
+        "fuelCost": 17208.86,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0265",
+        "vehicleId": "VEH0036",
+        "fuelAmount": 187.69,
+        "fuelCost": 7214.49,
+        "transactionDate": "2026-06-26"
+    },
+    {
+        "transactionId": "FT0266",
+        "vehicleId": "VEH0127",
+        "fuelAmount": 96.57,
+        "fuelCost": 17181.88,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0267",
+        "vehicleId": "VEH0490",
+        "fuelAmount": 196.7,
+        "fuelCost": 5490.54,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0268",
+        "vehicleId": "VEH0722",
+        "fuelAmount": 290.62,
+        "fuelCost": 2588.03,
+        "transactionDate": "2026-03-27"
+    },
+    {
+        "transactionId": "FT0269",
+        "vehicleId": "VEH0157",
+        "fuelAmount": 251.81,
+        "fuelCost": 5396.34,
+        "transactionDate": "2026-02-27"
+    },
+    {
+        "transactionId": "FT0270",
+        "vehicleId": "VEH0718",
+        "fuelAmount": 226.0,
+        "fuelCost": 18578.42,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0271",
+        "vehicleId": "VEH0878",
+        "fuelAmount": 156.5,
+        "fuelCost": 8748.45,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0272",
+        "vehicleId": "VEH0935",
+        "fuelAmount": 257.59,
+        "fuelCost": 19834.67,
+        "transactionDate": "2026-05-21"
+    },
+    {
+        "transactionId": "FT0273",
+        "vehicleId": "VEH0402",
+        "fuelAmount": 114.47,
+        "fuelCost": 14041.13,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0274",
+        "vehicleId": "VEH0776",
+        "fuelAmount": 129.58,
+        "fuelCost": 2828.73,
+        "transactionDate": "2026-03-14"
+    },
+    {
+        "transactionId": "FT0275",
+        "vehicleId": "VEH0290",
+        "fuelAmount": 214.99,
+        "fuelCost": 5109.21,
+        "transactionDate": "2026-05-21"
+    },
+    {
+        "transactionId": "FT0276",
+        "vehicleId": "VEH0404",
+        "fuelAmount": 47.25,
+        "fuelCost": 7483.24,
+        "transactionDate": "2026-05-29"
+    },
+    {
+        "transactionId": "FT0277",
+        "vehicleId": "VEH0887",
+        "fuelAmount": 245.42,
+        "fuelCost": 17221.48,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0278",
+        "vehicleId": "VEH0469",
+        "fuelAmount": 203.3,
+        "fuelCost": 12177.41,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0279",
+        "vehicleId": "VEH0713",
+        "fuelAmount": 155.08,
+        "fuelCost": 18098.53,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0280",
+        "vehicleId": "VEH0224",
+        "fuelAmount": 245.22,
+        "fuelCost": 5119.62,
+        "transactionDate": "2026-06-16"
+    },
+    {
+        "transactionId": "FT0281",
+        "vehicleId": "VEH0010",
+        "fuelAmount": 121.42,
+        "fuelCost": 17338.61,
+        "transactionDate": "2026-01-27"
+    },
+    {
+        "transactionId": "FT0282",
+        "vehicleId": "VEH0695",
+        "fuelAmount": 239.94,
+        "fuelCost": 17380.97,
+        "transactionDate": "2026-04-07"
+    },
+    {
+        "transactionId": "FT0283",
+        "vehicleId": "VEH0974",
+        "fuelAmount": 295.16,
+        "fuelCost": 14069.74,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0284",
+        "vehicleId": "VEH0949",
+        "fuelAmount": 35.77,
+        "fuelCost": 8078.3,
+        "transactionDate": "2026-05-02"
+    },
+    {
+        "transactionId": "FT0285",
+        "vehicleId": "VEH0184",
+        "fuelAmount": 284.62,
+        "fuelCost": 3670.92,
+        "transactionDate": "2026-05-12"
+    },
+    {
+        "transactionId": "FT0286",
+        "vehicleId": "VEH0666",
+        "fuelAmount": 114.78,
+        "fuelCost": 9525.7,
+        "transactionDate": "2026-02-08"
+    },
+    {
+        "transactionId": "FT0287",
+        "vehicleId": "VEH0643",
+        "fuelAmount": 222.31,
+        "fuelCost": 6032.52,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0288",
+        "vehicleId": "VEH0247",
+        "fuelAmount": 131.06,
+        "fuelCost": 7099.76,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0289",
+        "vehicleId": "VEH0978",
+        "fuelAmount": 68.3,
+        "fuelCost": 15286.2,
+        "transactionDate": "2026-06-27"
+    },
+    {
+        "transactionId": "FT0290",
+        "vehicleId": "VEH0815",
+        "fuelAmount": 207.81,
+        "fuelCost": 3157.81,
+        "transactionDate": "2026-04-29"
+    },
+    {
+        "transactionId": "FT0291",
+        "vehicleId": "VEH0886",
+        "fuelAmount": 249.09,
+        "fuelCost": 8568.87,
+        "transactionDate": "2026-06-11"
+    },
+    {
+        "transactionId": "FT0292",
+        "vehicleId": "VEH0669",
+        "fuelAmount": 144.63,
+        "fuelCost": 1714.64,
+        "transactionDate": "2026-01-30"
+    },
+    {
+        "transactionId": "FT0293",
+        "vehicleId": "VEH0085",
+        "fuelAmount": 54.17,
+        "fuelCost": 13366.07,
+        "transactionDate": "2026-05-11"
+    },
+    {
+        "transactionId": "FT0294",
+        "vehicleId": "VEH0231",
+        "fuelAmount": 26.45,
+        "fuelCost": 12100.17,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0295",
+        "vehicleId": "VEH0492",
+        "fuelAmount": 96.64,
+        "fuelCost": 15289.15,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0296",
+        "vehicleId": "VEH0186",
+        "fuelAmount": 127.51,
+        "fuelCost": 19999.15,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0297",
+        "vehicleId": "VEH0445",
+        "fuelAmount": 103.54,
+        "fuelCost": 3816.87,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0298",
+        "vehicleId": "VEH0066",
+        "fuelAmount": 219.86,
+        "fuelCost": 17450.89,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0299",
+        "vehicleId": "VEH0190",
+        "fuelAmount": 133.49,
+        "fuelCost": 14463.73,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0300",
+        "vehicleId": "VEH0570",
+        "fuelAmount": 248.89,
+        "fuelCost": 15994.28,
+        "transactionDate": "2026-05-16"
+    },
+    {
+        "transactionId": "FT0301",
+        "vehicleId": "VEH0501",
+        "fuelAmount": 37.9,
+        "fuelCost": 16987.16,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0302",
+        "vehicleId": "VEH0731",
+        "fuelAmount": 249.27,
+        "fuelCost": 13556.46,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0303",
+        "vehicleId": "VEH0989",
+        "fuelAmount": 204.4,
+        "fuelCost": 3670.53,
+        "transactionDate": "2026-06-03"
+    },
+    {
+        "transactionId": "FT0304",
+        "vehicleId": "VEH0712",
+        "fuelAmount": 70.38,
+        "fuelCost": 11762.35,
+        "transactionDate": "2026-03-22"
+    },
+    {
+        "transactionId": "FT0305",
+        "vehicleId": "VEH0126",
+        "fuelAmount": 30.96,
+        "fuelCost": 12139.0,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0306",
+        "vehicleId": "VEH0166",
+        "fuelAmount": 44.59,
+        "fuelCost": 6250.07,
+        "transactionDate": "2026-01-09"
+    },
+    {
+        "transactionId": "FT0307",
+        "vehicleId": "VEH0087",
+        "fuelAmount": 294.38,
+        "fuelCost": 10863.74,
+        "transactionDate": "2026-04-04"
+    },
+    {
+        "transactionId": "FT0308",
+        "vehicleId": "VEH0990",
+        "fuelAmount": 172.44,
+        "fuelCost": 9326.45,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0309",
+        "vehicleId": "VEH0001",
+        "fuelAmount": 89.53,
+        "fuelCost": 2354.08,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0310",
+        "vehicleId": "VEH0927",
+        "fuelAmount": 239.18,
+        "fuelCost": 13694.42,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0311",
+        "vehicleId": "VEH0144",
+        "fuelAmount": 181.58,
+        "fuelCost": 14359.38,
+        "transactionDate": "2026-05-14"
+    },
+    {
+        "transactionId": "FT0312",
+        "vehicleId": "VEH0933",
+        "fuelAmount": 296.09,
+        "fuelCost": 8014.17,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0313",
+        "vehicleId": "VEH0523",
+        "fuelAmount": 78.76,
+        "fuelCost": 3331.67,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0314",
+        "vehicleId": "VEH0243",
+        "fuelAmount": 30.29,
+        "fuelCost": 4120.85,
+        "transactionDate": "2026-02-25"
+    },
+    {
+        "transactionId": "FT0315",
+        "vehicleId": "VEH0981",
+        "fuelAmount": 57.58,
+        "fuelCost": 11713.31,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0316",
+        "vehicleId": "VEH0368",
+        "fuelAmount": 97.67,
+        "fuelCost": 14988.43,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0317",
+        "vehicleId": "VEH0077",
+        "fuelAmount": 173.96,
+        "fuelCost": 6322.48,
+        "transactionDate": "2026-06-16"
+    },
+    {
+        "transactionId": "FT0318",
+        "vehicleId": "VEH0926",
+        "fuelAmount": 65.73,
+        "fuelCost": 9937.25,
+        "transactionDate": "2026-03-07"
+    },
+    {
+        "transactionId": "FT0319",
+        "vehicleId": "VEH0693",
+        "fuelAmount": 139.1,
+        "fuelCost": 14348.53,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0320",
+        "vehicleId": "VEH0209",
+        "fuelAmount": 39.76,
+        "fuelCost": 15054.49,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0321",
+        "vehicleId": "VEH0714",
+        "fuelAmount": 200.76,
+        "fuelCost": 14717.23,
+        "transactionDate": "2026-05-25"
+    },
+    {
+        "transactionId": "FT0322",
+        "vehicleId": "VEH0674",
+        "fuelAmount": 201.38,
+        "fuelCost": 10961.41,
+        "transactionDate": "2026-02-11"
+    },
+    {
+        "transactionId": "FT0323",
+        "vehicleId": "VEH0430",
+        "fuelAmount": 250.04,
+        "fuelCost": 7352.67,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0324",
+        "vehicleId": "VEH0389",
+        "fuelAmount": 27.25,
+        "fuelCost": 12666.73,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0325",
+        "vehicleId": "VEH0277",
+        "fuelAmount": 54.89,
+        "fuelCost": 3534.82,
+        "transactionDate": "2026-05-21"
+    },
+    {
+        "transactionId": "FT0326",
+        "vehicleId": "VEH0417",
+        "fuelAmount": 38.47,
+        "fuelCost": 13343.28,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0327",
+        "vehicleId": "VEH0932",
+        "fuelAmount": 113.38,
+        "fuelCost": 6555.18,
+        "transactionDate": "2026-02-27"
+    },
+    {
+        "transactionId": "FT0328",
+        "vehicleId": "VEH0281",
+        "fuelAmount": 22.76,
+        "fuelCost": 8477.39,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0329",
+        "vehicleId": "VEH0388",
+        "fuelAmount": 286.5,
+        "fuelCost": 15980.57,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0330",
+        "vehicleId": "VEH0180",
+        "fuelAmount": 167.41,
+        "fuelCost": 17696.97,
+        "transactionDate": "2026-05-31"
+    },
+    {
+        "transactionId": "FT0331",
+        "vehicleId": "VEH0842",
+        "fuelAmount": 245.9,
+        "fuelCost": 3267.5,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0332",
+        "vehicleId": "VEH0718",
+        "fuelAmount": 180.2,
+        "fuelCost": 6716.94,
+        "transactionDate": "2026-03-11"
+    },
+    {
+        "transactionId": "FT0333",
+        "vehicleId": "VEH0623",
+        "fuelAmount": 47.74,
+        "fuelCost": 2387.32,
+        "transactionDate": "2026-03-23"
+    },
+    {
+        "transactionId": "FT0334",
+        "vehicleId": "VEH0970",
+        "fuelAmount": 230.52,
+        "fuelCost": 4842.44,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0335",
+        "vehicleId": "VEH0992",
+        "fuelAmount": 240.85,
+        "fuelCost": 11705.93,
+        "transactionDate": "2026-04-14"
+    },
+    {
+        "transactionId": "FT0336",
+        "vehicleId": "VEH0489",
+        "fuelAmount": 185.85,
+        "fuelCost": 6292.63,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0337",
+        "vehicleId": "VEH0526",
+        "fuelAmount": 219.7,
+        "fuelCost": 13664.91,
+        "transactionDate": "2026-02-06"
+    },
+    {
+        "transactionId": "FT0338",
+        "vehicleId": "VEH0388",
+        "fuelAmount": 178.92,
+        "fuelCost": 6446.34,
+        "transactionDate": "2026-06-13"
+    },
+    {
+        "transactionId": "FT0339",
+        "vehicleId": "VEH0998",
+        "fuelAmount": 123.64,
+        "fuelCost": 15884.27,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0340",
+        "vehicleId": "VEH0624",
+        "fuelAmount": 137.11,
+        "fuelCost": 9969.05,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0341",
+        "vehicleId": "VEH0363",
+        "fuelAmount": 243.57,
+        "fuelCost": 10791.24,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0342",
+        "vehicleId": "VEH0976",
+        "fuelAmount": 139.77,
+        "fuelCost": 18921.02,
+        "transactionDate": "2026-02-28"
+    },
+    {
+        "transactionId": "FT0343",
+        "vehicleId": "VEH0313",
+        "fuelAmount": 197.98,
+        "fuelCost": 3108.43,
+        "transactionDate": "2026-03-20"
+    },
+    {
+        "transactionId": "FT0344",
+        "vehicleId": "VEH0417",
+        "fuelAmount": 235.76,
+        "fuelCost": 17137.04,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0345",
+        "vehicleId": "VEH0082",
+        "fuelAmount": 41.47,
+        "fuelCost": 5940.68,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0346",
+        "vehicleId": "VEH0170",
+        "fuelAmount": 181.09,
+        "fuelCost": 3064.82,
+        "transactionDate": "2026-03-15"
+    },
+    {
+        "transactionId": "FT0347",
+        "vehicleId": "VEH0568",
+        "fuelAmount": 280.28,
+        "fuelCost": 16454.42,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0348",
+        "vehicleId": "VEH0986",
+        "fuelAmount": 285.55,
+        "fuelCost": 14025.11,
+        "transactionDate": "2026-02-04"
+    },
+    {
+        "transactionId": "FT0349",
+        "vehicleId": "VEH0492",
+        "fuelAmount": 159.39,
+        "fuelCost": 14174.75,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0350",
+        "vehicleId": "VEH0910",
+        "fuelAmount": 169.07,
+        "fuelCost": 3806.79,
+        "transactionDate": "2026-01-04"
+    },
+    {
+        "transactionId": "FT0351",
+        "vehicleId": "VEH0632",
+        "fuelAmount": 73.25,
+        "fuelCost": 16880.85,
+        "transactionDate": "2026-01-02"
+    },
+    {
+        "transactionId": "FT0352",
+        "vehicleId": "VEH0732",
+        "fuelAmount": 138.99,
+        "fuelCost": 11385.01,
+        "transactionDate": "2026-03-30"
+    },
+    {
+        "transactionId": "FT0353",
+        "vehicleId": "VEH0251",
+        "fuelAmount": 298.38,
+        "fuelCost": 13731.72,
+        "transactionDate": "2026-05-16"
+    },
+    {
+        "transactionId": "FT0354",
+        "vehicleId": "VEH0701",
+        "fuelAmount": 190.57,
+        "fuelCost": 12736.41,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0355",
+        "vehicleId": "VEH0691",
+        "fuelAmount": 280.45,
+        "fuelCost": 15628.64,
+        "transactionDate": "2026-02-27"
+    },
+    {
+        "transactionId": "FT0356",
+        "vehicleId": "VEH0180",
+        "fuelAmount": 41.03,
+        "fuelCost": 17029.07,
+        "transactionDate": "2026-05-12"
+    },
+    {
+        "transactionId": "FT0357",
+        "vehicleId": "VEH0362",
+        "fuelAmount": 286.7,
+        "fuelCost": 9320.36,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0358",
+        "vehicleId": "VEH0175",
+        "fuelAmount": 124.52,
+        "fuelCost": 3594.82,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0359",
+        "vehicleId": "VEH0256",
+        "fuelAmount": 252.88,
+        "fuelCost": 17239.38,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0360",
+        "vehicleId": "VEH0298",
+        "fuelAmount": 103.77,
+        "fuelCost": 6930.58,
+        "transactionDate": "2026-02-24"
+    },
+    {
+        "transactionId": "FT0361",
+        "vehicleId": "VEH0003",
+        "fuelAmount": 226.65,
+        "fuelCost": 12023.58,
+        "transactionDate": "2026-02-25"
+    },
+    {
+        "transactionId": "FT0362",
+        "vehicleId": "VEH0946",
+        "fuelAmount": 105.35,
+        "fuelCost": 18762.56,
+        "transactionDate": "2026-06-14"
+    },
+    {
+        "transactionId": "FT0363",
+        "vehicleId": "VEH0528",
+        "fuelAmount": 251.2,
+        "fuelCost": 2155.44,
+        "transactionDate": "2026-04-29"
+    },
+    {
+        "transactionId": "FT0364",
+        "vehicleId": "VEH0914",
+        "fuelAmount": 192.97,
+        "fuelCost": 10532.93,
+        "transactionDate": "2026-04-02"
+    },
+    {
+        "transactionId": "FT0365",
+        "vehicleId": "VEH0007",
+        "fuelAmount": 192.35,
+        "fuelCost": 7578.21,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0366",
+        "vehicleId": "VEH0110",
+        "fuelAmount": 21.44,
+        "fuelCost": 17968.63,
+        "transactionDate": "2026-02-17"
+    },
+    {
+        "transactionId": "FT0367",
+        "vehicleId": "VEH0412",
+        "fuelAmount": 119.27,
+        "fuelCost": 3374.75,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0368",
+        "vehicleId": "VEH0203",
+        "fuelAmount": 43.73,
+        "fuelCost": 11014.89,
+        "transactionDate": "2026-02-09"
+    },
+    {
+        "transactionId": "FT0369",
+        "vehicleId": "VEH0421",
+        "fuelAmount": 54.68,
+        "fuelCost": 10517.12,
+        "transactionDate": "2026-02-09"
+    },
+    {
+        "transactionId": "FT0370",
+        "vehicleId": "VEH0788",
+        "fuelAmount": 203.86,
+        "fuelCost": 5682.76,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0371",
+        "vehicleId": "VEH0384",
+        "fuelAmount": 103.8,
+        "fuelCost": 9424.32,
+        "transactionDate": "2026-02-16"
+    },
+    {
+        "transactionId": "FT0372",
+        "vehicleId": "VEH0550",
+        "fuelAmount": 247.23,
+        "fuelCost": 3510.86,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0373",
+        "vehicleId": "VEH0673",
+        "fuelAmount": 255.02,
+        "fuelCost": 4493.93,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0374",
+        "vehicleId": "VEH0766",
+        "fuelAmount": 141.51,
+        "fuelCost": 8145.88,
+        "transactionDate": "2026-02-20"
+    },
+    {
+        "transactionId": "FT0375",
+        "vehicleId": "VEH0114",
+        "fuelAmount": 73.08,
+        "fuelCost": 2244.74,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0376",
+        "vehicleId": "VEH0432",
+        "fuelAmount": 228.3,
+        "fuelCost": 18168.46,
+        "transactionDate": "2026-02-11"
+    },
+    {
+        "transactionId": "FT0377",
+        "vehicleId": "VEH0683",
+        "fuelAmount": 75.72,
+        "fuelCost": 10366.96,
+        "transactionDate": "2026-06-20"
+    },
+    {
+        "transactionId": "FT0378",
+        "vehicleId": "VEH0273",
+        "fuelAmount": 53.26,
+        "fuelCost": 10547.75,
+        "transactionDate": "2026-05-07"
+    },
+    {
+        "transactionId": "FT0379",
+        "vehicleId": "VEH0820",
+        "fuelAmount": 210.89,
+        "fuelCost": 3857.53,
+        "transactionDate": "2026-04-13"
+    },
+    {
+        "transactionId": "FT0380",
+        "vehicleId": "VEH0514",
+        "fuelAmount": 223.28,
+        "fuelCost": 15225.02,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0381",
+        "vehicleId": "VEH0135",
+        "fuelAmount": 50.73,
+        "fuelCost": 3495.77,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0382",
+        "vehicleId": "VEH0130",
+        "fuelAmount": 63.55,
+        "fuelCost": 10750.02,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0383",
+        "vehicleId": "VEH0243",
+        "fuelAmount": 34.57,
+        "fuelCost": 16851.96,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0384",
+        "vehicleId": "VEH1000",
+        "fuelAmount": 187.18,
+        "fuelCost": 1648.53,
+        "transactionDate": "2026-05-03"
+    },
+    {
+        "transactionId": "FT0385",
+        "vehicleId": "VEH0297",
+        "fuelAmount": 99.02,
+        "fuelCost": 3028.38,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0386",
+        "vehicleId": "VEH0254",
+        "fuelAmount": 192.93,
+        "fuelCost": 14991.1,
+        "transactionDate": "2026-02-17"
+    },
+    {
+        "transactionId": "FT0387",
+        "vehicleId": "VEH0256",
+        "fuelAmount": 98.72,
+        "fuelCost": 3627.87,
+        "transactionDate": "2026-03-09"
+    },
+    {
+        "transactionId": "FT0388",
+        "vehicleId": "VEH0718",
+        "fuelAmount": 89.26,
+        "fuelCost": 16681.27,
+        "transactionDate": "2026-02-20"
+    },
+    {
+        "transactionId": "FT0389",
+        "vehicleId": "VEH0486",
+        "fuelAmount": 217.81,
+        "fuelCost": 16484.12,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0390",
+        "vehicleId": "VEH0748",
+        "fuelAmount": 160.65,
+        "fuelCost": 4851.98,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0391",
+        "vehicleId": "VEH0645",
+        "fuelAmount": 197.65,
+        "fuelCost": 5743.61,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0392",
+        "vehicleId": "VEH0411",
+        "fuelAmount": 30.74,
+        "fuelCost": 19822.38,
+        "transactionDate": "2026-02-07"
+    },
+    {
+        "transactionId": "FT0393",
+        "vehicleId": "VEH0437",
+        "fuelAmount": 24.95,
+        "fuelCost": 5193.4,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0394",
+        "vehicleId": "VEH0390",
+        "fuelAmount": 134.04,
+        "fuelCost": 7169.25,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0395",
+        "vehicleId": "VEH0237",
+        "fuelAmount": 82.1,
+        "fuelCost": 9382.4,
+        "transactionDate": "2026-01-16"
+    },
+    {
+        "transactionId": "FT0396",
+        "vehicleId": "VEH0523",
+        "fuelAmount": 139.58,
+        "fuelCost": 2455.63,
+        "transactionDate": "2026-01-29"
+    },
+    {
+        "transactionId": "FT0397",
+        "vehicleId": "VEH0276",
+        "fuelAmount": 121.8,
+        "fuelCost": 18945.48,
+        "transactionDate": "2026-04-18"
+    },
+    {
+        "transactionId": "FT0398",
+        "vehicleId": "VEH0253",
+        "fuelAmount": 109.56,
+        "fuelCost": 2379.79,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0399",
+        "vehicleId": "VEH0001",
+        "fuelAmount": 34.6,
+        "fuelCost": 15277.96,
+        "transactionDate": "2026-02-24"
+    },
+    {
+        "transactionId": "FT0400",
+        "vehicleId": "VEH0293",
+        "fuelAmount": 152.18,
+        "fuelCost": 18306.92,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0401",
+        "vehicleId": "VEH0442",
+        "fuelAmount": 71.76,
+        "fuelCost": 19044.07,
+        "transactionDate": "2026-04-04"
+    },
+    {
+        "transactionId": "FT0402",
+        "vehicleId": "VEH0343",
+        "fuelAmount": 105.22,
+        "fuelCost": 3292.41,
+        "transactionDate": "2026-01-04"
+    },
+    {
+        "transactionId": "FT0403",
+        "vehicleId": "VEH0700",
+        "fuelAmount": 174.5,
+        "fuelCost": 17446.52,
+        "transactionDate": "2026-03-26"
+    },
+    {
+        "transactionId": "FT0404",
+        "vehicleId": "VEH0370",
+        "fuelAmount": 227.56,
+        "fuelCost": 8185.62,
+        "transactionDate": "2026-05-31"
+    },
+    {
+        "transactionId": "FT0405",
+        "vehicleId": "VEH0542",
+        "fuelAmount": 189.32,
+        "fuelCost": 5907.67,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0406",
+        "vehicleId": "VEH0216",
+        "fuelAmount": 183.61,
+        "fuelCost": 3113.78,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0407",
+        "vehicleId": "VEH0134",
+        "fuelAmount": 196.28,
+        "fuelCost": 12633.95,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0408",
+        "vehicleId": "VEH0601",
+        "fuelAmount": 291.13,
+        "fuelCost": 17854.77,
+        "transactionDate": "2026-02-18"
+    },
+    {
+        "transactionId": "FT0409",
+        "vehicleId": "VEH0198",
+        "fuelAmount": 217.3,
+        "fuelCost": 18621.76,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0410",
+        "vehicleId": "VEH0965",
+        "fuelAmount": 173.04,
+        "fuelCost": 7843.61,
+        "transactionDate": "2026-05-02"
+    },
+    {
+        "transactionId": "FT0411",
+        "vehicleId": "VEH0780",
+        "fuelAmount": 76.56,
+        "fuelCost": 14834.24,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0412",
+        "vehicleId": "VEH0131",
+        "fuelAmount": 73.68,
+        "fuelCost": 11684.17,
+        "transactionDate": "2026-03-06"
+    },
+    {
+        "transactionId": "FT0413",
+        "vehicleId": "VEH0913",
+        "fuelAmount": 265.58,
+        "fuelCost": 17288.61,
+        "transactionDate": "2026-05-24"
+    },
+    {
+        "transactionId": "FT0414",
+        "vehicleId": "VEH0999",
+        "fuelAmount": 117.26,
+        "fuelCost": 8271.22,
+        "transactionDate": "2026-06-11"
+    },
+    {
+        "transactionId": "FT0415",
+        "vehicleId": "VEH0735",
+        "fuelAmount": 52.88,
+        "fuelCost": 9568.33,
+        "transactionDate": "2026-05-04"
+    },
+    {
+        "transactionId": "FT0416",
+        "vehicleId": "VEH0430",
+        "fuelAmount": 166.65,
+        "fuelCost": 19120.22,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0417",
+        "vehicleId": "VEH0171",
+        "fuelAmount": 187.76,
+        "fuelCost": 14389.07,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0418",
+        "vehicleId": "VEH0297",
+        "fuelAmount": 32.72,
+        "fuelCost": 11974.23,
+        "transactionDate": "2026-06-27"
+    },
+    {
+        "transactionId": "FT0419",
+        "vehicleId": "VEH0195",
+        "fuelAmount": 227.4,
+        "fuelCost": 8853.64,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0420",
+        "vehicleId": "VEH0546",
+        "fuelAmount": 263.67,
+        "fuelCost": 19473.46,
+        "transactionDate": "2026-02-12"
+    },
+    {
+        "transactionId": "FT0421",
+        "vehicleId": "VEH0449",
+        "fuelAmount": 230.2,
+        "fuelCost": 8606.78,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0422",
+        "vehicleId": "VEH0411",
+        "fuelAmount": 190.02,
+        "fuelCost": 5328.11,
+        "transactionDate": "2026-01-01"
+    },
+    {
+        "transactionId": "FT0423",
+        "vehicleId": "VEH0164",
+        "fuelAmount": 180.13,
+        "fuelCost": 12454.09,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0424",
+        "vehicleId": "VEH0901",
+        "fuelAmount": 280.02,
+        "fuelCost": 10986.72,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0425",
+        "vehicleId": "VEH0725",
+        "fuelAmount": 221.76,
+        "fuelCost": 6288.44,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0426",
+        "vehicleId": "VEH0304",
+        "fuelAmount": 218.31,
+        "fuelCost": 11714.79,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0427",
+        "vehicleId": "VEH0230",
+        "fuelAmount": 32.77,
+        "fuelCost": 5907.01,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0428",
+        "vehicleId": "VEH0655",
+        "fuelAmount": 61.48,
+        "fuelCost": 17846.65,
+        "transactionDate": "2026-02-04"
+    },
+    {
+        "transactionId": "FT0429",
+        "vehicleId": "VEH0277",
+        "fuelAmount": 264.55,
+        "fuelCost": 2453.12,
+        "transactionDate": "2026-03-05"
+    },
+    {
+        "transactionId": "FT0430",
+        "vehicleId": "VEH0844",
+        "fuelAmount": 78.79,
+        "fuelCost": 3649.42,
+        "transactionDate": "2026-06-16"
+    },
+    {
+        "transactionId": "FT0431",
+        "vehicleId": "VEH0356",
+        "fuelAmount": 197.15,
+        "fuelCost": 19486.04,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0432",
+        "vehicleId": "VEH0086",
+        "fuelAmount": 285.0,
+        "fuelCost": 17853.75,
+        "transactionDate": "2026-03-09"
+    },
+    {
+        "transactionId": "FT0433",
+        "vehicleId": "VEH0740",
+        "fuelAmount": 57.41,
+        "fuelCost": 18119.21,
+        "transactionDate": "2026-03-17"
+    },
+    {
+        "transactionId": "FT0434",
+        "vehicleId": "VEH0333",
+        "fuelAmount": 295.87,
+        "fuelCost": 13080.17,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0435",
+        "vehicleId": "VEH0844",
+        "fuelAmount": 119.54,
+        "fuelCost": 15013.82,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0436",
+        "vehicleId": "VEH0181",
+        "fuelAmount": 91.68,
+        "fuelCost": 1789.31,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0437",
+        "vehicleId": "VEH0889",
+        "fuelAmount": 237.89,
+        "fuelCost": 15939.49,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0438",
+        "vehicleId": "VEH0740",
+        "fuelAmount": 228.82,
+        "fuelCost": 8566.65,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0439",
+        "vehicleId": "VEH0264",
+        "fuelAmount": 263.61,
+        "fuelCost": 13234.65,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT0440",
+        "vehicleId": "VEH0212",
+        "fuelAmount": 248.72,
+        "fuelCost": 5581.82,
+        "transactionDate": "2026-03-10"
+    },
+    {
+        "transactionId": "FT0441",
+        "vehicleId": "VEH0209",
+        "fuelAmount": 182.87,
+        "fuelCost": 16443.06,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0442",
+        "vehicleId": "VEH0160",
+        "fuelAmount": 144.9,
+        "fuelCost": 15001.52,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0443",
+        "vehicleId": "VEH0378",
+        "fuelAmount": 61.53,
+        "fuelCost": 10361.63,
+        "transactionDate": "2026-05-07"
+    },
+    {
+        "transactionId": "FT0444",
+        "vehicleId": "VEH0186",
+        "fuelAmount": 148.63,
+        "fuelCost": 16588.56,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0445",
+        "vehicleId": "VEH0194",
+        "fuelAmount": 179.5,
+        "fuelCost": 18952.07,
+        "transactionDate": "2026-02-16"
+    },
+    {
+        "transactionId": "FT0446",
+        "vehicleId": "VEH0664",
+        "fuelAmount": 98.97,
+        "fuelCost": 7237.96,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0447",
+        "vehicleId": "VEH0838",
+        "fuelAmount": 130.38,
+        "fuelCost": 12744.71,
+        "transactionDate": "2026-01-18"
+    },
+    {
+        "transactionId": "FT0448",
+        "vehicleId": "VEH0147",
+        "fuelAmount": 40.17,
+        "fuelCost": 6037.2,
+        "transactionDate": "2026-06-15"
+    },
+    {
+        "transactionId": "FT0449",
+        "vehicleId": "VEH0994",
+        "fuelAmount": 132.7,
+        "fuelCost": 14899.68,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0450",
+        "vehicleId": "VEH0745",
+        "fuelAmount": 230.12,
+        "fuelCost": 1718.09,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0451",
+        "vehicleId": "VEH0387",
+        "fuelAmount": 127.52,
+        "fuelCost": 3535.66,
+        "transactionDate": "2026-01-04"
+    },
+    {
+        "transactionId": "FT0452",
+        "vehicleId": "VEH0782",
+        "fuelAmount": 252.54,
+        "fuelCost": 18791.54,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0453",
+        "vehicleId": "VEH0255",
+        "fuelAmount": 235.63,
+        "fuelCost": 6451.64,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0454",
+        "vehicleId": "VEH0615",
+        "fuelAmount": 23.78,
+        "fuelCost": 19377.67,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0455",
+        "vehicleId": "VEH0556",
+        "fuelAmount": 226.12,
+        "fuelCost": 7760.21,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0456",
+        "vehicleId": "VEH0208",
+        "fuelAmount": 58.98,
+        "fuelCost": 15553.93,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0457",
+        "vehicleId": "VEH0836",
+        "fuelAmount": 65.68,
+        "fuelCost": 7637.49,
+        "transactionDate": "2026-02-09"
+    },
+    {
+        "transactionId": "FT0458",
+        "vehicleId": "VEH0250",
+        "fuelAmount": 35.65,
+        "fuelCost": 14302.76,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0459",
+        "vehicleId": "VEH0557",
+        "fuelAmount": 54.46,
+        "fuelCost": 16761.11,
+        "transactionDate": "2026-01-27"
+    },
+    {
+        "transactionId": "FT0460",
+        "vehicleId": "VEH0558",
+        "fuelAmount": 103.09,
+        "fuelCost": 10963.53,
+        "transactionDate": "2026-04-17"
+    },
+    {
+        "transactionId": "FT0461",
+        "vehicleId": "VEH0146",
+        "fuelAmount": 20.34,
+        "fuelCost": 5649.79,
+        "transactionDate": "2026-02-28"
+    },
+    {
+        "transactionId": "FT0462",
+        "vehicleId": "VEH0438",
+        "fuelAmount": 127.91,
+        "fuelCost": 8036.23,
+        "transactionDate": "2026-03-15"
+    },
+    {
+        "transactionId": "FT0463",
+        "vehicleId": "VEH0232",
+        "fuelAmount": 278.07,
+        "fuelCost": 14161.72,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0464",
+        "vehicleId": "VEH0906",
+        "fuelAmount": 220.16,
+        "fuelCost": 18179.87,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0465",
+        "vehicleId": "VEH0174",
+        "fuelAmount": 297.42,
+        "fuelCost": 5653.67,
+        "transactionDate": "2026-03-14"
+    },
+    {
+        "transactionId": "FT0466",
+        "vehicleId": "VEH0366",
+        "fuelAmount": 41.36,
+        "fuelCost": 7673.91,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0467",
+        "vehicleId": "VEH0946",
+        "fuelAmount": 278.92,
+        "fuelCost": 3068.88,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0468",
+        "vehicleId": "VEH0620",
+        "fuelAmount": 62.31,
+        "fuelCost": 9429.63,
+        "transactionDate": "2026-03-27"
+    },
+    {
+        "transactionId": "FT0469",
+        "vehicleId": "VEH0615",
+        "fuelAmount": 70.78,
+        "fuelCost": 9367.02,
+        "transactionDate": "2026-06-20"
+    },
+    {
+        "transactionId": "FT0470",
+        "vehicleId": "VEH0704",
+        "fuelAmount": 104.44,
+        "fuelCost": 16624.91,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0471",
+        "vehicleId": "VEH0897",
+        "fuelAmount": 49.1,
+        "fuelCost": 18450.34,
+        "transactionDate": "2026-06-19"
+    },
+    {
+        "transactionId": "FT0472",
+        "vehicleId": "VEH0378",
+        "fuelAmount": 281.21,
+        "fuelCost": 16498.31,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0473",
+        "vehicleId": "VEH0808",
+        "fuelAmount": 20.61,
+        "fuelCost": 18762.26,
+        "transactionDate": "2026-02-08"
+    },
+    {
+        "transactionId": "FT0474",
+        "vehicleId": "VEH0797",
+        "fuelAmount": 203.64,
+        "fuelCost": 7424.74,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0475",
+        "vehicleId": "VEH0458",
+        "fuelAmount": 221.98,
+        "fuelCost": 16032.6,
+        "transactionDate": "2026-05-03"
+    },
+    {
+        "transactionId": "FT0476",
+        "vehicleId": "VEH0835",
+        "fuelAmount": 38.85,
+        "fuelCost": 12190.09,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0477",
+        "vehicleId": "VEH0149",
+        "fuelAmount": 45.33,
+        "fuelCost": 19903.28,
+        "transactionDate": "2026-02-16"
+    },
+    {
+        "transactionId": "FT0478",
+        "vehicleId": "VEH0786",
+        "fuelAmount": 127.8,
+        "fuelCost": 7407.34,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0479",
+        "vehicleId": "VEH0493",
+        "fuelAmount": 214.16,
+        "fuelCost": 9157.97,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0480",
+        "vehicleId": "VEH0342",
+        "fuelAmount": 58.7,
+        "fuelCost": 18964.56,
+        "transactionDate": "2026-03-04"
+    },
+    {
+        "transactionId": "FT0481",
+        "vehicleId": "VEH0393",
+        "fuelAmount": 137.22,
+        "fuelCost": 10696.39,
+        "transactionDate": "2026-05-17"
+    },
+    {
+        "transactionId": "FT0482",
+        "vehicleId": "VEH0505",
+        "fuelAmount": 169.09,
+        "fuelCost": 16695.98,
+        "transactionDate": "2026-04-09"
+    },
+    {
+        "transactionId": "FT0483",
+        "vehicleId": "VEH0086",
+        "fuelAmount": 182.67,
+        "fuelCost": 9304.05,
+        "transactionDate": "2026-05-28"
+    },
+    {
+        "transactionId": "FT0484",
+        "vehicleId": "VEH0796",
+        "fuelAmount": 214.18,
+        "fuelCost": 15343.24,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0485",
+        "vehicleId": "VEH0090",
+        "fuelAmount": 85.85,
+        "fuelCost": 1553.02,
+        "transactionDate": "2026-01-05"
+    },
+    {
+        "transactionId": "FT0486",
+        "vehicleId": "VEH0372",
+        "fuelAmount": 176.34,
+        "fuelCost": 19215.89,
+        "transactionDate": "2026-01-29"
+    },
+    {
+        "transactionId": "FT0487",
+        "vehicleId": "VEH0062",
+        "fuelAmount": 275.18,
+        "fuelCost": 8175.88,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0488",
+        "vehicleId": "VEH0302",
+        "fuelAmount": 148.91,
+        "fuelCost": 16952.17,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT0489",
+        "vehicleId": "VEH0996",
+        "fuelAmount": 280.78,
+        "fuelCost": 9289.92,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0490",
+        "vehicleId": "VEH0848",
+        "fuelAmount": 82.88,
+        "fuelCost": 15319.41,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0491",
+        "vehicleId": "VEH0986",
+        "fuelAmount": 214.82,
+        "fuelCost": 4146.92,
+        "transactionDate": "2026-01-07"
+    },
+    {
+        "transactionId": "FT0492",
+        "vehicleId": "VEH0713",
+        "fuelAmount": 290.18,
+        "fuelCost": 8376.16,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0493",
+        "vehicleId": "VEH0109",
+        "fuelAmount": 205.57,
+        "fuelCost": 2864.75,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0494",
+        "vehicleId": "VEH0892",
+        "fuelAmount": 64.29,
+        "fuelCost": 4217.4,
+        "transactionDate": "2026-02-06"
+    },
+    {
+        "transactionId": "FT0495",
+        "vehicleId": "VEH0081",
+        "fuelAmount": 88.61,
+        "fuelCost": 1730.84,
+        "transactionDate": "2026-04-17"
+    },
+    {
+        "transactionId": "FT0496",
+        "vehicleId": "VEH0154",
+        "fuelAmount": 234.32,
+        "fuelCost": 10190.65,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0497",
+        "vehicleId": "VEH0767",
+        "fuelAmount": 167.69,
+        "fuelCost": 19052.17,
+        "transactionDate": "2026-05-01"
+    },
+    {
+        "transactionId": "FT0498",
+        "vehicleId": "VEH0422",
+        "fuelAmount": 222.32,
+        "fuelCost": 9713.51,
+        "transactionDate": "2026-06-15"
+    },
+    {
+        "transactionId": "FT0499",
+        "vehicleId": "VEH0712",
+        "fuelAmount": 23.7,
+        "fuelCost": 3558.43,
+        "transactionDate": "2026-01-16"
+    },
+    {
+        "transactionId": "FT0500",
+        "vehicleId": "VEH0903",
+        "fuelAmount": 199.89,
+        "fuelCost": 12677.21,
+        "transactionDate": "2026-02-14"
+    },
+    {
+        "transactionId": "FT0501",
+        "vehicleId": "VEH0516",
+        "fuelAmount": 64.9,
+        "fuelCost": 8833.23,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0502",
+        "vehicleId": "VEH0697",
+        "fuelAmount": 285.51,
+        "fuelCost": 9904.49,
+        "transactionDate": "2026-03-08"
+    },
+    {
+        "transactionId": "FT0503",
+        "vehicleId": "VEH0942",
+        "fuelAmount": 180.18,
+        "fuelCost": 7161.63,
+        "transactionDate": "2026-02-28"
+    },
+    {
+        "transactionId": "FT0504",
+        "vehicleId": "VEH0434",
+        "fuelAmount": 280.81,
+        "fuelCost": 6528.81,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0505",
+        "vehicleId": "VEH0535",
+        "fuelAmount": 125.72,
+        "fuelCost": 19094.85,
+        "transactionDate": "2026-02-24"
+    },
+    {
+        "transactionId": "FT0506",
+        "vehicleId": "VEH0411",
+        "fuelAmount": 193.33,
+        "fuelCost": 5549.77,
+        "transactionDate": "2026-02-17"
+    },
+    {
+        "transactionId": "FT0507",
+        "vehicleId": "VEH0843",
+        "fuelAmount": 228.88,
+        "fuelCost": 11846.94,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0508",
+        "vehicleId": "VEH0837",
+        "fuelAmount": 213.88,
+        "fuelCost": 10332.2,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0509",
+        "vehicleId": "VEH0658",
+        "fuelAmount": 133.43,
+        "fuelCost": 8538.7,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0510",
+        "vehicleId": "VEH0823",
+        "fuelAmount": 124.01,
+        "fuelCost": 9348.1,
+        "transactionDate": "2026-03-11"
+    },
+    {
+        "transactionId": "FT0511",
+        "vehicleId": "VEH0112",
+        "fuelAmount": 49.23,
+        "fuelCost": 8209.98,
+        "transactionDate": "2026-03-27"
+    },
+    {
+        "transactionId": "FT0512",
+        "vehicleId": "VEH0029",
+        "fuelAmount": 87.07,
+        "fuelCost": 4511.07,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0513",
+        "vehicleId": "VEH0067",
+        "fuelAmount": 79.33,
+        "fuelCost": 1703.07,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0514",
+        "vehicleId": "VEH0193",
+        "fuelAmount": 174.47,
+        "fuelCost": 13310.2,
+        "transactionDate": "2026-01-09"
+    },
+    {
+        "transactionId": "FT0515",
+        "vehicleId": "VEH0247",
+        "fuelAmount": 95.37,
+        "fuelCost": 19568.27,
+        "transactionDate": "2026-05-25"
+    },
+    {
+        "transactionId": "FT0516",
+        "vehicleId": "VEH0046",
+        "fuelAmount": 177.85,
+        "fuelCost": 16119.18,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0517",
+        "vehicleId": "VEH0050",
+        "fuelAmount": 108.08,
+        "fuelCost": 18954.92,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0518",
+        "vehicleId": "VEH0366",
+        "fuelAmount": 230.47,
+        "fuelCost": 19236.67,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0519",
+        "vehicleId": "VEH0200",
+        "fuelAmount": 108.05,
+        "fuelCost": 8726.86,
+        "transactionDate": "2026-04-02"
+    },
+    {
+        "transactionId": "FT0520",
+        "vehicleId": "VEH0998",
+        "fuelAmount": 56.26,
+        "fuelCost": 13981.7,
+        "transactionDate": "2026-03-26"
+    },
+    {
+        "transactionId": "FT0521",
+        "vehicleId": "VEH0418",
+        "fuelAmount": 271.02,
+        "fuelCost": 10816.2,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0522",
+        "vehicleId": "VEH0827",
+        "fuelAmount": 237.02,
+        "fuelCost": 1938.18,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0523",
+        "vehicleId": "VEH0489",
+        "fuelAmount": 184.18,
+        "fuelCost": 17262.5,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0524",
+        "vehicleId": "VEH0166",
+        "fuelAmount": 62.43,
+        "fuelCost": 10067.47,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0525",
+        "vehicleId": "VEH0096",
+        "fuelAmount": 286.79,
+        "fuelCost": 5784.05,
+        "transactionDate": "2026-02-25"
+    },
+    {
+        "transactionId": "FT0526",
+        "vehicleId": "VEH0827",
+        "fuelAmount": 210.81,
+        "fuelCost": 4105.96,
+        "transactionDate": "2026-02-11"
+    },
+    {
+        "transactionId": "FT0527",
+        "vehicleId": "VEH0987",
+        "fuelAmount": 160.45,
+        "fuelCost": 19857.16,
+        "transactionDate": "2026-06-05"
+    },
+    {
+        "transactionId": "FT0528",
+        "vehicleId": "VEH0668",
+        "fuelAmount": 166.52,
+        "fuelCost": 15719.77,
+        "transactionDate": "2026-04-25"
+    },
+    {
+        "transactionId": "FT0529",
+        "vehicleId": "VEH0805",
+        "fuelAmount": 56.74,
+        "fuelCost": 6880.57,
+        "transactionDate": "2026-06-09"
+    },
+    {
+        "transactionId": "FT0530",
+        "vehicleId": "VEH0877",
+        "fuelAmount": 283.24,
+        "fuelCost": 2240.24,
+        "transactionDate": "2026-06-24"
+    },
+    {
+        "transactionId": "FT0531",
+        "vehicleId": "VEH0397",
+        "fuelAmount": 86.95,
+        "fuelCost": 19944.68,
+        "transactionDate": "2026-06-05"
+    },
+    {
+        "transactionId": "FT0532",
+        "vehicleId": "VEH0077",
+        "fuelAmount": 288.24,
+        "fuelCost": 11987.67,
+        "transactionDate": "2026-05-08"
+    },
+    {
+        "transactionId": "FT0533",
+        "vehicleId": "VEH0100",
+        "fuelAmount": 245.32,
+        "fuelCost": 4138.52,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0534",
+        "vehicleId": "VEH0561",
+        "fuelAmount": 262.91,
+        "fuelCost": 16251.59,
+        "transactionDate": "2026-01-23"
+    },
+    {
+        "transactionId": "FT0535",
+        "vehicleId": "VEH0511",
+        "fuelAmount": 46.35,
+        "fuelCost": 7303.8,
+        "transactionDate": "2026-03-17"
+    },
+    {
+        "transactionId": "FT0536",
+        "vehicleId": "VEH0166",
+        "fuelAmount": 39.09,
+        "fuelCost": 12165.47,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0537",
+        "vehicleId": "VEH0092",
+        "fuelAmount": 39.92,
+        "fuelCost": 14647.12,
+        "transactionDate": "2026-04-28"
+    },
+    {
+        "transactionId": "FT0538",
+        "vehicleId": "VEH0265",
+        "fuelAmount": 296.12,
+        "fuelCost": 19601.95,
+        "transactionDate": "2026-04-24"
+    },
+    {
+        "transactionId": "FT0539",
+        "vehicleId": "VEH0666",
+        "fuelAmount": 278.77,
+        "fuelCost": 18886.85,
+        "transactionDate": "2026-05-26"
+    },
+    {
+        "transactionId": "FT0540",
+        "vehicleId": "VEH0500",
+        "fuelAmount": 31.09,
+        "fuelCost": 17391.56,
+        "transactionDate": "2026-04-13"
+    },
+    {
+        "transactionId": "FT0541",
+        "vehicleId": "VEH0419",
+        "fuelAmount": 259.96,
+        "fuelCost": 18467.09,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0542",
+        "vehicleId": "VEH0452",
+        "fuelAmount": 122.69,
+        "fuelCost": 17129.46,
+        "transactionDate": "2026-03-22"
+    },
+    {
+        "transactionId": "FT0543",
+        "vehicleId": "VEH0383",
+        "fuelAmount": 43.38,
+        "fuelCost": 9144.09,
+        "transactionDate": "2026-04-26"
+    },
+    {
+        "transactionId": "FT0544",
+        "vehicleId": "VEH0270",
+        "fuelAmount": 265.67,
+        "fuelCost": 19838.09,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0545",
+        "vehicleId": "VEH0636",
+        "fuelAmount": 293.68,
+        "fuelCost": 2555.59,
+        "transactionDate": "2026-03-04"
+    },
+    {
+        "transactionId": "FT0546",
+        "vehicleId": "VEH0717",
+        "fuelAmount": 249.95,
+        "fuelCost": 1646.94,
+        "transactionDate": "2026-01-27"
+    },
+    {
+        "transactionId": "FT0547",
+        "vehicleId": "VEH0298",
+        "fuelAmount": 125.23,
+        "fuelCost": 12047.47,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0548",
+        "vehicleId": "VEH0229",
+        "fuelAmount": 128.7,
+        "fuelCost": 10052.15,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0549",
+        "vehicleId": "VEH0358",
+        "fuelAmount": 150.45,
+        "fuelCost": 13385.96,
+        "transactionDate": "2026-04-30"
+    },
+    {
+        "transactionId": "FT0550",
+        "vehicleId": "VEH0112",
+        "fuelAmount": 44.03,
+        "fuelCost": 15037.9,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0551",
+        "vehicleId": "VEH0787",
+        "fuelAmount": 141.27,
+        "fuelCost": 8928.13,
+        "transactionDate": "2026-01-17"
+    },
+    {
+        "transactionId": "FT0552",
+        "vehicleId": "VEH0325",
+        "fuelAmount": 115.88,
+        "fuelCost": 12680.83,
+        "transactionDate": "2026-02-24"
+    },
+    {
+        "transactionId": "FT0553",
+        "vehicleId": "VEH0720",
+        "fuelAmount": 227.56,
+        "fuelCost": 3615.04,
+        "transactionDate": "2026-04-27"
+    },
+    {
+        "transactionId": "FT0554",
+        "vehicleId": "VEH0040",
+        "fuelAmount": 172.62,
+        "fuelCost": 19047.87,
+        "transactionDate": "2026-02-07"
+    },
+    {
+        "transactionId": "FT0555",
+        "vehicleId": "VEH0656",
+        "fuelAmount": 79.77,
+        "fuelCost": 12011.82,
+        "transactionDate": "2026-06-03"
+    },
+    {
+        "transactionId": "FT0556",
+        "vehicleId": "VEH0793",
+        "fuelAmount": 126.48,
+        "fuelCost": 18824.5,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0557",
+        "vehicleId": "VEH0809",
+        "fuelAmount": 140.43,
+        "fuelCost": 10258.08,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0558",
+        "vehicleId": "VEH0217",
+        "fuelAmount": 263.05,
+        "fuelCost": 19123.93,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0559",
+        "vehicleId": "VEH0434",
+        "fuelAmount": 95.56,
+        "fuelCost": 13260.21,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0560",
+        "vehicleId": "VEH0146",
+        "fuelAmount": 39.39,
+        "fuelCost": 8993.77,
+        "transactionDate": "2026-03-18"
+    },
+    {
+        "transactionId": "FT0561",
+        "vehicleId": "VEH0895",
+        "fuelAmount": 219.42,
+        "fuelCost": 17618.85,
+        "transactionDate": "2026-05-15"
+    },
+    {
+        "transactionId": "FT0562",
+        "vehicleId": "VEH0220",
+        "fuelAmount": 207.5,
+        "fuelCost": 6299.77,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0563",
+        "vehicleId": "VEH0095",
+        "fuelAmount": 270.59,
+        "fuelCost": 9427.88,
+        "transactionDate": "2026-03-18"
+    },
+    {
+        "transactionId": "FT0564",
+        "vehicleId": "VEH0169",
+        "fuelAmount": 75.61,
+        "fuelCost": 18925.92,
+        "transactionDate": "2026-05-04"
+    },
+    {
+        "transactionId": "FT0565",
+        "vehicleId": "VEH0487",
+        "fuelAmount": 169.94,
+        "fuelCost": 16001.36,
+        "transactionDate": "2026-06-28"
+    },
+    {
+        "transactionId": "FT0566",
+        "vehicleId": "VEH0448",
+        "fuelAmount": 119.31,
+        "fuelCost": 14318.68,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0567",
+        "vehicleId": "VEH0843",
+        "fuelAmount": 22.78,
+        "fuelCost": 15986.84,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0568",
+        "vehicleId": "VEH0204",
+        "fuelAmount": 41.79,
+        "fuelCost": 13857.31,
+        "transactionDate": "2026-06-07"
+    },
+    {
+        "transactionId": "FT0569",
+        "vehicleId": "VEH0149",
+        "fuelAmount": 110.65,
+        "fuelCost": 19747.81,
+        "transactionDate": "2026-03-23"
+    },
+    {
+        "transactionId": "FT0570",
+        "vehicleId": "VEH0015",
+        "fuelAmount": 62.14,
+        "fuelCost": 9985.19,
+        "transactionDate": "2026-02-07"
+    },
+    {
+        "transactionId": "FT0571",
+        "vehicleId": "VEH0512",
+        "fuelAmount": 262.0,
+        "fuelCost": 3601.73,
+        "transactionDate": "2026-06-22"
+    },
+    {
+        "transactionId": "FT0572",
+        "vehicleId": "VEH0417",
+        "fuelAmount": 93.58,
+        "fuelCost": 14862.29,
+        "transactionDate": "2026-04-26"
+    },
+    {
+        "transactionId": "FT0573",
+        "vehicleId": "VEH0966",
+        "fuelAmount": 253.1,
+        "fuelCost": 3825.77,
+        "transactionDate": "2026-04-26"
+    },
+    {
+        "transactionId": "FT0574",
+        "vehicleId": "VEH0655",
+        "fuelAmount": 291.45,
+        "fuelCost": 3302.75,
+        "transactionDate": "2026-02-25"
+    },
+    {
+        "transactionId": "FT0575",
+        "vehicleId": "VEH0764",
+        "fuelAmount": 294.13,
+        "fuelCost": 9273.26,
+        "transactionDate": "2026-05-20"
+    },
+    {
+        "transactionId": "FT0576",
+        "vehicleId": "VEH0793",
+        "fuelAmount": 66.51,
+        "fuelCost": 8484.8,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0577",
+        "vehicleId": "VEH0215",
+        "fuelAmount": 286.67,
+        "fuelCost": 19477.27,
+        "transactionDate": "2026-05-28"
+    },
+    {
+        "transactionId": "FT0578",
+        "vehicleId": "VEH0979",
+        "fuelAmount": 24.02,
+        "fuelCost": 16554.92,
+        "transactionDate": "2026-01-05"
+    },
+    {
+        "transactionId": "FT0579",
+        "vehicleId": "VEH0310",
+        "fuelAmount": 271.06,
+        "fuelCost": 10788.58,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0580",
+        "vehicleId": "VEH0717",
+        "fuelAmount": 159.76,
+        "fuelCost": 19982.39,
+        "transactionDate": "2026-04-16"
+    },
+    {
+        "transactionId": "FT0581",
+        "vehicleId": "VEH0421",
+        "fuelAmount": 118.48,
+        "fuelCost": 16821.44,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0582",
+        "vehicleId": "VEH0536",
+        "fuelAmount": 292.74,
+        "fuelCost": 7712.79,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0583",
+        "vehicleId": "VEH0470",
+        "fuelAmount": 139.95,
+        "fuelCost": 4772.56,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0584",
+        "vehicleId": "VEH0167",
+        "fuelAmount": 171.97,
+        "fuelCost": 8558.92,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0585",
+        "vehicleId": "VEH0706",
+        "fuelAmount": 210.48,
+        "fuelCost": 13230.98,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0586",
+        "vehicleId": "VEH0636",
+        "fuelAmount": 282.61,
+        "fuelCost": 18258.83,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0587",
+        "vehicleId": "VEH0090",
+        "fuelAmount": 245.66,
+        "fuelCost": 3420.52,
+        "transactionDate": "2026-06-16"
+    },
+    {
+        "transactionId": "FT0588",
+        "vehicleId": "VEH0017",
+        "fuelAmount": 192.55,
+        "fuelCost": 9108.67,
+        "transactionDate": "2026-05-08"
+    },
+    {
+        "transactionId": "FT0589",
+        "vehicleId": "VEH0768",
+        "fuelAmount": 230.48,
+        "fuelCost": 18653.73,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0590",
+        "vehicleId": "VEH0649",
+        "fuelAmount": 144.35,
+        "fuelCost": 12252.82,
+        "transactionDate": "2026-01-09"
+    },
+    {
+        "transactionId": "FT0591",
+        "vehicleId": "VEH0684",
+        "fuelAmount": 101.17,
+        "fuelCost": 9281.86,
+        "transactionDate": "2026-02-27"
+    },
+    {
+        "transactionId": "FT0592",
+        "vehicleId": "VEH0796",
+        "fuelAmount": 147.3,
+        "fuelCost": 8549.98,
+        "transactionDate": "2026-02-20"
+    },
+    {
+        "transactionId": "FT0593",
+        "vehicleId": "VEH0877",
+        "fuelAmount": 151.48,
+        "fuelCost": 3802.15,
+        "transactionDate": "2026-04-29"
+    },
+    {
+        "transactionId": "FT0594",
+        "vehicleId": "VEH0423",
+        "fuelAmount": 274.24,
+        "fuelCost": 13429.9,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0595",
+        "vehicleId": "VEH0008",
+        "fuelAmount": 283.09,
+        "fuelCost": 15970.63,
+        "transactionDate": "2026-05-10"
+    },
+    {
+        "transactionId": "FT0596",
+        "vehicleId": "VEH0291",
+        "fuelAmount": 94.93,
+        "fuelCost": 13685.61,
+        "transactionDate": "2026-03-20"
+    },
+    {
+        "transactionId": "FT0597",
+        "vehicleId": "VEH0859",
+        "fuelAmount": 272.75,
+        "fuelCost": 18322.75,
+        "transactionDate": "2026-06-22"
+    },
+    {
+        "transactionId": "FT0598",
+        "vehicleId": "VEH0248",
+        "fuelAmount": 21.16,
+        "fuelCost": 18317.59,
+        "transactionDate": "2026-01-09"
+    },
+    {
+        "transactionId": "FT0599",
+        "vehicleId": "VEH0016",
+        "fuelAmount": 27.35,
+        "fuelCost": 16124.44,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0600",
+        "vehicleId": "VEH0840",
+        "fuelAmount": 227.55,
+        "fuelCost": 7373.21,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0601",
+        "vehicleId": "VEH0983",
+        "fuelAmount": 180.21,
+        "fuelCost": 9455.36,
+        "transactionDate": "2026-05-23"
+    },
+    {
+        "transactionId": "FT0602",
+        "vehicleId": "VEH0997",
+        "fuelAmount": 129.58,
+        "fuelCost": 12900.96,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0603",
+        "vehicleId": "VEH0849",
+        "fuelAmount": 34.44,
+        "fuelCost": 18740.9,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0604",
+        "vehicleId": "VEH0132",
+        "fuelAmount": 283.03,
+        "fuelCost": 8722.62,
+        "transactionDate": "2026-02-14"
+    },
+    {
+        "transactionId": "FT0605",
+        "vehicleId": "VEH0413",
+        "fuelAmount": 273.17,
+        "fuelCost": 11069.63,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0606",
+        "vehicleId": "VEH0237",
+        "fuelAmount": 47.88,
+        "fuelCost": 16321.68,
+        "transactionDate": "2026-05-10"
+    },
+    {
+        "transactionId": "FT0607",
+        "vehicleId": "VEH0122",
+        "fuelAmount": 196.8,
+        "fuelCost": 16009.2,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0608",
+        "vehicleId": "VEH0939",
+        "fuelAmount": 92.86,
+        "fuelCost": 11728.75,
+        "transactionDate": "2026-03-24"
+    },
+    {
+        "transactionId": "FT0609",
+        "vehicleId": "VEH0209",
+        "fuelAmount": 46.11,
+        "fuelCost": 1974.34,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0610",
+        "vehicleId": "VEH0644",
+        "fuelAmount": 235.61,
+        "fuelCost": 4331.4,
+        "transactionDate": "2026-06-08"
+    },
+    {
+        "transactionId": "FT0611",
+        "vehicleId": "VEH0725",
+        "fuelAmount": 172.23,
+        "fuelCost": 19489.4,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0612",
+        "vehicleId": "VEH0392",
+        "fuelAmount": 27.08,
+        "fuelCost": 15082.13,
+        "transactionDate": "2026-04-27"
+    },
+    {
+        "transactionId": "FT0613",
+        "vehicleId": "VEH0650",
+        "fuelAmount": 196.82,
+        "fuelCost": 8125.25,
+        "transactionDate": "2026-03-03"
+    },
+    {
+        "transactionId": "FT0614",
+        "vehicleId": "VEH0669",
+        "fuelAmount": 271.41,
+        "fuelCost": 6993.07,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0615",
+        "vehicleId": "VEH0861",
+        "fuelAmount": 88.67,
+        "fuelCost": 15930.54,
+        "transactionDate": "2026-04-07"
+    },
+    {
+        "transactionId": "FT0616",
+        "vehicleId": "VEH0789",
+        "fuelAmount": 92.93,
+        "fuelCost": 2457.35,
+        "transactionDate": "2026-01-22"
+    },
+    {
+        "transactionId": "FT0617",
+        "vehicleId": "VEH0958",
+        "fuelAmount": 60.26,
+        "fuelCost": 1928.11,
+        "transactionDate": "2026-05-29"
+    },
+    {
+        "transactionId": "FT0618",
+        "vehicleId": "VEH0888",
+        "fuelAmount": 48.96,
+        "fuelCost": 9993.86,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0619",
+        "vehicleId": "VEH0126",
+        "fuelAmount": 49.98,
+        "fuelCost": 6725.57,
+        "transactionDate": "2026-02-16"
+    },
+    {
+        "transactionId": "FT0620",
+        "vehicleId": "VEH0096",
+        "fuelAmount": 41.67,
+        "fuelCost": 17125.54,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0621",
+        "vehicleId": "VEH0401",
+        "fuelAmount": 48.19,
+        "fuelCost": 16215.67,
+        "transactionDate": "2026-04-16"
+    },
+    {
+        "transactionId": "FT0622",
+        "vehicleId": "VEH0076",
+        "fuelAmount": 156.22,
+        "fuelCost": 13075.13,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0623",
+        "vehicleId": "VEH0704",
+        "fuelAmount": 137.57,
+        "fuelCost": 17959.7,
+        "transactionDate": "2026-06-12"
+    },
+    {
+        "transactionId": "FT0624",
+        "vehicleId": "VEH0931",
+        "fuelAmount": 146.25,
+        "fuelCost": 4480.42,
+        "transactionDate": "2026-03-18"
+    },
+    {
+        "transactionId": "FT0625",
+        "vehicleId": "VEH0011",
+        "fuelAmount": 273.02,
+        "fuelCost": 13703.83,
+        "transactionDate": "2026-06-11"
+    },
+    {
+        "transactionId": "FT0626",
+        "vehicleId": "VEH0622",
+        "fuelAmount": 259.35,
+        "fuelCost": 3668.33,
+        "transactionDate": "2026-03-29"
+    },
+    {
+        "transactionId": "FT0627",
+        "vehicleId": "VEH0356",
+        "fuelAmount": 155.5,
+        "fuelCost": 12859.09,
+        "transactionDate": "2026-05-20"
+    },
+    {
+        "transactionId": "FT0628",
+        "vehicleId": "VEH0006",
+        "fuelAmount": 64.35,
+        "fuelCost": 15221.39,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0629",
+        "vehicleId": "VEH0198",
+        "fuelAmount": 189.71,
+        "fuelCost": 11415.15,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0630",
+        "vehicleId": "VEH0525",
+        "fuelAmount": 233.07,
+        "fuelCost": 5501.67,
+        "transactionDate": "2026-04-04"
+    },
+    {
+        "transactionId": "FT0631",
+        "vehicleId": "VEH0118",
+        "fuelAmount": 271.6,
+        "fuelCost": 2045.71,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0632",
+        "vehicleId": "VEH0226",
+        "fuelAmount": 43.36,
+        "fuelCost": 14294.63,
+        "transactionDate": "2026-02-02"
+    },
+    {
+        "transactionId": "FT0633",
+        "vehicleId": "VEH0275",
+        "fuelAmount": 96.63,
+        "fuelCost": 5185.89,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0634",
+        "vehicleId": "VEH0357",
+        "fuelAmount": 218.26,
+        "fuelCost": 13560.6,
+        "transactionDate": "2026-04-30"
+    },
+    {
+        "transactionId": "FT0635",
+        "vehicleId": "VEH0764",
+        "fuelAmount": 246.52,
+        "fuelCost": 9567.15,
+        "transactionDate": "2026-04-13"
+    },
+    {
+        "transactionId": "FT0636",
+        "vehicleId": "VEH0945",
+        "fuelAmount": 74.06,
+        "fuelCost": 4699.75,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0637",
+        "vehicleId": "VEH0867",
+        "fuelAmount": 268.45,
+        "fuelCost": 6700.03,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0638",
+        "vehicleId": "VEH0106",
+        "fuelAmount": 183.42,
+        "fuelCost": 15679.3,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0639",
+        "vehicleId": "VEH0170",
+        "fuelAmount": 242.35,
+        "fuelCost": 19144.6,
+        "transactionDate": "2026-05-05"
+    },
+    {
+        "transactionId": "FT0640",
+        "vehicleId": "VEH0444",
+        "fuelAmount": 267.2,
+        "fuelCost": 9339.14,
+        "transactionDate": "2026-03-11"
+    },
+    {
+        "transactionId": "FT0641",
+        "vehicleId": "VEH0836",
+        "fuelAmount": 109.25,
+        "fuelCost": 3489.84,
+        "transactionDate": "2026-04-09"
+    },
+    {
+        "transactionId": "FT0642",
+        "vehicleId": "VEH0440",
+        "fuelAmount": 75.92,
+        "fuelCost": 8028.94,
+        "transactionDate": "2026-06-11"
+    },
+    {
+        "transactionId": "FT0643",
+        "vehicleId": "VEH0840",
+        "fuelAmount": 37.99,
+        "fuelCost": 4594.11,
+        "transactionDate": "2026-01-09"
+    },
+    {
+        "transactionId": "FT0644",
+        "vehicleId": "VEH0982",
+        "fuelAmount": 163.18,
+        "fuelCost": 12357.08,
+        "transactionDate": "2026-03-17"
+    },
+    {
+        "transactionId": "FT0645",
+        "vehicleId": "VEH0619",
+        "fuelAmount": 251.47,
+        "fuelCost": 13434.31,
+        "transactionDate": "2026-05-16"
+    },
+    {
+        "transactionId": "FT0646",
+        "vehicleId": "VEH0361",
+        "fuelAmount": 131.53,
+        "fuelCost": 3621.02,
+        "transactionDate": "2026-03-24"
+    },
+    {
+        "transactionId": "FT0647",
+        "vehicleId": "VEH0440",
+        "fuelAmount": 241.45,
+        "fuelCost": 8118.27,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0648",
+        "vehicleId": "VEH0221",
+        "fuelAmount": 203.95,
+        "fuelCost": 8381.34,
+        "transactionDate": "2026-03-22"
+    },
+    {
+        "transactionId": "FT0649",
+        "vehicleId": "VEH0126",
+        "fuelAmount": 22.7,
+        "fuelCost": 14233.41,
+        "transactionDate": "2026-03-26"
+    },
+    {
+        "transactionId": "FT0650",
+        "vehicleId": "VEH0219",
+        "fuelAmount": 150.31,
+        "fuelCost": 16211.93,
+        "transactionDate": "2026-03-01"
+    },
+    {
+        "transactionId": "FT0651",
+        "vehicleId": "VEH0576",
+        "fuelAmount": 38.55,
+        "fuelCost": 6746.86,
+        "transactionDate": "2026-02-24"
+    },
+    {
+        "transactionId": "FT0652",
+        "vehicleId": "VEH0540",
+        "fuelAmount": 80.89,
+        "fuelCost": 11877.74,
+        "transactionDate": "2026-06-05"
+    },
+    {
+        "transactionId": "FT0653",
+        "vehicleId": "VEH0969",
+        "fuelAmount": 267.34,
+        "fuelCost": 17408.38,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0654",
+        "vehicleId": "VEH0588",
+        "fuelAmount": 269.95,
+        "fuelCost": 9302.38,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0655",
+        "vehicleId": "VEH0326",
+        "fuelAmount": 247.75,
+        "fuelCost": 5165.78,
+        "transactionDate": "2026-01-13"
+    },
+    {
+        "transactionId": "FT0656",
+        "vehicleId": "VEH0822",
+        "fuelAmount": 158.3,
+        "fuelCost": 2365.65,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0657",
+        "vehicleId": "VEH0432",
+        "fuelAmount": 53.39,
+        "fuelCost": 9876.52,
+        "transactionDate": "2026-06-03"
+    },
+    {
+        "transactionId": "FT0658",
+        "vehicleId": "VEH0335",
+        "fuelAmount": 185.53,
+        "fuelCost": 5873.81,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0659",
+        "vehicleId": "VEH0292",
+        "fuelAmount": 24.99,
+        "fuelCost": 15991.15,
+        "transactionDate": "2026-05-28"
+    },
+    {
+        "transactionId": "FT0660",
+        "vehicleId": "VEH0005",
+        "fuelAmount": 275.26,
+        "fuelCost": 6760.77,
+        "transactionDate": "2026-04-14"
+    },
+    {
+        "transactionId": "FT0661",
+        "vehicleId": "VEH0038",
+        "fuelAmount": 270.83,
+        "fuelCost": 18483.64,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0662",
+        "vehicleId": "VEH0346",
+        "fuelAmount": 200.54,
+        "fuelCost": 2784.9,
+        "transactionDate": "2026-01-25"
+    },
+    {
+        "transactionId": "FT0663",
+        "vehicleId": "VEH0850",
+        "fuelAmount": 244.7,
+        "fuelCost": 14880.19,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0664",
+        "vehicleId": "VEH0325",
+        "fuelAmount": 231.03,
+        "fuelCost": 8906.37,
+        "transactionDate": "2026-05-23"
+    },
+    {
+        "transactionId": "FT0665",
+        "vehicleId": "VEH0794",
+        "fuelAmount": 107.69,
+        "fuelCost": 12827.93,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0666",
+        "vehicleId": "VEH0306",
+        "fuelAmount": 215.01,
+        "fuelCost": 9909.76,
+        "transactionDate": "2026-06-14"
+    },
+    {
+        "transactionId": "FT0667",
+        "vehicleId": "VEH0991",
+        "fuelAmount": 274.93,
+        "fuelCost": 17096.9,
+        "transactionDate": "2026-06-08"
+    },
+    {
+        "transactionId": "FT0668",
+        "vehicleId": "VEH0106",
+        "fuelAmount": 28.2,
+        "fuelCost": 2384.93,
+        "transactionDate": "2026-01-03"
+    },
+    {
+        "transactionId": "FT0669",
+        "vehicleId": "VEH0143",
+        "fuelAmount": 49.44,
+        "fuelCost": 7472.89,
+        "transactionDate": "2026-06-26"
+    },
+    {
+        "transactionId": "FT0670",
+        "vehicleId": "VEH0742",
+        "fuelAmount": 141.99,
+        "fuelCost": 4648.54,
+        "transactionDate": "2026-02-18"
+    },
+    {
+        "transactionId": "FT0671",
+        "vehicleId": "VEH0742",
+        "fuelAmount": 272.64,
+        "fuelCost": 8324.27,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0672",
+        "vehicleId": "VEH0006",
+        "fuelAmount": 281.55,
+        "fuelCost": 17558.28,
+        "transactionDate": "2026-03-08"
+    },
+    {
+        "transactionId": "FT0673",
+        "vehicleId": "VEH0905",
+        "fuelAmount": 239.78,
+        "fuelCost": 3549.87,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0674",
+        "vehicleId": "VEH0077",
+        "fuelAmount": 93.84,
+        "fuelCost": 14226.55,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0675",
+        "vehicleId": "VEH0277",
+        "fuelAmount": 215.63,
+        "fuelCost": 18609.88,
+        "transactionDate": "2026-05-30"
+    },
+    {
+        "transactionId": "FT0676",
+        "vehicleId": "VEH0472",
+        "fuelAmount": 53.57,
+        "fuelCost": 7407.65,
+        "transactionDate": "2026-02-07"
+    },
+    {
+        "transactionId": "FT0677",
+        "vehicleId": "VEH0772",
+        "fuelAmount": 183.56,
+        "fuelCost": 17227.84,
+        "transactionDate": "2026-04-16"
+    },
+    {
+        "transactionId": "FT0678",
+        "vehicleId": "VEH0653",
+        "fuelAmount": 145.1,
+        "fuelCost": 3763.91,
+        "transactionDate": "2026-05-16"
+    },
+    {
+        "transactionId": "FT0679",
+        "vehicleId": "VEH0247",
+        "fuelAmount": 181.81,
+        "fuelCost": 13733.48,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0680",
+        "vehicleId": "VEH0330",
+        "fuelAmount": 236.34,
+        "fuelCost": 10430.07,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0681",
+        "vehicleId": "VEH0271",
+        "fuelAmount": 234.54,
+        "fuelCost": 14660.56,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0682",
+        "vehicleId": "VEH0572",
+        "fuelAmount": 253.95,
+        "fuelCost": 5983.96,
+        "transactionDate": "2026-06-15"
+    },
+    {
+        "transactionId": "FT0683",
+        "vehicleId": "VEH0753",
+        "fuelAmount": 259.64,
+        "fuelCost": 14356.85,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0684",
+        "vehicleId": "VEH0996",
+        "fuelAmount": 158.49,
+        "fuelCost": 5430.8,
+        "transactionDate": "2026-06-21"
+    },
+    {
+        "transactionId": "FT0685",
+        "vehicleId": "VEH0222",
+        "fuelAmount": 151.08,
+        "fuelCost": 8623.61,
+        "transactionDate": "2026-05-05"
+    },
+    {
+        "transactionId": "FT0686",
+        "vehicleId": "VEH0108",
+        "fuelAmount": 115.33,
+        "fuelCost": 16558.92,
+        "transactionDate": "2026-05-16"
+    },
+    {
+        "transactionId": "FT0687",
+        "vehicleId": "VEH0527",
+        "fuelAmount": 260.37,
+        "fuelCost": 15569.03,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0688",
+        "vehicleId": "VEH0726",
+        "fuelAmount": 147.13,
+        "fuelCost": 4348.98,
+        "transactionDate": "2026-05-10"
+    },
+    {
+        "transactionId": "FT0689",
+        "vehicleId": "VEH0109",
+        "fuelAmount": 275.96,
+        "fuelCost": 5547.52,
+        "transactionDate": "2026-04-04"
+    },
+    {
+        "transactionId": "FT0690",
+        "vehicleId": "VEH0395",
+        "fuelAmount": 293.02,
+        "fuelCost": 17555.39,
+        "transactionDate": "2026-05-12"
+    },
+    {
+        "transactionId": "FT0691",
+        "vehicleId": "VEH0208",
+        "fuelAmount": 238.41,
+        "fuelCost": 4977.14,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0692",
+        "vehicleId": "VEH0434",
+        "fuelAmount": 65.97,
+        "fuelCost": 7182.22,
+        "transactionDate": "2026-05-28"
+    },
+    {
+        "transactionId": "FT0693",
+        "vehicleId": "VEH0664",
+        "fuelAmount": 48.58,
+        "fuelCost": 10027.65,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0694",
+        "vehicleId": "VEH0763",
+        "fuelAmount": 50.86,
+        "fuelCost": 1806.88,
+        "transactionDate": "2026-04-28"
+    },
+    {
+        "transactionId": "FT0695",
+        "vehicleId": "VEH0192",
+        "fuelAmount": 94.69,
+        "fuelCost": 10310.45,
+        "transactionDate": "2026-05-16"
+    },
+    {
+        "transactionId": "FT0696",
+        "vehicleId": "VEH0464",
+        "fuelAmount": 118.55,
+        "fuelCost": 3689.03,
+        "transactionDate": "2026-05-21"
+    },
+    {
+        "transactionId": "FT0697",
+        "vehicleId": "VEH0087",
+        "fuelAmount": 119.24,
+        "fuelCost": 5423.22,
+        "transactionDate": "2026-04-12"
+    },
+    {
+        "transactionId": "FT0698",
+        "vehicleId": "VEH0515",
+        "fuelAmount": 140.64,
+        "fuelCost": 7674.18,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0699",
+        "vehicleId": "VEH0280",
+        "fuelAmount": 123.54,
+        "fuelCost": 2408.99,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0700",
+        "vehicleId": "VEH0750",
+        "fuelAmount": 279.85,
+        "fuelCost": 5087.74,
+        "transactionDate": "2026-02-18"
+    },
+    {
+        "transactionId": "FT0701",
+        "vehicleId": "VEH0413",
+        "fuelAmount": 69.46,
+        "fuelCost": 6604.63,
+        "transactionDate": "2026-06-05"
+    },
+    {
+        "transactionId": "FT0702",
+        "vehicleId": "VEH0506",
+        "fuelAmount": 165.21,
+        "fuelCost": 3519.91,
+        "transactionDate": "2026-01-13"
+    },
+    {
+        "transactionId": "FT0703",
+        "vehicleId": "VEH0662",
+        "fuelAmount": 89.7,
+        "fuelCost": 3555.03,
+        "transactionDate": "2026-01-30"
+    },
+    {
+        "transactionId": "FT0704",
+        "vehicleId": "VEH0055",
+        "fuelAmount": 270.62,
+        "fuelCost": 12141.76,
+        "transactionDate": "2026-03-03"
+    },
+    {
+        "transactionId": "FT0705",
+        "vehicleId": "VEH0068",
+        "fuelAmount": 169.0,
+        "fuelCost": 6596.0,
+        "transactionDate": "2026-06-08"
+    },
+    {
+        "transactionId": "FT0706",
+        "vehicleId": "VEH0717",
+        "fuelAmount": 220.43,
+        "fuelCost": 8750.3,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0707",
+        "vehicleId": "VEH0226",
+        "fuelAmount": 225.5,
+        "fuelCost": 17771.26,
+        "transactionDate": "2026-03-10"
+    },
+    {
+        "transactionId": "FT0708",
+        "vehicleId": "VEH0508",
+        "fuelAmount": 77.6,
+        "fuelCost": 16035.96,
+        "transactionDate": "2026-03-30"
+    },
+    {
+        "transactionId": "FT0709",
+        "vehicleId": "VEH0653",
+        "fuelAmount": 100.64,
+        "fuelCost": 12531.8,
+        "transactionDate": "2026-01-01"
+    },
+    {
+        "transactionId": "FT0710",
+        "vehicleId": "VEH0097",
+        "fuelAmount": 71.82,
+        "fuelCost": 18293.98,
+        "transactionDate": "2026-06-09"
+    },
+    {
+        "transactionId": "FT0711",
+        "vehicleId": "VEH0489",
+        "fuelAmount": 226.95,
+        "fuelCost": 17272.43,
+        "transactionDate": "2026-06-26"
+    },
+    {
+        "transactionId": "FT0712",
+        "vehicleId": "VEH0245",
+        "fuelAmount": 67.67,
+        "fuelCost": 14106.69,
+        "transactionDate": "2026-02-12"
+    },
+    {
+        "transactionId": "FT0713",
+        "vehicleId": "VEH0192",
+        "fuelAmount": 113.0,
+        "fuelCost": 9921.5,
+        "transactionDate": "2026-01-04"
+    },
+    {
+        "transactionId": "FT0714",
+        "vehicleId": "VEH0683",
+        "fuelAmount": 152.89,
+        "fuelCost": 7680.0,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0715",
+        "vehicleId": "VEH0998",
+        "fuelAmount": 93.87,
+        "fuelCost": 2924.08,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0716",
+        "vehicleId": "VEH0779",
+        "fuelAmount": 258.87,
+        "fuelCost": 12489.1,
+        "transactionDate": "2026-05-02"
+    },
+    {
+        "transactionId": "FT0717",
+        "vehicleId": "VEH0598",
+        "fuelAmount": 20.28,
+        "fuelCost": 17654.54,
+        "transactionDate": "2026-05-01"
+    },
+    {
+        "transactionId": "FT0718",
+        "vehicleId": "VEH0113",
+        "fuelAmount": 32.65,
+        "fuelCost": 1821.73,
+        "transactionDate": "2026-06-24"
+    },
+    {
+        "transactionId": "FT0719",
+        "vehicleId": "VEH0298",
+        "fuelAmount": 253.9,
+        "fuelCost": 11217.48,
+        "transactionDate": "2026-02-12"
+    },
+    {
+        "transactionId": "FT0720",
+        "vehicleId": "VEH0774",
+        "fuelAmount": 61.04,
+        "fuelCost": 3237.34,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0721",
+        "vehicleId": "VEH0824",
+        "fuelAmount": 226.13,
+        "fuelCost": 9873.4,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0722",
+        "vehicleId": "VEH0559",
+        "fuelAmount": 92.06,
+        "fuelCost": 10500.13,
+        "transactionDate": "2026-04-04"
+    },
+    {
+        "transactionId": "FT0723",
+        "vehicleId": "VEH0470",
+        "fuelAmount": 23.8,
+        "fuelCost": 8023.59,
+        "transactionDate": "2026-03-27"
+    },
+    {
+        "transactionId": "FT0724",
+        "vehicleId": "VEH0913",
+        "fuelAmount": 164.99,
+        "fuelCost": 13782.83,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0725",
+        "vehicleId": "VEH0496",
+        "fuelAmount": 51.57,
+        "fuelCost": 14187.01,
+        "transactionDate": "2026-06-13"
+    },
+    {
+        "transactionId": "FT0726",
+        "vehicleId": "VEH0022",
+        "fuelAmount": 61.41,
+        "fuelCost": 9090.9,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0727",
+        "vehicleId": "VEH0676",
+        "fuelAmount": 298.34,
+        "fuelCost": 8108.1,
+        "transactionDate": "2026-01-08"
+    },
+    {
+        "transactionId": "FT0728",
+        "vehicleId": "VEH0251",
+        "fuelAmount": 181.72,
+        "fuelCost": 14372.41,
+        "transactionDate": "2026-04-21"
+    },
+    {
+        "transactionId": "FT0729",
+        "vehicleId": "VEH0369",
+        "fuelAmount": 77.77,
+        "fuelCost": 3151.57,
+        "transactionDate": "2026-04-07"
+    },
+    {
+        "transactionId": "FT0730",
+        "vehicleId": "VEH0655",
+        "fuelAmount": 50.22,
+        "fuelCost": 6567.59,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0731",
+        "vehicleId": "VEH0696",
+        "fuelAmount": 172.58,
+        "fuelCost": 18379.22,
+        "transactionDate": "2026-05-15"
+    },
+    {
+        "transactionId": "FT0732",
+        "vehicleId": "VEH0180",
+        "fuelAmount": 94.29,
+        "fuelCost": 14062.73,
+        "transactionDate": "2026-03-26"
+    },
+    {
+        "transactionId": "FT0733",
+        "vehicleId": "VEH0401",
+        "fuelAmount": 184.96,
+        "fuelCost": 18987.43,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0734",
+        "vehicleId": "VEH0317",
+        "fuelAmount": 73.36,
+        "fuelCost": 12221.06,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0735",
+        "vehicleId": "VEH0352",
+        "fuelAmount": 253.57,
+        "fuelCost": 3774.78,
+        "transactionDate": "2026-04-27"
+    },
+    {
+        "transactionId": "FT0736",
+        "vehicleId": "VEH0581",
+        "fuelAmount": 291.08,
+        "fuelCost": 16158.3,
+        "transactionDate": "2026-03-15"
+    },
+    {
+        "transactionId": "FT0737",
+        "vehicleId": "VEH0113",
+        "fuelAmount": 291.45,
+        "fuelCost": 10730.15,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0738",
+        "vehicleId": "VEH0151",
+        "fuelAmount": 150.57,
+        "fuelCost": 4279.21,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0739",
+        "vehicleId": "VEH0639",
+        "fuelAmount": 176.28,
+        "fuelCost": 4508.23,
+        "transactionDate": "2026-05-05"
+    },
+    {
+        "transactionId": "FT0740",
+        "vehicleId": "VEH0296",
+        "fuelAmount": 38.09,
+        "fuelCost": 6952.44,
+        "transactionDate": "2026-04-27"
+    },
+    {
+        "transactionId": "FT0741",
+        "vehicleId": "VEH0042",
+        "fuelAmount": 80.85,
+        "fuelCost": 16771.21,
+        "transactionDate": "2026-02-01"
+    },
+    {
+        "transactionId": "FT0742",
+        "vehicleId": "VEH0055",
+        "fuelAmount": 156.74,
+        "fuelCost": 1594.17,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0743",
+        "vehicleId": "VEH0677",
+        "fuelAmount": 253.55,
+        "fuelCost": 2423.19,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0744",
+        "vehicleId": "VEH0359",
+        "fuelAmount": 266.04,
+        "fuelCost": 16027.37,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0745",
+        "vehicleId": "VEH0682",
+        "fuelAmount": 288.39,
+        "fuelCost": 11873.86,
+        "transactionDate": "2026-01-23"
+    },
+    {
+        "transactionId": "FT0746",
+        "vehicleId": "VEH0731",
+        "fuelAmount": 95.79,
+        "fuelCost": 19924.41,
+        "transactionDate": "2026-02-20"
+    },
+    {
+        "transactionId": "FT0747",
+        "vehicleId": "VEH0443",
+        "fuelAmount": 183.86,
+        "fuelCost": 2993.28,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0748",
+        "vehicleId": "VEH0033",
+        "fuelAmount": 152.49,
+        "fuelCost": 8060.7,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0749",
+        "vehicleId": "VEH0653",
+        "fuelAmount": 128.15,
+        "fuelCost": 8883.6,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0750",
+        "vehicleId": "VEH0915",
+        "fuelAmount": 93.15,
+        "fuelCost": 7087.42,
+        "transactionDate": "2026-03-21"
+    },
+    {
+        "transactionId": "FT0751",
+        "vehicleId": "VEH0178",
+        "fuelAmount": 177.89,
+        "fuelCost": 14060.08,
+        "transactionDate": "2026-03-24"
+    },
+    {
+        "transactionId": "FT0752",
+        "vehicleId": "VEH0824",
+        "fuelAmount": 181.89,
+        "fuelCost": 14141.44,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0753",
+        "vehicleId": "VEH0257",
+        "fuelAmount": 57.99,
+        "fuelCost": 11754.25,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0754",
+        "vehicleId": "VEH0313",
+        "fuelAmount": 43.97,
+        "fuelCost": 11983.3,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0755",
+        "vehicleId": "VEH0473",
+        "fuelAmount": 172.83,
+        "fuelCost": 8455.37,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0756",
+        "vehicleId": "VEH0099",
+        "fuelAmount": 58.81,
+        "fuelCost": 9675.17,
+        "transactionDate": "2026-03-22"
+    },
+    {
+        "transactionId": "FT0757",
+        "vehicleId": "VEH0516",
+        "fuelAmount": 281.77,
+        "fuelCost": 14683.07,
+        "transactionDate": "2026-04-30"
+    },
+    {
+        "transactionId": "FT0758",
+        "vehicleId": "VEH0363",
+        "fuelAmount": 139.75,
+        "fuelCost": 9279.35,
+        "transactionDate": "2026-04-16"
+    },
+    {
+        "transactionId": "FT0759",
+        "vehicleId": "VEH0473",
+        "fuelAmount": 27.75,
+        "fuelCost": 11839.82,
+        "transactionDate": "2026-04-18"
+    },
+    {
+        "transactionId": "FT0760",
+        "vehicleId": "VEH0091",
+        "fuelAmount": 231.64,
+        "fuelCost": 12881.36,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0761",
+        "vehicleId": "VEH0806",
+        "fuelAmount": 87.94,
+        "fuelCost": 10975.83,
+        "transactionDate": "2026-02-02"
+    },
+    {
+        "transactionId": "FT0762",
+        "vehicleId": "VEH0636",
+        "fuelAmount": 172.12,
+        "fuelCost": 11963.13,
+        "transactionDate": "2026-03-17"
+    },
+    {
+        "transactionId": "FT0763",
+        "vehicleId": "VEH0055",
+        "fuelAmount": 231.49,
+        "fuelCost": 8764.2,
+        "transactionDate": "2026-04-14"
+    },
+    {
+        "transactionId": "FT0764",
+        "vehicleId": "VEH0687",
+        "fuelAmount": 21.67,
+        "fuelCost": 16438.4,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0765",
+        "vehicleId": "VEH0472",
+        "fuelAmount": 254.98,
+        "fuelCost": 3066.19,
+        "transactionDate": "2026-03-11"
+    },
+    {
+        "transactionId": "FT0766",
+        "vehicleId": "VEH0850",
+        "fuelAmount": 296.13,
+        "fuelCost": 3480.4,
+        "transactionDate": "2026-06-02"
+    },
+    {
+        "transactionId": "FT0767",
+        "vehicleId": "VEH0100",
+        "fuelAmount": 250.14,
+        "fuelCost": 11960.7,
+        "transactionDate": "2026-06-26"
+    },
+    {
+        "transactionId": "FT0768",
+        "vehicleId": "VEH0340",
+        "fuelAmount": 262.01,
+        "fuelCost": 3746.69,
+        "transactionDate": "2026-05-30"
+    },
+    {
+        "transactionId": "FT0769",
+        "vehicleId": "VEH0691",
+        "fuelAmount": 163.03,
+        "fuelCost": 14763.6,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0770",
+        "vehicleId": "VEH0210",
+        "fuelAmount": 164.55,
+        "fuelCost": 11897.91,
+        "transactionDate": "2026-05-07"
+    },
+    {
+        "transactionId": "FT0771",
+        "vehicleId": "VEH0140",
+        "fuelAmount": 82.59,
+        "fuelCost": 14000.09,
+        "transactionDate": "2026-02-09"
+    },
+    {
+        "transactionId": "FT0772",
+        "vehicleId": "VEH0309",
+        "fuelAmount": 195.91,
+        "fuelCost": 14804.13,
+        "transactionDate": "2026-01-02"
+    },
+    {
+        "transactionId": "FT0773",
+        "vehicleId": "VEH0825",
+        "fuelAmount": 155.79,
+        "fuelCost": 14223.83,
+        "transactionDate": "2026-01-30"
+    },
+    {
+        "transactionId": "FT0774",
+        "vehicleId": "VEH0069",
+        "fuelAmount": 20.01,
+        "fuelCost": 12670.13,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0775",
+        "vehicleId": "VEH0533",
+        "fuelAmount": 47.12,
+        "fuelCost": 5279.43,
+        "transactionDate": "2026-05-02"
+    },
+    {
+        "transactionId": "FT0776",
+        "vehicleId": "VEH0026",
+        "fuelAmount": 253.16,
+        "fuelCost": 9710.59,
+        "transactionDate": "2026-01-15"
+    },
+    {
+        "transactionId": "FT0777",
+        "vehicleId": "VEH0949",
+        "fuelAmount": 54.11,
+        "fuelCost": 8984.31,
+        "transactionDate": "2026-02-17"
+    },
+    {
+        "transactionId": "FT0778",
+        "vehicleId": "VEH0840",
+        "fuelAmount": 85.78,
+        "fuelCost": 17182.97,
+        "transactionDate": "2026-03-08"
+    },
+    {
+        "transactionId": "FT0779",
+        "vehicleId": "VEH0842",
+        "fuelAmount": 191.57,
+        "fuelCost": 9623.9,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0780",
+        "vehicleId": "VEH0632",
+        "fuelAmount": 54.5,
+        "fuelCost": 4205.56,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0781",
+        "vehicleId": "VEH0190",
+        "fuelAmount": 59.67,
+        "fuelCost": 15275.07,
+        "transactionDate": "2026-03-03"
+    },
+    {
+        "transactionId": "FT0782",
+        "vehicleId": "VEH0175",
+        "fuelAmount": 163.22,
+        "fuelCost": 14443.13,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0783",
+        "vehicleId": "VEH0488",
+        "fuelAmount": 154.53,
+        "fuelCost": 6854.81,
+        "transactionDate": "2026-01-26"
+    },
+    {
+        "transactionId": "FT0784",
+        "vehicleId": "VEH0983",
+        "fuelAmount": 184.85,
+        "fuelCost": 8295.78,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0785",
+        "vehicleId": "VEH0401",
+        "fuelAmount": 128.03,
+        "fuelCost": 16297.32,
+        "transactionDate": "2026-04-29"
+    },
+    {
+        "transactionId": "FT0786",
+        "vehicleId": "VEH0427",
+        "fuelAmount": 247.78,
+        "fuelCost": 4241.08,
+        "transactionDate": "2026-03-14"
+    },
+    {
+        "transactionId": "FT0787",
+        "vehicleId": "VEH0469",
+        "fuelAmount": 53.64,
+        "fuelCost": 8704.44,
+        "transactionDate": "2026-05-29"
+    },
+    {
+        "transactionId": "FT0788",
+        "vehicleId": "VEH0311",
+        "fuelAmount": 29.54,
+        "fuelCost": 13532.81,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0789",
+        "vehicleId": "VEH0635",
+        "fuelAmount": 144.45,
+        "fuelCost": 18300.0,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0790",
+        "vehicleId": "VEH0986",
+        "fuelAmount": 59.0,
+        "fuelCost": 17824.85,
+        "transactionDate": "2026-04-28"
+    },
+    {
+        "transactionId": "FT0791",
+        "vehicleId": "VEH0284",
+        "fuelAmount": 22.55,
+        "fuelCost": 4428.82,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0792",
+        "vehicleId": "VEH0877",
+        "fuelAmount": 261.09,
+        "fuelCost": 5399.43,
+        "transactionDate": "2026-06-30"
+    },
+    {
+        "transactionId": "FT0793",
+        "vehicleId": "VEH0538",
+        "fuelAmount": 129.37,
+        "fuelCost": 2661.17,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0794",
+        "vehicleId": "VEH0156",
+        "fuelAmount": 118.52,
+        "fuelCost": 14805.37,
+        "transactionDate": "2026-03-28"
+    },
+    {
+        "transactionId": "FT0795",
+        "vehicleId": "VEH0471",
+        "fuelAmount": 220.25,
+        "fuelCost": 16053.89,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0796",
+        "vehicleId": "VEH0804",
+        "fuelAmount": 233.53,
+        "fuelCost": 7104.2,
+        "transactionDate": "2026-04-11"
+    },
+    {
+        "transactionId": "FT0797",
+        "vehicleId": "VEH0070",
+        "fuelAmount": 276.52,
+        "fuelCost": 13434.98,
+        "transactionDate": "2026-04-07"
+    },
+    {
+        "transactionId": "FT0798",
+        "vehicleId": "VEH0986",
+        "fuelAmount": 152.09,
+        "fuelCost": 13690.98,
+        "transactionDate": "2026-05-28"
+    },
+    {
+        "transactionId": "FT0799",
+        "vehicleId": "VEH0726",
+        "fuelAmount": 279.68,
+        "fuelCost": 15844.86,
+        "transactionDate": "2026-05-15"
+    },
+    {
+        "transactionId": "FT0800",
+        "vehicleId": "VEH0266",
+        "fuelAmount": 56.24,
+        "fuelCost": 7495.42,
+        "transactionDate": "2026-05-29"
+    },
+    {
+        "transactionId": "FT0801",
+        "vehicleId": "VEH0357",
+        "fuelAmount": 183.66,
+        "fuelCost": 16852.9,
+        "transactionDate": "2026-01-18"
+    },
+    {
+        "transactionId": "FT0802",
+        "vehicleId": "VEH0047",
+        "fuelAmount": 28.27,
+        "fuelCost": 15058.23,
+        "transactionDate": "2026-03-01"
+    },
+    {
+        "transactionId": "FT0803",
+        "vehicleId": "VEH0099",
+        "fuelAmount": 206.27,
+        "fuelCost": 10739.53,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0804",
+        "vehicleId": "VEH0488",
+        "fuelAmount": 110.62,
+        "fuelCost": 5783.39,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0805",
+        "vehicleId": "VEH0108",
+        "fuelAmount": 271.94,
+        "fuelCost": 4718.96,
+        "transactionDate": "2026-04-09"
+    },
+    {
+        "transactionId": "FT0806",
+        "vehicleId": "VEH0774",
+        "fuelAmount": 292.53,
+        "fuelCost": 18563.95,
+        "transactionDate": "2026-01-16"
+    },
+    {
+        "transactionId": "FT0807",
+        "vehicleId": "VEH0627",
+        "fuelAmount": 90.14,
+        "fuelCost": 2192.24,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0808",
+        "vehicleId": "VEH0453",
+        "fuelAmount": 233.74,
+        "fuelCost": 12720.87,
+        "transactionDate": "2026-01-08"
+    },
+    {
+        "transactionId": "FT0809",
+        "vehicleId": "VEH0946",
+        "fuelAmount": 68.74,
+        "fuelCost": 3491.73,
+        "transactionDate": "2026-04-26"
+    },
+    {
+        "transactionId": "FT0810",
+        "vehicleId": "VEH0387",
+        "fuelAmount": 57.3,
+        "fuelCost": 13291.82,
+        "transactionDate": "2026-05-23"
+    },
+    {
+        "transactionId": "FT0811",
+        "vehicleId": "VEH0205",
+        "fuelAmount": 74.8,
+        "fuelCost": 10585.41,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0812",
+        "vehicleId": "VEH0293",
+        "fuelAmount": 83.14,
+        "fuelCost": 15229.85,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0813",
+        "vehicleId": "VEH0834",
+        "fuelAmount": 167.99,
+        "fuelCost": 16115.08,
+        "transactionDate": "2026-01-23"
+    },
+    {
+        "transactionId": "FT0814",
+        "vehicleId": "VEH0597",
+        "fuelAmount": 26.79,
+        "fuelCost": 19256.9,
+        "transactionDate": "2026-01-25"
+    },
+    {
+        "transactionId": "FT0815",
+        "vehicleId": "VEH0209",
+        "fuelAmount": 29.31,
+        "fuelCost": 4100.41,
+        "transactionDate": "2026-01-02"
+    },
+    {
+        "transactionId": "FT0816",
+        "vehicleId": "VEH0369",
+        "fuelAmount": 236.83,
+        "fuelCost": 12013.46,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0817",
+        "vehicleId": "VEH0349",
+        "fuelAmount": 71.89,
+        "fuelCost": 15004.58,
+        "transactionDate": "2026-06-14"
+    },
+    {
+        "transactionId": "FT0818",
+        "vehicleId": "VEH0541",
+        "fuelAmount": 158.93,
+        "fuelCost": 16899.45,
+        "transactionDate": "2026-05-27"
+    },
+    {
+        "transactionId": "FT0819",
+        "vehicleId": "VEH0848",
+        "fuelAmount": 152.65,
+        "fuelCost": 8013.96,
+        "transactionDate": "2026-06-08"
+    },
+    {
+        "transactionId": "FT0820",
+        "vehicleId": "VEH0922",
+        "fuelAmount": 176.44,
+        "fuelCost": 4050.66,
+        "transactionDate": "2026-01-18"
+    },
+    {
+        "transactionId": "FT0821",
+        "vehicleId": "VEH0450",
+        "fuelAmount": 139.7,
+        "fuelCost": 8458.19,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0822",
+        "vehicleId": "VEH0583",
+        "fuelAmount": 41.88,
+        "fuelCost": 15974.17,
+        "transactionDate": "2026-03-18"
+    },
+    {
+        "transactionId": "FT0823",
+        "vehicleId": "VEH0104",
+        "fuelAmount": 53.02,
+        "fuelCost": 5765.61,
+        "transactionDate": "2026-06-03"
+    },
+    {
+        "transactionId": "FT0824",
+        "vehicleId": "VEH0554",
+        "fuelAmount": 112.66,
+        "fuelCost": 5644.39,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0825",
+        "vehicleId": "VEH0945",
+        "fuelAmount": 251.88,
+        "fuelCost": 8722.89,
+        "transactionDate": "2026-04-02"
+    },
+    {
+        "transactionId": "FT0826",
+        "vehicleId": "VEH0070",
+        "fuelAmount": 264.28,
+        "fuelCost": 4420.47,
+        "transactionDate": "2026-03-15"
+    },
+    {
+        "transactionId": "FT0827",
+        "vehicleId": "VEH0077",
+        "fuelAmount": 169.64,
+        "fuelCost": 5965.87,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0828",
+        "vehicleId": "VEH0955",
+        "fuelAmount": 191.15,
+        "fuelCost": 7276.43,
+        "transactionDate": "2026-06-08"
+    },
+    {
+        "transactionId": "FT0829",
+        "vehicleId": "VEH0059",
+        "fuelAmount": 172.86,
+        "fuelCost": 17998.45,
+        "transactionDate": "2026-05-30"
+    },
+    {
+        "transactionId": "FT0830",
+        "vehicleId": "VEH0483",
+        "fuelAmount": 282.34,
+        "fuelCost": 19721.28,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0831",
+        "vehicleId": "VEH0031",
+        "fuelAmount": 29.04,
+        "fuelCost": 9296.01,
+        "transactionDate": "2026-02-21"
+    },
+    {
+        "transactionId": "FT0832",
+        "vehicleId": "VEH0343",
+        "fuelAmount": 268.65,
+        "fuelCost": 2598.75,
+        "transactionDate": "2026-02-22"
+    },
+    {
+        "transactionId": "FT0833",
+        "vehicleId": "VEH0561",
+        "fuelAmount": 248.69,
+        "fuelCost": 7597.77,
+        "transactionDate": "2026-06-19"
+    },
+    {
+        "transactionId": "FT0834",
+        "vehicleId": "VEH0935",
+        "fuelAmount": 265.92,
+        "fuelCost": 5858.92,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0835",
+        "vehicleId": "VEH0825",
+        "fuelAmount": 285.44,
+        "fuelCost": 18229.99,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0836",
+        "vehicleId": "VEH0856",
+        "fuelAmount": 234.36,
+        "fuelCost": 2154.2,
+        "transactionDate": "2026-01-19"
+    },
+    {
+        "transactionId": "FT0837",
+        "vehicleId": "VEH0973",
+        "fuelAmount": 136.55,
+        "fuelCost": 15176.85,
+        "transactionDate": "2026-01-21"
+    },
+    {
+        "transactionId": "FT0838",
+        "vehicleId": "VEH0909",
+        "fuelAmount": 174.4,
+        "fuelCost": 19012.11,
+        "transactionDate": "2026-03-11"
+    },
+    {
+        "transactionId": "FT0839",
+        "vehicleId": "VEH0741",
+        "fuelAmount": 31.69,
+        "fuelCost": 2158.6,
+        "transactionDate": "2026-05-10"
+    },
+    {
+        "transactionId": "FT0840",
+        "vehicleId": "VEH0231",
+        "fuelAmount": 202.09,
+        "fuelCost": 9483.04,
+        "transactionDate": "2026-03-19"
+    },
+    {
+        "transactionId": "FT0841",
+        "vehicleId": "VEH0801",
+        "fuelAmount": 257.95,
+        "fuelCost": 19472.11,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0842",
+        "vehicleId": "VEH0954",
+        "fuelAmount": 35.5,
+        "fuelCost": 15811.84,
+        "transactionDate": "2026-02-20"
+    },
+    {
+        "transactionId": "FT0843",
+        "vehicleId": "VEH0548",
+        "fuelAmount": 190.28,
+        "fuelCost": 8518.69,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0844",
+        "vehicleId": "VEH0756",
+        "fuelAmount": 25.07,
+        "fuelCost": 10420.21,
+        "transactionDate": "2026-04-10"
+    },
+    {
+        "transactionId": "FT0845",
+        "vehicleId": "VEH0785",
+        "fuelAmount": 125.62,
+        "fuelCost": 3816.89,
+        "transactionDate": "2026-06-29"
+    },
+    {
+        "transactionId": "FT0846",
+        "vehicleId": "VEH0438",
+        "fuelAmount": 173.87,
+        "fuelCost": 3638.29,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0847",
+        "vehicleId": "VEH0919",
+        "fuelAmount": 192.38,
+        "fuelCost": 18215.7,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0848",
+        "vehicleId": "VEH0199",
+        "fuelAmount": 116.08,
+        "fuelCost": 18484.27,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0849",
+        "vehicleId": "VEH0238",
+        "fuelAmount": 45.76,
+        "fuelCost": 1685.92,
+        "transactionDate": "2026-04-16"
+    },
+    {
+        "transactionId": "FT0850",
+        "vehicleId": "VEH0766",
+        "fuelAmount": 230.72,
+        "fuelCost": 16443.1,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0851",
+        "vehicleId": "VEH0582",
+        "fuelAmount": 32.82,
+        "fuelCost": 16332.69,
+        "transactionDate": "2026-03-05"
+    },
+    {
+        "transactionId": "FT0852",
+        "vehicleId": "VEH0833",
+        "fuelAmount": 35.93,
+        "fuelCost": 2548.11,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0853",
+        "vehicleId": "VEH0185",
+        "fuelAmount": 99.13,
+        "fuelCost": 7311.33,
+        "transactionDate": "2026-06-04"
+    },
+    {
+        "transactionId": "FT0854",
+        "vehicleId": "VEH0671",
+        "fuelAmount": 269.32,
+        "fuelCost": 19964.64,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0855",
+        "vehicleId": "VEH0621",
+        "fuelAmount": 131.39,
+        "fuelCost": 13665.28,
+        "transactionDate": "2026-06-18"
+    },
+    {
+        "transactionId": "FT0856",
+        "vehicleId": "VEH0079",
+        "fuelAmount": 41.39,
+        "fuelCost": 18859.85,
+        "transactionDate": "2026-02-22"
+    },
+    {
+        "transactionId": "FT0857",
+        "vehicleId": "VEH0507",
+        "fuelAmount": 217.47,
+        "fuelCost": 16548.36,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0858",
+        "vehicleId": "VEH0455",
+        "fuelAmount": 219.68,
+        "fuelCost": 18916.4,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT0859",
+        "vehicleId": "VEH0300",
+        "fuelAmount": 263.31,
+        "fuelCost": 6017.81,
+        "transactionDate": "2026-03-10"
+    },
+    {
+        "transactionId": "FT0860",
+        "vehicleId": "VEH0327",
+        "fuelAmount": 215.38,
+        "fuelCost": 10813.74,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0861",
+        "vehicleId": "VEH0355",
+        "fuelAmount": 272.12,
+        "fuelCost": 14551.78,
+        "transactionDate": "2026-06-09"
+    },
+    {
+        "transactionId": "FT0862",
+        "vehicleId": "VEH0498",
+        "fuelAmount": 98.34,
+        "fuelCost": 5265.77,
+        "transactionDate": "2026-02-05"
+    },
+    {
+        "transactionId": "FT0863",
+        "vehicleId": "VEH0862",
+        "fuelAmount": 293.26,
+        "fuelCost": 5764.91,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT0864",
+        "vehicleId": "VEH0216",
+        "fuelAmount": 54.37,
+        "fuelCost": 14910.85,
+        "transactionDate": "2026-02-06"
+    },
+    {
+        "transactionId": "FT0865",
+        "vehicleId": "VEH0037",
+        "fuelAmount": 293.81,
+        "fuelCost": 14419.33,
+        "transactionDate": "2026-06-16"
+    },
+    {
+        "transactionId": "FT0866",
+        "vehicleId": "VEH0783",
+        "fuelAmount": 147.05,
+        "fuelCost": 3613.41,
+        "transactionDate": "2026-05-08"
+    },
+    {
+        "transactionId": "FT0867",
+        "vehicleId": "VEH0857",
+        "fuelAmount": 29.45,
+        "fuelCost": 6642.4,
+        "transactionDate": "2026-04-09"
+    },
+    {
+        "transactionId": "FT0868",
+        "vehicleId": "VEH0308",
+        "fuelAmount": 251.61,
+        "fuelCost": 3063.13,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0869",
+        "vehicleId": "VEH0876",
+        "fuelAmount": 190.73,
+        "fuelCost": 10664.11,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0870",
+        "vehicleId": "VEH0394",
+        "fuelAmount": 144.33,
+        "fuelCost": 5652.3,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0871",
+        "vehicleId": "VEH0189",
+        "fuelAmount": 204.78,
+        "fuelCost": 11351.1,
+        "transactionDate": "2026-06-19"
+    },
+    {
+        "transactionId": "FT0872",
+        "vehicleId": "VEH0313",
+        "fuelAmount": 28.77,
+        "fuelCost": 15615.43,
+        "transactionDate": "2026-01-07"
+    },
+    {
+        "transactionId": "FT0873",
+        "vehicleId": "VEH0932",
+        "fuelAmount": 190.45,
+        "fuelCost": 18023.63,
+        "transactionDate": "2026-03-09"
+    },
+    {
+        "transactionId": "FT0874",
+        "vehicleId": "VEH0830",
+        "fuelAmount": 230.93,
+        "fuelCost": 5506.07,
+        "transactionDate": "2026-01-08"
+    },
+    {
+        "transactionId": "FT0875",
+        "vehicleId": "VEH0350",
+        "fuelAmount": 223.22,
+        "fuelCost": 12998.31,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0876",
+        "vehicleId": "VEH0802",
+        "fuelAmount": 224.18,
+        "fuelCost": 15105.17,
+        "transactionDate": "2026-01-15"
+    },
+    {
+        "transactionId": "FT0877",
+        "vehicleId": "VEH0827",
+        "fuelAmount": 50.58,
+        "fuelCost": 8680.05,
+        "transactionDate": "2026-06-23"
+    },
+    {
+        "transactionId": "FT0878",
+        "vehicleId": "VEH0295",
+        "fuelAmount": 260.38,
+        "fuelCost": 18852.56,
+        "transactionDate": "2026-04-29"
+    },
+    {
+        "transactionId": "FT0879",
+        "vehicleId": "VEH0435",
+        "fuelAmount": 180.33,
+        "fuelCost": 12013.61,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0880",
+        "vehicleId": "VEH0267",
+        "fuelAmount": 65.51,
+        "fuelCost": 8553.88,
+        "transactionDate": "2026-03-02"
+    },
+    {
+        "transactionId": "FT0881",
+        "vehicleId": "VEH0136",
+        "fuelAmount": 274.16,
+        "fuelCost": 6692.95,
+        "transactionDate": "2026-06-24"
+    },
+    {
+        "transactionId": "FT0882",
+        "vehicleId": "VEH0974",
+        "fuelAmount": 96.83,
+        "fuelCost": 19977.91,
+        "transactionDate": "2026-05-19"
+    },
+    {
+        "transactionId": "FT0883",
+        "vehicleId": "VEH0303",
+        "fuelAmount": 114.51,
+        "fuelCost": 8800.12,
+        "transactionDate": "2026-06-07"
+    },
+    {
+        "transactionId": "FT0884",
+        "vehicleId": "VEH0281",
+        "fuelAmount": 121.27,
+        "fuelCost": 13695.75,
+        "transactionDate": "2026-06-17"
+    },
+    {
+        "transactionId": "FT0885",
+        "vehicleId": "VEH0830",
+        "fuelAmount": 236.04,
+        "fuelCost": 1728.27,
+        "transactionDate": "2026-03-20"
+    },
+    {
+        "transactionId": "FT0886",
+        "vehicleId": "VEH0583",
+        "fuelAmount": 205.02,
+        "fuelCost": 16966.0,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0887",
+        "vehicleId": "VEH0455",
+        "fuelAmount": 149.56,
+        "fuelCost": 9638.32,
+        "transactionDate": "2026-04-30"
+    },
+    {
+        "transactionId": "FT0888",
+        "vehicleId": "VEH0038",
+        "fuelAmount": 290.45,
+        "fuelCost": 10383.85,
+        "transactionDate": "2026-05-23"
+    },
+    {
+        "transactionId": "FT0889",
+        "vehicleId": "VEH0224",
+        "fuelAmount": 134.41,
+        "fuelCost": 12222.05,
+        "transactionDate": "2026-01-21"
+    },
+    {
+        "transactionId": "FT0890",
+        "vehicleId": "VEH0284",
+        "fuelAmount": 271.17,
+        "fuelCost": 11701.79,
+        "transactionDate": "2026-01-17"
+    },
+    {
+        "transactionId": "FT0891",
+        "vehicleId": "VEH0452",
+        "fuelAmount": 70.35,
+        "fuelCost": 15670.57,
+        "transactionDate": "2026-03-12"
+    },
+    {
+        "transactionId": "FT0892",
+        "vehicleId": "VEH0266",
+        "fuelAmount": 263.34,
+        "fuelCost": 3853.62,
+        "transactionDate": "2026-06-11"
+    },
+    {
+        "transactionId": "FT0893",
+        "vehicleId": "VEH0179",
+        "fuelAmount": 61.13,
+        "fuelCost": 12932.06,
+        "transactionDate": "2026-01-13"
+    },
+    {
+        "transactionId": "FT0894",
+        "vehicleId": "VEH0239",
+        "fuelAmount": 52.05,
+        "fuelCost": 2212.28,
+        "transactionDate": "2026-06-25"
+    },
+    {
+        "transactionId": "FT0895",
+        "vehicleId": "VEH0519",
+        "fuelAmount": 260.96,
+        "fuelCost": 12227.98,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0896",
+        "vehicleId": "VEH0567",
+        "fuelAmount": 220.86,
+        "fuelCost": 2625.04,
+        "transactionDate": "2026-03-08"
+    },
+    {
+        "transactionId": "FT0897",
+        "vehicleId": "VEH0999",
+        "fuelAmount": 92.08,
+        "fuelCost": 14050.17,
+        "transactionDate": "2026-04-01"
+    },
+    {
+        "transactionId": "FT0898",
+        "vehicleId": "VEH0554",
+        "fuelAmount": 221.13,
+        "fuelCost": 12610.71,
+        "transactionDate": "2026-03-31"
+    },
+    {
+        "transactionId": "FT0899",
+        "vehicleId": "VEH0112",
+        "fuelAmount": 41.69,
+        "fuelCost": 9710.53,
+        "transactionDate": "2026-05-11"
+    },
+    {
+        "transactionId": "FT0900",
+        "vehicleId": "VEH0080",
+        "fuelAmount": 86.35,
+        "fuelCost": 7527.1,
+        "transactionDate": "2026-04-06"
+    },
+    {
+        "transactionId": "FT0901",
+        "vehicleId": "VEH0850",
+        "fuelAmount": 250.35,
+        "fuelCost": 9195.44,
+        "transactionDate": "2026-06-14"
+    },
+    {
+        "transactionId": "FT0902",
+        "vehicleId": "VEH0437",
+        "fuelAmount": 265.24,
+        "fuelCost": 4146.97,
+        "transactionDate": "2026-03-25"
+    },
+    {
+        "transactionId": "FT0903",
+        "vehicleId": "VEH0622",
+        "fuelAmount": 240.69,
+        "fuelCost": 7697.24,
+        "transactionDate": "2026-04-15"
+    },
+    {
+        "transactionId": "FT0904",
+        "vehicleId": "VEH0919",
+        "fuelAmount": 202.55,
+        "fuelCost": 10207.67,
+        "transactionDate": "2026-03-17"
+    },
+    {
+        "transactionId": "FT0905",
+        "vehicleId": "VEH0637",
+        "fuelAmount": 28.72,
+        "fuelCost": 8313.59,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0906",
+        "vehicleId": "VEH0953",
+        "fuelAmount": 62.02,
+        "fuelCost": 12437.71,
+        "transactionDate": "2026-01-28"
+    },
+    {
+        "transactionId": "FT0907",
+        "vehicleId": "VEH0624",
+        "fuelAmount": 79.21,
+        "fuelCost": 7292.46,
+        "transactionDate": "2026-05-11"
+    },
+    {
+        "transactionId": "FT0908",
+        "vehicleId": "VEH0803",
+        "fuelAmount": 182.82,
+        "fuelCost": 7864.98,
+        "transactionDate": "2026-02-25"
+    },
+    {
+        "transactionId": "FT0909",
+        "vehicleId": "VEH0388",
+        "fuelAmount": 252.6,
+        "fuelCost": 2103.09,
+        "transactionDate": "2026-02-08"
+    },
+    {
+        "transactionId": "FT0910",
+        "vehicleId": "VEH0391",
+        "fuelAmount": 233.53,
+        "fuelCost": 13510.42,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0911",
+        "vehicleId": "VEH0982",
+        "fuelAmount": 281.95,
+        "fuelCost": 5654.75,
+        "transactionDate": "2026-05-09"
+    },
+    {
+        "transactionId": "FT0912",
+        "vehicleId": "VEH0589",
+        "fuelAmount": 196.49,
+        "fuelCost": 15078.1,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0913",
+        "vehicleId": "VEH0751",
+        "fuelAmount": 53.95,
+        "fuelCost": 17751.87,
+        "transactionDate": "2026-01-14"
+    },
+    {
+        "transactionId": "FT0914",
+        "vehicleId": "VEH0622",
+        "fuelAmount": 152.25,
+        "fuelCost": 11202.29,
+        "transactionDate": "2026-04-23"
+    },
+    {
+        "transactionId": "FT0915",
+        "vehicleId": "VEH0325",
+        "fuelAmount": 95.37,
+        "fuelCost": 16966.17,
+        "transactionDate": "2026-03-17"
+    },
+    {
+        "transactionId": "FT0916",
+        "vehicleId": "VEH0933",
+        "fuelAmount": 88.33,
+        "fuelCost": 5996.86,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0917",
+        "vehicleId": "VEH0237",
+        "fuelAmount": 147.63,
+        "fuelCost": 15341.48,
+        "transactionDate": "2026-01-30"
+    },
+    {
+        "transactionId": "FT0918",
+        "vehicleId": "VEH0710",
+        "fuelAmount": 87.49,
+        "fuelCost": 15056.77,
+        "transactionDate": "2026-04-15"
+    },
+    {
+        "transactionId": "FT0919",
+        "vehicleId": "VEH0371",
+        "fuelAmount": 42.31,
+        "fuelCost": 11868.46,
+        "transactionDate": "2026-01-20"
+    },
+    {
+        "transactionId": "FT0920",
+        "vehicleId": "VEH0937",
+        "fuelAmount": 121.44,
+        "fuelCost": 10456.86,
+        "transactionDate": "2026-02-28"
+    },
+    {
+        "transactionId": "FT0921",
+        "vehicleId": "VEH0460",
+        "fuelAmount": 240.17,
+        "fuelCost": 5750.62,
+        "transactionDate": "2026-02-02"
+    },
+    {
+        "transactionId": "FT0922",
+        "vehicleId": "VEH0948",
+        "fuelAmount": 170.53,
+        "fuelCost": 15864.29,
+        "transactionDate": "2026-04-15"
+    },
+    {
+        "transactionId": "FT0923",
+        "vehicleId": "VEH0691",
+        "fuelAmount": 183.73,
+        "fuelCost": 4055.59,
+        "transactionDate": "2026-03-08"
+    },
+    {
+        "transactionId": "FT0924",
+        "vehicleId": "VEH0815",
+        "fuelAmount": 100.33,
+        "fuelCost": 7306.12,
+        "transactionDate": "2026-01-21"
+    },
+    {
+        "transactionId": "FT0925",
+        "vehicleId": "VEH0419",
+        "fuelAmount": 137.89,
+        "fuelCost": 19690.08,
+        "transactionDate": "2026-05-28"
+    },
+    {
+        "transactionId": "FT0926",
+        "vehicleId": "VEH0507",
+        "fuelAmount": 197.14,
+        "fuelCost": 15793.93,
+        "transactionDate": "2026-02-16"
+    },
+    {
+        "transactionId": "FT0927",
+        "vehicleId": "VEH0898",
+        "fuelAmount": 147.14,
+        "fuelCost": 4585.26,
+        "transactionDate": "2026-04-18"
+    },
+    {
+        "transactionId": "FT0928",
+        "vehicleId": "VEH0270",
+        "fuelAmount": 234.34,
+        "fuelCost": 14660.56,
+        "transactionDate": "2026-05-01"
+    },
+    {
+        "transactionId": "FT0929",
+        "vehicleId": "VEH0761",
+        "fuelAmount": 48.28,
+        "fuelCost": 17584.99,
+        "transactionDate": "2026-04-21"
+    },
+    {
+        "transactionId": "FT0930",
+        "vehicleId": "VEH0025",
+        "fuelAmount": 213.21,
+        "fuelCost": 19813.77,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0931",
+        "vehicleId": "VEH0528",
+        "fuelAmount": 262.73,
+        "fuelCost": 18494.53,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0932",
+        "vehicleId": "VEH0363",
+        "fuelAmount": 55.69,
+        "fuelCost": 14393.18,
+        "transactionDate": "2026-03-03"
+    },
+    {
+        "transactionId": "FT0933",
+        "vehicleId": "VEH0730",
+        "fuelAmount": 102.15,
+        "fuelCost": 7730.95,
+        "transactionDate": "2026-03-28"
+    },
+    {
+        "transactionId": "FT0934",
+        "vehicleId": "VEH0606",
+        "fuelAmount": 190.45,
+        "fuelCost": 3493.78,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0935",
+        "vehicleId": "VEH0076",
+        "fuelAmount": 226.85,
+        "fuelCost": 8066.72,
+        "transactionDate": "2026-04-25"
+    },
+    {
+        "transactionId": "FT0936",
+        "vehicleId": "VEH0933",
+        "fuelAmount": 134.48,
+        "fuelCost": 9820.44,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0937",
+        "vehicleId": "VEH0297",
+        "fuelAmount": 232.14,
+        "fuelCost": 14452.1,
+        "transactionDate": "2026-02-16"
+    },
+    {
+        "transactionId": "FT0938",
+        "vehicleId": "VEH0742",
+        "fuelAmount": 234.47,
+        "fuelCost": 18452.32,
+        "transactionDate": "2026-05-11"
+    },
+    {
+        "transactionId": "FT0939",
+        "vehicleId": "VEH0086",
+        "fuelAmount": 62.63,
+        "fuelCost": 1644.0,
+        "transactionDate": "2026-06-01"
+    },
+    {
+        "transactionId": "FT0940",
+        "vehicleId": "VEH0379",
+        "fuelAmount": 208.69,
+        "fuelCost": 9890.25,
+        "transactionDate": "2026-03-24"
+    },
+    {
+        "transactionId": "FT0941",
+        "vehicleId": "VEH0450",
+        "fuelAmount": 69.48,
+        "fuelCost": 14866.86,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0942",
+        "vehicleId": "VEH0968",
+        "fuelAmount": 236.44,
+        "fuelCost": 5796.88,
+        "transactionDate": "2026-05-07"
+    },
+    {
+        "transactionId": "FT0943",
+        "vehicleId": "VEH0350",
+        "fuelAmount": 33.52,
+        "fuelCost": 11077.04,
+        "transactionDate": "2026-05-15"
+    },
+    {
+        "transactionId": "FT0944",
+        "vehicleId": "VEH0594",
+        "fuelAmount": 162.3,
+        "fuelCost": 18668.81,
+        "transactionDate": "2026-03-15"
+    },
+    {
+        "transactionId": "FT0945",
+        "vehicleId": "VEH0331",
+        "fuelAmount": 127.54,
+        "fuelCost": 15510.05,
+        "transactionDate": "2026-02-06"
+    },
+    {
+        "transactionId": "FT0946",
+        "vehicleId": "VEH0043",
+        "fuelAmount": 247.92,
+        "fuelCost": 15090.58,
+        "transactionDate": "2026-02-23"
+    },
+    {
+        "transactionId": "FT0947",
+        "vehicleId": "VEH0441",
+        "fuelAmount": 165.36,
+        "fuelCost": 12140.05,
+        "transactionDate": "2026-06-07"
+    },
+    {
+        "transactionId": "FT0948",
+        "vehicleId": "VEH0322",
+        "fuelAmount": 47.85,
+        "fuelCost": 6768.63,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0949",
+        "vehicleId": "VEH0295",
+        "fuelAmount": 96.68,
+        "fuelCost": 9619.96,
+        "transactionDate": "2026-02-13"
+    },
+    {
+        "transactionId": "FT0950",
+        "vehicleId": "VEH0296",
+        "fuelAmount": 282.98,
+        "fuelCost": 6299.44,
+        "transactionDate": "2026-06-05"
+    },
+    {
+        "transactionId": "FT0951",
+        "vehicleId": "VEH0772",
+        "fuelAmount": 49.71,
+        "fuelCost": 5785.98,
+        "transactionDate": "2026-03-13"
+    },
+    {
+        "transactionId": "FT0952",
+        "vehicleId": "VEH0145",
+        "fuelAmount": 46.87,
+        "fuelCost": 11715.02,
+        "transactionDate": "2026-05-11"
+    },
+    {
+        "transactionId": "FT0953",
+        "vehicleId": "VEH0773",
+        "fuelAmount": 67.28,
+        "fuelCost": 12570.24,
+        "transactionDate": "2026-01-11"
+    },
+    {
+        "transactionId": "FT0954",
+        "vehicleId": "VEH0983",
+        "fuelAmount": 269.38,
+        "fuelCost": 11451.44,
+        "transactionDate": "2026-02-19"
+    },
+    {
+        "transactionId": "FT0955",
+        "vehicleId": "VEH0007",
+        "fuelAmount": 156.74,
+        "fuelCost": 16714.37,
+        "transactionDate": "2026-04-05"
+    },
+    {
+        "transactionId": "FT0956",
+        "vehicleId": "VEH0209",
+        "fuelAmount": 98.91,
+        "fuelCost": 19035.78,
+        "transactionDate": "2026-04-20"
+    },
+    {
+        "transactionId": "FT0957",
+        "vehicleId": "VEH0750",
+        "fuelAmount": 144.55,
+        "fuelCost": 3834.31,
+        "transactionDate": "2026-04-27"
+    },
+    {
+        "transactionId": "FT0958",
+        "vehicleId": "VEH0303",
+        "fuelAmount": 277.04,
+        "fuelCost": 14750.64,
+        "transactionDate": "2026-01-31"
+    },
+    {
+        "transactionId": "FT0959",
+        "vehicleId": "VEH0456",
+        "fuelAmount": 268.89,
+        "fuelCost": 10625.23,
+        "transactionDate": "2026-01-23"
+    },
+    {
+        "transactionId": "FT0960",
+        "vehicleId": "VEH0886",
+        "fuelAmount": 58.31,
+        "fuelCost": 6651.38,
+        "transactionDate": "2026-06-21"
+    },
+    {
+        "transactionId": "FT0961",
+        "vehicleId": "VEH0120",
+        "fuelAmount": 291.16,
+        "fuelCost": 16367.36,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0962",
+        "vehicleId": "VEH0745",
+        "fuelAmount": 40.82,
+        "fuelCost": 4399.45,
+        "transactionDate": "2026-03-27"
+    },
+    {
+        "transactionId": "FT0963",
+        "vehicleId": "VEH0283",
+        "fuelAmount": 146.97,
+        "fuelCost": 15107.15,
+        "transactionDate": "2026-06-22"
+    },
+    {
+        "transactionId": "FT0964",
+        "vehicleId": "VEH0796",
+        "fuelAmount": 40.74,
+        "fuelCost": 14226.85,
+        "transactionDate": "2026-01-10"
+    },
+    {
+        "transactionId": "FT0965",
+        "vehicleId": "VEH0444",
+        "fuelAmount": 48.12,
+        "fuelCost": 14544.42,
+        "transactionDate": "2026-05-14"
+    },
+    {
+        "transactionId": "FT0966",
+        "vehicleId": "VEH0326",
+        "fuelAmount": 73.31,
+        "fuelCost": 11826.15,
+        "transactionDate": "2026-06-10"
+    },
+    {
+        "transactionId": "FT0967",
+        "vehicleId": "VEH0037",
+        "fuelAmount": 285.77,
+        "fuelCost": 13104.77,
+        "transactionDate": "2026-03-04"
+    },
+    {
+        "transactionId": "FT0968",
+        "vehicleId": "VEH0141",
+        "fuelAmount": 184.18,
+        "fuelCost": 17634.12,
+        "transactionDate": "2026-02-26"
+    },
+    {
+        "transactionId": "FT0969",
+        "vehicleId": "VEH0690",
+        "fuelAmount": 74.79,
+        "fuelCost": 10197.14,
+        "transactionDate": "2026-05-05"
+    },
+    {
+        "transactionId": "FT0970",
+        "vehicleId": "VEH0834",
+        "fuelAmount": 72.39,
+        "fuelCost": 10689.44,
+        "transactionDate": "2026-02-03"
+    },
+    {
+        "transactionId": "FT0971",
+        "vehicleId": "VEH0204",
+        "fuelAmount": 197.74,
+        "fuelCost": 3141.17,
+        "transactionDate": "2026-05-13"
+    },
+    {
+        "transactionId": "FT0972",
+        "vehicleId": "VEH0878",
+        "fuelAmount": 222.52,
+        "fuelCost": 5462.5,
+        "transactionDate": "2026-04-22"
+    },
+    {
+        "transactionId": "FT0973",
+        "vehicleId": "VEH0069",
+        "fuelAmount": 157.39,
+        "fuelCost": 12807.52,
+        "transactionDate": "2026-02-15"
+    },
+    {
+        "transactionId": "FT0974",
+        "vehicleId": "VEH0040",
+        "fuelAmount": 137.08,
+        "fuelCost": 6366.87,
+        "transactionDate": "2026-04-08"
+    },
+    {
+        "transactionId": "FT0975",
+        "vehicleId": "VEH0647",
+        "fuelAmount": 183.49,
+        "fuelCost": 13297.72,
+        "transactionDate": "2026-05-04"
+    },
+    {
+        "transactionId": "FT0976",
+        "vehicleId": "VEH0544",
+        "fuelAmount": 203.94,
+        "fuelCost": 4831.19,
+        "transactionDate": "2026-03-18"
+    },
+    {
+        "transactionId": "FT0977",
+        "vehicleId": "VEH0861",
+        "fuelAmount": 84.93,
+        "fuelCost": 6904.14,
+        "transactionDate": "2026-05-05"
+    },
+    {
+        "transactionId": "FT0978",
+        "vehicleId": "VEH0502",
+        "fuelAmount": 243.09,
+        "fuelCost": 8755.89,
+        "transactionDate": "2026-04-02"
+    },
+    {
+        "transactionId": "FT0979",
+        "vehicleId": "VEH0557",
+        "fuelAmount": 154.67,
+        "fuelCost": 3285.86,
+        "transactionDate": "2026-01-29"
+    },
+    {
+        "transactionId": "FT0980",
+        "vehicleId": "VEH0987",
+        "fuelAmount": 266.65,
+        "fuelCost": 15466.78,
+        "transactionDate": "2026-03-15"
+    },
+    {
+        "transactionId": "FT0981",
+        "vehicleId": "VEH0430",
+        "fuelAmount": 291.42,
+        "fuelCost": 7519.85,
+        "transactionDate": "2026-06-19"
+    },
+    {
+        "transactionId": "FT0982",
+        "vehicleId": "VEH0436",
+        "fuelAmount": 52.43,
+        "fuelCost": 10097.61,
+        "transactionDate": "2026-03-23"
+    },
+    {
+        "transactionId": "FT0983",
+        "vehicleId": "VEH0677",
+        "fuelAmount": 51.79,
+        "fuelCost": 14393.92,
+        "transactionDate": "2026-06-30"
+    },
+    {
+        "transactionId": "FT0984",
+        "vehicleId": "VEH0132",
+        "fuelAmount": 236.63,
+        "fuelCost": 10449.17,
+        "transactionDate": "2026-05-06"
+    },
+    {
+        "transactionId": "FT0985",
+        "vehicleId": "VEH0616",
+        "fuelAmount": 135.36,
+        "fuelCost": 5844.91,
+        "transactionDate": "2026-03-16"
+    },
+    {
+        "transactionId": "FT0986",
+        "vehicleId": "VEH0275",
+        "fuelAmount": 162.1,
+        "fuelCost": 17961.5,
+        "transactionDate": "2026-04-15"
+    },
+    {
+        "transactionId": "FT0987",
+        "vehicleId": "VEH0063",
+        "fuelAmount": 177.43,
+        "fuelCost": 7479.05,
+        "transactionDate": "2026-06-22"
+    },
+    {
+        "transactionId": "FT0988",
+        "vehicleId": "VEH0326",
+        "fuelAmount": 135.14,
+        "fuelCost": 16467.07,
+        "transactionDate": "2026-04-19"
+    },
+    {
+        "transactionId": "FT0989",
+        "vehicleId": "VEH0409",
+        "fuelAmount": 93.0,
+        "fuelCost": 2510.72,
+        "transactionDate": "2026-05-05"
+    },
+    {
+        "transactionId": "FT0990",
+        "vehicleId": "VEH0746",
+        "fuelAmount": 81.31,
+        "fuelCost": 13270.92,
+        "transactionDate": "2026-01-12"
+    },
+    {
+        "transactionId": "FT0991",
+        "vehicleId": "VEH0316",
+        "fuelAmount": 145.34,
+        "fuelCost": 5594.24,
+        "transactionDate": "2026-02-12"
+    },
+    {
+        "transactionId": "FT0992",
+        "vehicleId": "VEH0549",
+        "fuelAmount": 77.74,
+        "fuelCost": 13067.8,
+        "transactionDate": "2026-06-07"
+    },
+    {
+        "transactionId": "FT0993",
+        "vehicleId": "VEH0626",
+        "fuelAmount": 112.31,
+        "fuelCost": 12691.78,
+        "transactionDate": "2026-01-06"
+    },
+    {
+        "transactionId": "FT0994",
+        "vehicleId": "VEH0974",
+        "fuelAmount": 222.22,
+        "fuelCost": 16344.64,
+        "transactionDate": "2026-01-24"
+    },
+    {
+        "transactionId": "FT0995",
+        "vehicleId": "VEH0800",
+        "fuelAmount": 217.32,
+        "fuelCost": 18376.23,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT0996",
+        "vehicleId": "VEH0065",
+        "fuelAmount": 203.38,
+        "fuelCost": 11095.01,
+        "transactionDate": "2026-04-03"
+    },
+    {
+        "transactionId": "FT0997",
+        "vehicleId": "VEH0549",
+        "fuelAmount": 75.56,
+        "fuelCost": 4404.37,
+        "transactionDate": "2026-05-18"
+    },
+    {
+        "transactionId": "FT0998",
+        "vehicleId": "VEH0406",
+        "fuelAmount": 260.72,
+        "fuelCost": 5742.69,
+        "transactionDate": "2026-02-11"
+    },
+    {
+        "transactionId": "FT0999",
+        "vehicleId": "VEH0933",
+        "fuelAmount": 124.69,
+        "fuelCost": 9147.81,
+        "transactionDate": "2026-05-22"
+    },
+    {
+        "transactionId": "FT1000",
+        "vehicleId": "VEH0751",
+        "fuelAmount": 89.64,
+        "fuelCost": 1752.36,
+        "transactionDate": "2026-01-06"
+    }
+]

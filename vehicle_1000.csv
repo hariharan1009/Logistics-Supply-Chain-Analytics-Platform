@@ -1,0 +1,1001 @@
+vehicleId,vehicleType,capacity,availabilityStatus
+VEH0001,Van,47,Available
+VEH0002,Mini Truck,23,Unavailable
+VEH0003,Container,30,Maintenance
+VEH0004,Container,25,Unavailable
+VEH0005,Container,19,Available
+VEH0006,Mini Truck,13,Maintenance
+VEH0007,Truck,14,Available
+VEH0008,Mini Truck,33,Unavailable
+VEH0009,Container,31,Available
+VEH0010,Trailer,27,Available
+VEH0011,Van,24,Unavailable
+VEH0012,Container,12,Available
+VEH0013,Mini Truck,48,Unavailable
+VEH0014,Trailer,7,Available
+VEH0015,Container,14,Available
+VEH0016,Mini Truck,27,Unavailable
+VEH0017,Trailer,8,Maintenance
+VEH0018,Container,21,Available
+VEH0019,Truck,30,Unavailable
+VEH0020,Trailer,40,Available
+VEH0021,Truck,34,Available
+VEH0022,Mini Truck,12,Available
+VEH0023,Truck,19,Available
+VEH0024,Mini Truck,30,Unavailable
+VEH0025,Truck,42,Maintenance
+VEH0026,Container,9,Available
+VEH0027,Truck,17,Maintenance
+VEH0028,Van,13,Available
+VEH0029,Container,12,Available
+VEH0030,Van,8,Available
+VEH0031,Trailer,32,Maintenance
+VEH0032,Van,36,Available
+VEH0033,Van,48,Unavailable
+VEH0034,Mini Truck,27,Available
+VEH0035,Mini Truck,22,Unavailable
+VEH0036,Van,14,Available
+VEH0037,Trailer,44,Maintenance
+VEH0038,Mini Truck,46,Unavailable
+VEH0039,Van,31,Maintenance
+VEH0040,Van,8,Available
+VEH0041,Container,29,Available
+VEH0042,Van,17,Maintenance
+VEH0043,Trailer,20,Maintenance
+VEH0044,Trailer,6,Unavailable
+VEH0045,Container,35,Maintenance
+VEH0046,Van,27,Maintenance
+VEH0047,Trailer,25,Unavailable
+VEH0048,Container,16,Available
+VEH0049,Container,43,Available
+VEH0050,Truck,22,Available
+VEH0051,Van,38,Unavailable
+VEH0052,Trailer,19,Available
+VEH0053,Truck,20,Maintenance
+VEH0054,Mini Truck,22,Maintenance
+VEH0055,Truck,19,Maintenance
+VEH0056,Van,27,Available
+VEH0057,Mini Truck,20,Maintenance
+VEH0058,Container,49,Unavailable
+VEH0059,Trailer,6,Maintenance
+VEH0060,Container,41,Maintenance
+VEH0061,Mini Truck,41,Available
+VEH0062,Van,39,Unavailable
+VEH0063,Mini Truck,36,Available
+VEH0064,Truck,8,Available
+VEH0065,Trailer,19,Available
+VEH0066,Trailer,35,Available
+VEH0067,Container,44,Available
+VEH0068,Mini Truck,26,Maintenance
+VEH0069,Mini Truck,25,Available
+VEH0070,Truck,14,Maintenance
+VEH0071,Mini Truck,12,Maintenance
+VEH0072,Container,9,Unavailable
+VEH0073,Van,42,Available
+VEH0074,Container,24,Unavailable
+VEH0075,Mini Truck,15,Maintenance
+VEH0076,Van,45,Unavailable
+VEH0077,Container,16,Maintenance
+VEH0078,Trailer,49,Maintenance
+VEH0079,Container,19,Maintenance
+VEH0080,Trailer,16,Unavailable
+VEH0081,Container,49,Unavailable
+VEH0082,Mini Truck,16,Maintenance
+VEH0083,Truck,49,Maintenance
+VEH0084,Van,41,Available
+VEH0085,Mini Truck,43,Unavailable
+VEH0086,Trailer,19,Maintenance
+VEH0087,Trailer,11,Unavailable
+VEH0088,Mini Truck,26,Maintenance
+VEH0089,Truck,20,Unavailable
+VEH0090,Container,15,Maintenance
+VEH0091,Truck,50,Maintenance
+VEH0092,Container,33,Available
+VEH0093,Container,18,Available
+VEH0094,Truck,27,Unavailable
+VEH0095,Truck,5,Available
+VEH0096,Van,33,Maintenance
+VEH0097,Van,15,Unavailable
+VEH0098,Van,29,Unavailable
+VEH0099,Trailer,29,Available
+VEH0100,Van,41,Maintenance
+VEH0101,Mini Truck,15,Unavailable
+VEH0102,Truck,7,Unavailable
+VEH0103,Truck,25,Unavailable
+VEH0104,Truck,9,Unavailable
+VEH0105,Mini Truck,29,Available
+VEH0106,Truck,40,Available
+VEH0107,Container,43,Maintenance
+VEH0108,Van,50,Available
+VEH0109,Van,46,Available
+VEH0110,Trailer,32,Available
+VEH0111,Truck,11,Unavailable
+VEH0112,Mini Truck,17,Unavailable
+VEH0113,Trailer,39,Unavailable
+VEH0114,Container,24,Available
+VEH0115,Truck,8,Unavailable
+VEH0116,Trailer,40,Unavailable
+VEH0117,Mini Truck,8,Unavailable
+VEH0118,Truck,32,Available
+VEH0119,Container,47,Maintenance
+VEH0120,Trailer,35,Available
+VEH0121,Truck,6,Available
+VEH0122,Mini Truck,45,Unavailable
+VEH0123,Truck,35,Available
+VEH0124,Container,30,Unavailable
+VEH0125,Van,47,Unavailable
+VEH0126,Truck,46,Maintenance
+VEH0127,Van,16,Unavailable
+VEH0128,Van,28,Available
+VEH0129,Van,7,Unavailable
+VEH0130,Van,34,Unavailable
+VEH0131,Mini Truck,22,Maintenance
+VEH0132,Truck,14,Maintenance
+VEH0133,Truck,10,Maintenance
+VEH0134,Container,39,Unavailable
+VEH0135,Trailer,19,Maintenance
+VEH0136,Truck,29,Maintenance
+VEH0137,Van,39,Maintenance
+VEH0138,Van,41,Available
+VEH0139,Van,24,Available
+VEH0140,Van,50,Available
+VEH0141,Trailer,41,Maintenance
+VEH0142,Trailer,48,Maintenance
+VEH0143,Mini Truck,12,Unavailable
+VEH0144,Mini Truck,15,Available
+VEH0145,Mini Truck,13,Available
+VEH0146,Van,10,Maintenance
+VEH0147,Van,17,Maintenance
+VEH0148,Mini Truck,43,Unavailable
+VEH0149,Container,9,Available
+VEH0150,Van,40,Unavailable
+VEH0151,Trailer,25,Unavailable
+VEH0152,Trailer,34,Available
+VEH0153,Trailer,42,Maintenance
+VEH0154,Van,12,Unavailable
+VEH0155,Mini Truck,14,Maintenance
+VEH0156,Trailer,42,Available
+VEH0157,Truck,41,Available
+VEH0158,Container,39,Unavailable
+VEH0159,Van,21,Unavailable
+VEH0160,Van,41,Maintenance
+VEH0161,Van,7,Available
+VEH0162,Container,30,Available
+VEH0163,Trailer,43,Maintenance
+VEH0164,Van,7,Unavailable
+VEH0165,Container,49,Available
+VEH0166,Truck,35,Unavailable
+VEH0167,Container,6,Unavailable
+VEH0168,Container,24,Unavailable
+VEH0169,Van,49,Maintenance
+VEH0170,Truck,19,Available
+VEH0171,Container,33,Unavailable
+VEH0172,Container,31,Maintenance
+VEH0173,Truck,17,Unavailable
+VEH0174,Mini Truck,31,Maintenance
+VEH0175,Van,38,Unavailable
+VEH0176,Truck,37,Available
+VEH0177,Truck,24,Maintenance
+VEH0178,Trailer,30,Available
+VEH0179,Trailer,41,Available
+VEH0180,Mini Truck,17,Available
+VEH0181,Truck,20,Available
+VEH0182,Van,8,Unavailable
+VEH0183,Mini Truck,22,Unavailable
+VEH0184,Van,37,Unavailable
+VEH0185,Truck,48,Available
+VEH0186,Mini Truck,28,Unavailable
+VEH0187,Trailer,33,Available
+VEH0188,Van,42,Maintenance
+VEH0189,Container,27,Available
+VEH0190,Container,49,Available
+VEH0191,Container,6,Unavailable
+VEH0192,Truck,15,Maintenance
+VEH0193,Mini Truck,19,Maintenance
+VEH0194,Mini Truck,48,Available
+VEH0195,Container,46,Unavailable
+VEH0196,Trailer,6,Maintenance
+VEH0197,Truck,35,Available
+VEH0198,Mini Truck,43,Available
+VEH0199,Mini Truck,21,Maintenance
+VEH0200,Container,50,Maintenance
+VEH0201,Container,32,Unavailable
+VEH0202,Container,34,Unavailable
+VEH0203,Mini Truck,34,Unavailable
+VEH0204,Trailer,44,Unavailable
+VEH0205,Trailer,11,Available
+VEH0206,Trailer,47,Unavailable
+VEH0207,Trailer,46,Maintenance
+VEH0208,Trailer,23,Unavailable
+VEH0209,Truck,35,Available
+VEH0210,Container,22,Maintenance
+VEH0211,Container,22,Unavailable
+VEH0212,Container,17,Available
+VEH0213,Trailer,20,Available
+VEH0214,Trailer,30,Maintenance
+VEH0215,Container,48,Available
+VEH0216,Truck,46,Unavailable
+VEH0217,Container,21,Unavailable
+VEH0218,Van,29,Maintenance
+VEH0219,Truck,42,Maintenance
+VEH0220,Trailer,17,Unavailable
+VEH0221,Mini Truck,48,Maintenance
+VEH0222,Van,47,Unavailable
+VEH0223,Trailer,24,Available
+VEH0224,Trailer,16,Unavailable
+VEH0225,Truck,35,Available
+VEH0226,Container,40,Available
+VEH0227,Container,46,Available
+VEH0228,Mini Truck,27,Available
+VEH0229,Container,31,Unavailable
+VEH0230,Container,21,Maintenance
+VEH0231,Container,34,Available
+VEH0232,Van,8,Maintenance
+VEH0233,Trailer,42,Maintenance
+VEH0234,Truck,35,Available
+VEH0235,Trailer,12,Maintenance
+VEH0236,Van,38,Unavailable
+VEH0237,Van,8,Available
+VEH0238,Mini Truck,17,Unavailable
+VEH0239,Van,41,Unavailable
+VEH0240,Mini Truck,25,Maintenance
+VEH0241,Mini Truck,10,Unavailable
+VEH0242,Container,45,Available
+VEH0243,Container,45,Available
+VEH0244,Truck,33,Unavailable
+VEH0245,Mini Truck,15,Maintenance
+VEH0246,Mini Truck,36,Available
+VEH0247,Mini Truck,44,Unavailable
+VEH0248,Van,30,Unavailable
+VEH0249,Van,29,Available
+VEH0250,Truck,39,Available
+VEH0251,Container,5,Unavailable
+VEH0252,Trailer,17,Available
+VEH0253,Truck,45,Maintenance
+VEH0254,Mini Truck,19,Maintenance
+VEH0255,Container,24,Available
+VEH0256,Truck,29,Maintenance
+VEH0257,Trailer,24,Available
+VEH0258,Truck,7,Unavailable
+VEH0259,Container,34,Maintenance
+VEH0260,Trailer,43,Maintenance
+VEH0261,Container,32,Maintenance
+VEH0262,Mini Truck,26,Unavailable
+VEH0263,Container,17,Available
+VEH0264,Van,6,Available
+VEH0265,Mini Truck,13,Available
+VEH0266,Truck,42,Maintenance
+VEH0267,Mini Truck,12,Unavailable
+VEH0268,Truck,29,Maintenance
+VEH0269,Container,39,Maintenance
+VEH0270,Truck,43,Available
+VEH0271,Truck,46,Available
+VEH0272,Truck,49,Available
+VEH0273,Van,33,Unavailable
+VEH0274,Truck,40,Unavailable
+VEH0275,Van,49,Available
+VEH0276,Mini Truck,49,Maintenance
+VEH0277,Truck,24,Unavailable
+VEH0278,Truck,47,Maintenance
+VEH0279,Container,44,Maintenance
+VEH0280,Mini Truck,31,Available
+VEH0281,Trailer,44,Available
+VEH0282,Container,12,Available
+VEH0283,Van,17,Maintenance
+VEH0284,Mini Truck,21,Maintenance
+VEH0285,Mini Truck,27,Maintenance
+VEH0286,Van,23,Available
+VEH0287,Truck,40,Unavailable
+VEH0288,Mini Truck,49,Unavailable
+VEH0289,Container,20,Available
+VEH0290,Truck,47,Available
+VEH0291,Truck,41,Maintenance
+VEH0292,Van,14,Available
+VEH0293,Trailer,9,Maintenance
+VEH0294,Truck,21,Maintenance
+VEH0295,Mini Truck,34,Unavailable
+VEH0296,Container,34,Available
+VEH0297,Truck,16,Available
+VEH0298,Container,28,Maintenance
+VEH0299,Container,32,Maintenance
+VEH0300,Truck,11,Available
+VEH0301,Truck,13,Maintenance
+VEH0302,Mini Truck,26,Unavailable
+VEH0303,Van,44,Unavailable
+VEH0304,Truck,28,Unavailable
+VEH0305,Mini Truck,12,Unavailable
+VEH0306,Van,34,Unavailable
+VEH0307,Van,49,Unavailable
+VEH0308,Van,46,Available
+VEH0309,Truck,13,Maintenance
+VEH0310,Truck,15,Available
+VEH0311,Van,42,Unavailable
+VEH0312,Trailer,48,Unavailable
+VEH0313,Mini Truck,44,Unavailable
+VEH0314,Container,44,Available
+VEH0315,Mini Truck,35,Unavailable
+VEH0316,Truck,31,Unavailable
+VEH0317,Truck,9,Unavailable
+VEH0318,Container,5,Maintenance
+VEH0319,Trailer,41,Maintenance
+VEH0320,Trailer,19,Maintenance
+VEH0321,Container,38,Maintenance
+VEH0322,Trailer,11,Unavailable
+VEH0323,Mini Truck,35,Unavailable
+VEH0324,Van,14,Maintenance
+VEH0325,Trailer,8,Available
+VEH0326,Mini Truck,37,Unavailable
+VEH0327,Van,15,Available
+VEH0328,Van,25,Available
+VEH0329,Container,22,Available
+VEH0330,Trailer,19,Maintenance
+VEH0331,Van,30,Available
+VEH0332,Truck,34,Unavailable
+VEH0333,Trailer,33,Available
+VEH0334,Van,33,Unavailable
+VEH0335,Truck,36,Maintenance
+VEH0336,Truck,11,Unavailable
+VEH0337,Van,7,Maintenance
+VEH0338,Trailer,5,Available
+VEH0339,Trailer,44,Maintenance
+VEH0340,Container,37,Maintenance
+VEH0341,Mini Truck,46,Maintenance
+VEH0342,Van,26,Unavailable
+VEH0343,Truck,19,Unavailable
+VEH0344,Container,40,Maintenance
+VEH0345,Trailer,35,Maintenance
+VEH0346,Container,50,Unavailable
+VEH0347,Truck,11,Maintenance
+VEH0348,Mini Truck,5,Unavailable
+VEH0349,Container,45,Unavailable
+VEH0350,Trailer,38,Unavailable
+VEH0351,Truck,7,Available
+VEH0352,Van,13,Maintenance
+VEH0353,Van,11,Unavailable
+VEH0354,Trailer,17,Available
+VEH0355,Truck,30,Available
+VEH0356,Van,17,Maintenance
+VEH0357,Container,11,Unavailable
+VEH0358,Truck,45,Maintenance
+VEH0359,Trailer,12,Unavailable
+VEH0360,Van,47,Maintenance
+VEH0361,Trailer,13,Unavailable
+VEH0362,Truck,38,Maintenance
+VEH0363,Truck,40,Unavailable
+VEH0364,Trailer,35,Maintenance
+VEH0365,Mini Truck,49,Maintenance
+VEH0366,Mini Truck,13,Available
+VEH0367,Van,47,Maintenance
+VEH0368,Trailer,25,Maintenance
+VEH0369,Van,31,Maintenance
+VEH0370,Mini Truck,22,Unavailable
+VEH0371,Container,23,Unavailable
+VEH0372,Mini Truck,13,Unavailable
+VEH0373,Trailer,49,Maintenance
+VEH0374,Trailer,24,Maintenance
+VEH0375,Trailer,25,Maintenance
+VEH0376,Trailer,45,Available
+VEH0377,Mini Truck,18,Maintenance
+VEH0378,Container,48,Unavailable
+VEH0379,Mini Truck,50,Maintenance
+VEH0380,Mini Truck,37,Maintenance
+VEH0381,Container,50,Available
+VEH0382,Container,40,Unavailable
+VEH0383,Trailer,41,Maintenance
+VEH0384,Van,48,Maintenance
+VEH0385,Trailer,23,Unavailable
+VEH0386,Truck,38,Available
+VEH0387,Truck,29,Available
+VEH0388,Truck,47,Available
+VEH0389,Mini Truck,22,Available
+VEH0390,Container,48,Unavailable
+VEH0391,Mini Truck,8,Maintenance
+VEH0392,Container,18,Maintenance
+VEH0393,Truck,27,Unavailable
+VEH0394,Truck,44,Maintenance
+VEH0395,Trailer,19,Maintenance
+VEH0396,Trailer,29,Available
+VEH0397,Trailer,49,Unavailable
+VEH0398,Truck,29,Unavailable
+VEH0399,Van,48,Unavailable
+VEH0400,Trailer,8,Available
+VEH0401,Container,17,Maintenance
+VEH0402,Van,19,Maintenance
+VEH0403,Container,42,Maintenance
+VEH0404,Trailer,17,Maintenance
+VEH0405,Mini Truck,23,Unavailable
+VEH0406,Mini Truck,48,Available
+VEH0407,Mini Truck,16,Maintenance
+VEH0408,Trailer,12,Unavailable
+VEH0409,Truck,32,Unavailable
+VEH0410,Trailer,21,Available
+VEH0411,Mini Truck,42,Unavailable
+VEH0412,Truck,26,Unavailable
+VEH0413,Mini Truck,7,Available
+VEH0414,Container,43,Available
+VEH0415,Trailer,47,Unavailable
+VEH0416,Van,41,Maintenance
+VEH0417,Container,9,Maintenance
+VEH0418,Container,38,Available
+VEH0419,Mini Truck,38,Available
+VEH0420,Trailer,15,Unavailable
+VEH0421,Trailer,39,Unavailable
+VEH0422,Truck,27,Available
+VEH0423,Mini Truck,47,Unavailable
+VEH0424,Container,28,Unavailable
+VEH0425,Mini Truck,44,Maintenance
+VEH0426,Van,40,Maintenance
+VEH0427,Truck,12,Maintenance
+VEH0428,Container,33,Available
+VEH0429,Trailer,44,Available
+VEH0430,Truck,48,Unavailable
+VEH0431,Van,12,Unavailable
+VEH0432,Container,39,Maintenance
+VEH0433,Container,6,Maintenance
+VEH0434,Container,37,Maintenance
+VEH0435,Van,36,Available
+VEH0436,Container,46,Available
+VEH0437,Container,37,Available
+VEH0438,Truck,15,Maintenance
+VEH0439,Trailer,5,Maintenance
+VEH0440,Truck,18,Maintenance
+VEH0441,Mini Truck,48,Unavailable
+VEH0442,Truck,18,Maintenance
+VEH0443,Van,46,Available
+VEH0444,Mini Truck,6,Unavailable
+VEH0445,Container,7,Available
+VEH0446,Truck,8,Available
+VEH0447,Container,40,Available
+VEH0448,Trailer,19,Unavailable
+VEH0449,Van,29,Unavailable
+VEH0450,Van,32,Unavailable
+VEH0451,Truck,29,Maintenance
+VEH0452,Truck,39,Available
+VEH0453,Trailer,9,Maintenance
+VEH0454,Trailer,7,Maintenance
+VEH0455,Truck,27,Maintenance
+VEH0456,Truck,23,Maintenance
+VEH0457,Container,43,Available
+VEH0458,Container,33,Unavailable
+VEH0459,Van,47,Available
+VEH0460,Van,15,Maintenance
+VEH0461,Mini Truck,13,Maintenance
+VEH0462,Van,39,Unavailable
+VEH0463,Mini Truck,24,Maintenance
+VEH0464,Container,5,Maintenance
+VEH0465,Trailer,14,Available
+VEH0466,Truck,5,Maintenance
+VEH0467,Trailer,30,Maintenance
+VEH0468,Trailer,10,Unavailable
+VEH0469,Mini Truck,27,Available
+VEH0470,Van,46,Maintenance
+VEH0471,Mini Truck,15,Available
+VEH0472,Mini Truck,44,Unavailable
+VEH0473,Mini Truck,12,Available
+VEH0474,Trailer,8,Maintenance
+VEH0475,Van,46,Maintenance
+VEH0476,Truck,23,Maintenance
+VEH0477,Truck,21,Available
+VEH0478,Mini Truck,42,Unavailable
+VEH0479,Container,27,Available
+VEH0480,Mini Truck,11,Unavailable
+VEH0481,Trailer,9,Available
+VEH0482,Container,36,Unavailable
+VEH0483,Container,44,Maintenance
+VEH0484,Container,49,Maintenance
+VEH0485,Mini Truck,41,Maintenance
+VEH0486,Container,25,Unavailable
+VEH0487,Mini Truck,5,Unavailable
+VEH0488,Mini Truck,19,Maintenance
+VEH0489,Van,22,Unavailable
+VEH0490,Mini Truck,48,Maintenance
+VEH0491,Container,35,Unavailable
+VEH0492,Van,27,Unavailable
+VEH0493,Van,40,Available
+VEH0494,Mini Truck,46,Maintenance
+VEH0495,Truck,22,Available
+VEH0496,Trailer,17,Unavailable
+VEH0497,Truck,9,Available
+VEH0498,Trailer,45,Available
+VEH0499,Trailer,42,Unavailable
+VEH0500,Trailer,18,Available
+VEH0501,Trailer,21,Maintenance
+VEH0502,Trailer,35,Maintenance
+VEH0503,Mini Truck,28,Unavailable
+VEH0504,Mini Truck,42,Maintenance
+VEH0505,Container,13,Unavailable
+VEH0506,Trailer,37,Available
+VEH0507,Van,28,Maintenance
+VEH0508,Truck,47,Available
+VEH0509,Trailer,48,Available
+VEH0510,Trailer,13,Unavailable
+VEH0511,Mini Truck,16,Maintenance
+VEH0512,Trailer,47,Available
+VEH0513,Van,27,Available
+VEH0514,Mini Truck,36,Available
+VEH0515,Truck,21,Unavailable
+VEH0516,Mini Truck,7,Maintenance
+VEH0517,Mini Truck,38,Unavailable
+VEH0518,Van,35,Unavailable
+VEH0519,Truck,7,Maintenance
+VEH0520,Container,11,Maintenance
+VEH0521,Trailer,45,Unavailable
+VEH0522,Container,42,Maintenance
+VEH0523,Trailer,16,Unavailable
+VEH0524,Van,28,Maintenance
+VEH0525,Truck,38,Unavailable
+VEH0526,Van,19,Maintenance
+VEH0527,Van,27,Unavailable
+VEH0528,Van,35,Maintenance
+VEH0529,Truck,37,Available
+VEH0530,Van,15,Available
+VEH0531,Truck,37,Maintenance
+VEH0532,Container,18,Available
+VEH0533,Mini Truck,15,Unavailable
+VEH0534,Trailer,50,Available
+VEH0535,Mini Truck,31,Unavailable
+VEH0536,Truck,35,Maintenance
+VEH0537,Van,35,Available
+VEH0538,Trailer,15,Maintenance
+VEH0539,Van,6,Available
+VEH0540,Truck,13,Maintenance
+VEH0541,Trailer,15,Available
+VEH0542,Trailer,7,Maintenance
+VEH0543,Mini Truck,8,Available
+VEH0544,Container,16,Maintenance
+VEH0545,Van,43,Maintenance
+VEH0546,Truck,47,Unavailable
+VEH0547,Truck,18,Unavailable
+VEH0548,Trailer,35,Unavailable
+VEH0549,Mini Truck,19,Unavailable
+VEH0550,Trailer,14,Maintenance
+VEH0551,Mini Truck,44,Maintenance
+VEH0552,Trailer,21,Available
+VEH0553,Container,34,Maintenance
+VEH0554,Trailer,9,Available
+VEH0555,Van,29,Available
+VEH0556,Truck,6,Available
+VEH0557,Trailer,37,Maintenance
+VEH0558,Van,14,Maintenance
+VEH0559,Truck,16,Unavailable
+VEH0560,Trailer,43,Available
+VEH0561,Trailer,37,Available
+VEH0562,Truck,35,Maintenance
+VEH0563,Mini Truck,43,Maintenance
+VEH0564,Truck,48,Maintenance
+VEH0565,Van,38,Unavailable
+VEH0566,Container,7,Maintenance
+VEH0567,Trailer,32,Available
+VEH0568,Van,29,Unavailable
+VEH0569,Trailer,49,Maintenance
+VEH0570,Truck,32,Available
+VEH0571,Container,35,Available
+VEH0572,Truck,23,Maintenance
+VEH0573,Trailer,31,Unavailable
+VEH0574,Mini Truck,5,Maintenance
+VEH0575,Truck,41,Maintenance
+VEH0576,Truck,38,Available
+VEH0577,Van,46,Available
+VEH0578,Container,31,Unavailable
+VEH0579,Truck,14,Unavailable
+VEH0580,Trailer,21,Unavailable
+VEH0581,Trailer,32,Maintenance
+VEH0582,Container,44,Unavailable
+VEH0583,Van,18,Unavailable
+VEH0584,Trailer,40,Unavailable
+VEH0585,Mini Truck,28,Maintenance
+VEH0586,Trailer,35,Unavailable
+VEH0587,Container,41,Unavailable
+VEH0588,Van,13,Maintenance
+VEH0589,Truck,19,Unavailable
+VEH0590,Mini Truck,11,Available
+VEH0591,Trailer,30,Unavailable
+VEH0592,Trailer,44,Maintenance
+VEH0593,Truck,15,Unavailable
+VEH0594,Truck,10,Available
+VEH0595,Van,43,Unavailable
+VEH0596,Truck,9,Unavailable
+VEH0597,Mini Truck,28,Available
+VEH0598,Trailer,7,Maintenance
+VEH0599,Van,30,Maintenance
+VEH0600,Trailer,23,Maintenance
+VEH0601,Trailer,8,Available
+VEH0602,Van,33,Available
+VEH0603,Mini Truck,47,Maintenance
+VEH0604,Container,17,Available
+VEH0605,Trailer,37,Maintenance
+VEH0606,Mini Truck,44,Available
+VEH0607,Truck,28,Available
+VEH0608,Truck,15,Available
+VEH0609,Container,30,Unavailable
+VEH0610,Van,30,Maintenance
+VEH0611,Mini Truck,38,Available
+VEH0612,Truck,10,Maintenance
+VEH0613,Container,40,Maintenance
+VEH0614,Container,27,Unavailable
+VEH0615,Mini Truck,43,Available
+VEH0616,Van,30,Maintenance
+VEH0617,Truck,21,Available
+VEH0618,Van,37,Available
+VEH0619,Trailer,9,Maintenance
+VEH0620,Container,26,Available
+VEH0621,Trailer,21,Maintenance
+VEH0622,Trailer,21,Maintenance
+VEH0623,Van,29,Maintenance
+VEH0624,Van,20,Unavailable
+VEH0625,Van,48,Unavailable
+VEH0626,Trailer,6,Unavailable
+VEH0627,Truck,21,Available
+VEH0628,Van,45,Available
+VEH0629,Mini Truck,25,Unavailable
+VEH0630,Container,38,Maintenance
+VEH0631,Truck,49,Unavailable
+VEH0632,Mini Truck,23,Available
+VEH0633,Van,48,Maintenance
+VEH0634,Container,9,Maintenance
+VEH0635,Mini Truck,35,Unavailable
+VEH0636,Container,18,Maintenance
+VEH0637,Container,16,Maintenance
+VEH0638,Mini Truck,36,Maintenance
+VEH0639,Mini Truck,20,Maintenance
+VEH0640,Mini Truck,21,Available
+VEH0641,Mini Truck,17,Available
+VEH0642,Trailer,27,Available
+VEH0643,Truck,12,Available
+VEH0644,Van,44,Available
+VEH0645,Trailer,7,Unavailable
+VEH0646,Container,44,Unavailable
+VEH0647,Van,41,Unavailable
+VEH0648,Van,16,Maintenance
+VEH0649,Container,30,Available
+VEH0650,Trailer,13,Available
+VEH0651,Trailer,32,Unavailable
+VEH0652,Trailer,7,Maintenance
+VEH0653,Container,30,Maintenance
+VEH0654,Mini Truck,34,Available
+VEH0655,Trailer,34,Unavailable
+VEH0656,Truck,5,Maintenance
+VEH0657,Mini Truck,29,Maintenance
+VEH0658,Truck,25,Unavailable
+VEH0659,Trailer,21,Available
+VEH0660,Trailer,21,Available
+VEH0661,Container,35,Maintenance
+VEH0662,Container,28,Available
+VEH0663,Van,32,Available
+VEH0664,Van,49,Unavailable
+VEH0665,Container,30,Unavailable
+VEH0666,Van,16,Maintenance
+VEH0667,Mini Truck,41,Maintenance
+VEH0668,Mini Truck,11,Maintenance
+VEH0669,Container,20,Maintenance
+VEH0670,Van,29,Available
+VEH0671,Mini Truck,14,Unavailable
+VEH0672,Truck,16,Unavailable
+VEH0673,Van,13,Maintenance
+VEH0674,Trailer,39,Maintenance
+VEH0675,Container,36,Unavailable
+VEH0676,Container,40,Maintenance
+VEH0677,Truck,30,Available
+VEH0678,Mini Truck,8,Available
+VEH0679,Container,35,Maintenance
+VEH0680,Truck,33,Maintenance
+VEH0681,Container,21,Unavailable
+VEH0682,Container,40,Maintenance
+VEH0683,Container,27,Available
+VEH0684,Van,12,Unavailable
+VEH0685,Trailer,17,Maintenance
+VEH0686,Trailer,46,Maintenance
+VEH0687,Trailer,16,Unavailable
+VEH0688,Container,25,Maintenance
+VEH0689,Trailer,36,Maintenance
+VEH0690,Van,10,Unavailable
+VEH0691,Trailer,23,Unavailable
+VEH0692,Mini Truck,15,Maintenance
+VEH0693,Container,31,Maintenance
+VEH0694,Trailer,41,Unavailable
+VEH0695,Truck,10,Available
+VEH0696,Container,19,Unavailable
+VEH0697,Container,46,Unavailable
+VEH0698,Container,43,Maintenance
+VEH0699,Van,22,Unavailable
+VEH0700,Container,42,Maintenance
+VEH0701,Van,31,Available
+VEH0702,Mini Truck,6,Available
+VEH0703,Mini Truck,47,Unavailable
+VEH0704,Truck,18,Available
+VEH0705,Van,11,Available
+VEH0706,Truck,35,Maintenance
+VEH0707,Truck,6,Unavailable
+VEH0708,Trailer,10,Available
+VEH0709,Container,44,Available
+VEH0710,Truck,46,Unavailable
+VEH0711,Container,19,Available
+VEH0712,Container,33,Maintenance
+VEH0713,Mini Truck,13,Maintenance
+VEH0714,Mini Truck,6,Available
+VEH0715,Container,25,Unavailable
+VEH0716,Van,39,Unavailable
+VEH0717,Trailer,33,Available
+VEH0718,Trailer,16,Maintenance
+VEH0719,Trailer,34,Maintenance
+VEH0720,Trailer,32,Maintenance
+VEH0721,Trailer,24,Unavailable
+VEH0722,Van,39,Available
+VEH0723,Truck,33,Unavailable
+VEH0724,Container,31,Unavailable
+VEH0725,Mini Truck,24,Available
+VEH0726,Truck,38,Available
+VEH0727,Container,23,Unavailable
+VEH0728,Trailer,5,Maintenance
+VEH0729,Van,35,Unavailable
+VEH0730,Truck,32,Unavailable
+VEH0731,Trailer,19,Available
+VEH0732,Trailer,28,Available
+VEH0733,Van,40,Unavailable
+VEH0734,Van,20,Available
+VEH0735,Van,29,Available
+VEH0736,Container,10,Unavailable
+VEH0737,Mini Truck,38,Maintenance
+VEH0738,Container,23,Maintenance
+VEH0739,Trailer,22,Unavailable
+VEH0740,Mini Truck,9,Available
+VEH0741,Mini Truck,23,Available
+VEH0742,Van,44,Unavailable
+VEH0743,Container,49,Maintenance
+VEH0744,Van,17,Unavailable
+VEH0745,Truck,14,Available
+VEH0746,Trailer,6,Available
+VEH0747,Truck,23,Unavailable
+VEH0748,Mini Truck,50,Unavailable
+VEH0749,Truck,19,Available
+VEH0750,Mini Truck,5,Unavailable
+VEH0751,Mini Truck,26,Unavailable
+VEH0752,Container,36,Unavailable
+VEH0753,Van,49,Available
+VEH0754,Container,10,Available
+VEH0755,Truck,22,Unavailable
+VEH0756,Truck,39,Unavailable
+VEH0757,Mini Truck,17,Unavailable
+VEH0758,Van,5,Available
+VEH0759,Mini Truck,29,Unavailable
+VEH0760,Mini Truck,7,Available
+VEH0761,Van,11,Maintenance
+VEH0762,Mini Truck,35,Unavailable
+VEH0763,Container,25,Available
+VEH0764,Truck,40,Maintenance
+VEH0765,Truck,21,Unavailable
+VEH0766,Container,17,Unavailable
+VEH0767,Truck,47,Available
+VEH0768,Truck,20,Maintenance
+VEH0769,Van,25,Available
+VEH0770,Mini Truck,22,Maintenance
+VEH0771,Truck,30,Available
+VEH0772,Truck,7,Maintenance
+VEH0773,Van,49,Maintenance
+VEH0774,Mini Truck,28,Available
+VEH0775,Mini Truck,15,Unavailable
+VEH0776,Truck,48,Maintenance
+VEH0777,Container,45,Available
+VEH0778,Truck,27,Maintenance
+VEH0779,Mini Truck,49,Maintenance
+VEH0780,Truck,13,Unavailable
+VEH0781,Mini Truck,25,Maintenance
+VEH0782,Container,33,Maintenance
+VEH0783,Mini Truck,6,Maintenance
+VEH0784,Van,27,Maintenance
+VEH0785,Mini Truck,21,Available
+VEH0786,Van,50,Unavailable
+VEH0787,Trailer,23,Maintenance
+VEH0788,Van,17,Maintenance
+VEH0789,Mini Truck,39,Unavailable
+VEH0790,Container,34,Unavailable
+VEH0791,Trailer,40,Available
+VEH0792,Truck,38,Available
+VEH0793,Van,23,Unavailable
+VEH0794,Trailer,28,Unavailable
+VEH0795,Truck,45,Maintenance
+VEH0796,Van,16,Available
+VEH0797,Trailer,28,Maintenance
+VEH0798,Mini Truck,25,Maintenance
+VEH0799,Truck,47,Maintenance
+VEH0800,Van,17,Maintenance
+VEH0801,Van,40,Available
+VEH0802,Trailer,23,Unavailable
+VEH0803,Van,46,Unavailable
+VEH0804,Truck,11,Maintenance
+VEH0805,Truck,7,Available
+VEH0806,Mini Truck,7,Available
+VEH0807,Truck,36,Available
+VEH0808,Truck,7,Maintenance
+VEH0809,Van,47,Unavailable
+VEH0810,Trailer,44,Maintenance
+VEH0811,Trailer,21,Available
+VEH0812,Container,19,Maintenance
+VEH0813,Truck,5,Available
+VEH0814,Van,10,Unavailable
+VEH0815,Truck,28,Maintenance
+VEH0816,Van,28,Maintenance
+VEH0817,Truck,44,Unavailable
+VEH0818,Trailer,7,Maintenance
+VEH0819,Truck,24,Available
+VEH0820,Mini Truck,38,Available
+VEH0821,Truck,19,Maintenance
+VEH0822,Van,17,Available
+VEH0823,Trailer,47,Available
+VEH0824,Trailer,45,Available
+VEH0825,Trailer,40,Unavailable
+VEH0826,Truck,45,Maintenance
+VEH0827,Container,48,Unavailable
+VEH0828,Van,11,Available
+VEH0829,Mini Truck,40,Unavailable
+VEH0830,Trailer,26,Maintenance
+VEH0831,Mini Truck,39,Maintenance
+VEH0832,Van,27,Unavailable
+VEH0833,Trailer,25,Unavailable
+VEH0834,Van,45,Unavailable
+VEH0835,Container,43,Available
+VEH0836,Trailer,39,Available
+VEH0837,Van,40,Maintenance
+VEH0838,Container,28,Unavailable
+VEH0839,Van,30,Available
+VEH0840,Truck,23,Maintenance
+VEH0841,Truck,38,Available
+VEH0842,Container,5,Unavailable
+VEH0843,Mini Truck,18,Unavailable
+VEH0844,Truck,49,Unavailable
+VEH0845,Trailer,37,Maintenance
+VEH0846,Trailer,41,Available
+VEH0847,Truck,7,Unavailable
+VEH0848,Container,14,Available
+VEH0849,Container,28,Maintenance
+VEH0850,Mini Truck,19,Unavailable
+VEH0851,Container,10,Maintenance
+VEH0852,Van,41,Available
+VEH0853,Truck,25,Unavailable
+VEH0854,Mini Truck,36,Maintenance
+VEH0855,Trailer,11,Maintenance
+VEH0856,Container,7,Maintenance
+VEH0857,Trailer,29,Available
+VEH0858,Truck,26,Unavailable
+VEH0859,Van,31,Available
+VEH0860,Mini Truck,46,Maintenance
+VEH0861,Truck,45,Maintenance
+VEH0862,Van,8,Unavailable
+VEH0863,Trailer,7,Unavailable
+VEH0864,Trailer,41,Available
+VEH0865,Container,37,Maintenance
+VEH0866,Mini Truck,14,Available
+VEH0867,Van,33,Maintenance
+VEH0868,Trailer,37,Available
+VEH0869,Mini Truck,32,Unavailable
+VEH0870,Van,14,Available
+VEH0871,Container,10,Unavailable
+VEH0872,Trailer,8,Maintenance
+VEH0873,Van,21,Available
+VEH0874,Van,37,Unavailable
+VEH0875,Mini Truck,13,Unavailable
+VEH0876,Trailer,17,Unavailable
+VEH0877,Van,46,Maintenance
+VEH0878,Mini Truck,40,Maintenance
+VEH0879,Trailer,20,Available
+VEH0880,Truck,22,Unavailable
+VEH0881,Container,48,Maintenance
+VEH0882,Truck,12,Maintenance
+VEH0883,Van,32,Unavailable
+VEH0884,Container,17,Unavailable
+VEH0885,Container,43,Maintenance
+VEH0886,Truck,24,Available
+VEH0887,Container,44,Unavailable
+VEH0888,Trailer,14,Unavailable
+VEH0889,Truck,19,Available
+VEH0890,Container,14,Maintenance
+VEH0891,Truck,12,Maintenance
+VEH0892,Truck,20,Maintenance
+VEH0893,Mini Truck,23,Available
+VEH0894,Container,49,Available
+VEH0895,Container,33,Unavailable
+VEH0896,Truck,26,Available
+VEH0897,Trailer,18,Available
+VEH0898,Trailer,38,Unavailable
+VEH0899,Trailer,35,Maintenance
+VEH0900,Mini Truck,49,Maintenance
+VEH0901,Truck,29,Maintenance
+VEH0902,Trailer,7,Unavailable
+VEH0903,Mini Truck,8,Unavailable
+VEH0904,Mini Truck,49,Maintenance
+VEH0905,Container,8,Unavailable
+VEH0906,Truck,9,Unavailable
+VEH0907,Container,47,Maintenance
+VEH0908,Container,11,Available
+VEH0909,Container,46,Unavailable
+VEH0910,Mini Truck,29,Maintenance
+VEH0911,Truck,25,Unavailable
+VEH0912,Trailer,39,Available
+VEH0913,Mini Truck,17,Maintenance
+VEH0914,Van,40,Maintenance
+VEH0915,Truck,7,Available
+VEH0916,Trailer,24,Unavailable
+VEH0917,Van,30,Maintenance
+VEH0918,Mini Truck,6,Unavailable
+VEH0919,Container,27,Maintenance
+VEH0920,Container,20,Maintenance
+VEH0921,Container,8,Maintenance
+VEH0922,Container,29,Available
+VEH0923,Trailer,22,Available
+VEH0924,Mini Truck,26,Unavailable
+VEH0925,Mini Truck,10,Maintenance
+VEH0926,Van,38,Maintenance
+VEH0927,Trailer,45,Maintenance
+VEH0928,Mini Truck,31,Available
+VEH0929,Trailer,14,Unavailable
+VEH0930,Container,43,Unavailable
+VEH0931,Van,39,Available
+VEH0932,Mini Truck,46,Available
+VEH0933,Trailer,39,Maintenance
+VEH0934,Mini Truck,13,Unavailable
+VEH0935,Trailer,13,Unavailable
+VEH0936,Mini Truck,46,Maintenance
+VEH0937,Mini Truck,25,Available
+VEH0938,Trailer,39,Maintenance
+VEH0939,Truck,16,Unavailable
+VEH0940,Mini Truck,6,Unavailable
+VEH0941,Van,31,Unavailable
+VEH0942,Van,45,Maintenance
+VEH0943,Container,14,Available
+VEH0944,Truck,13,Available
+VEH0945,Truck,44,Maintenance
+VEH0946,Container,43,Maintenance
+VEH0947,Trailer,19,Maintenance
+VEH0948,Mini Truck,19,Maintenance
+VEH0949,Truck,27,Available
+VEH0950,Van,13,Maintenance
+VEH0951,Trailer,35,Maintenance
+VEH0952,Container,16,Unavailable
+VEH0953,Van,35,Available
+VEH0954,Mini Truck,17,Available
+VEH0955,Truck,31,Available
+VEH0956,Container,31,Available
+VEH0957,Mini Truck,18,Available
+VEH0958,Mini Truck,33,Maintenance
+VEH0959,Van,49,Unavailable
+VEH0960,Van,20,Unavailable
+VEH0961,Van,7,Maintenance
+VEH0962,Van,25,Unavailable
+VEH0963,Trailer,41,Maintenance
+VEH0964,Trailer,38,Maintenance
+VEH0965,Truck,38,Available
+VEH0966,Van,34,Available
+VEH0967,Mini Truck,38,Maintenance
+VEH0968,Van,7,Maintenance
+VEH0969,Van,38,Maintenance
+VEH0970,Truck,17,Unavailable
+VEH0971,Van,30,Unavailable
+VEH0972,Container,34,Available
+VEH0973,Van,23,Maintenance
+VEH0974,Truck,49,Maintenance
+VEH0975,Mini Truck,34,Maintenance
+VEH0976,Van,10,Maintenance
+VEH0977,Trailer,12,Available
+VEH0978,Trailer,49,Maintenance
+VEH0979,Mini Truck,30,Unavailable
+VEH0980,Container,33,Available
+VEH0981,Mini Truck,34,Maintenance
+VEH0982,Mini Truck,34,Available
+VEH0983,Container,25,Maintenance
+VEH0984,Mini Truck,50,Maintenance
+VEH0985,Truck,10,Available
+VEH0986,Van,45,Unavailable
+VEH0987,Truck,38,Maintenance
+VEH0988,Van,37,Maintenance
+VEH0989,Mini Truck,29,Maintenance
+VEH0990,Van,7,Available
+VEH0991,Container,41,Maintenance
+VEH0992,Mini Truck,15,Available
+VEH0993,Mini Truck,50,Available
+VEH0994,Van,24,Unavailable
+VEH0995,Van,23,Maintenance
+VEH0996,Mini Truck,12,Available
+VEH0997,Mini Truck,5,Maintenance
+VEH0998,Container,5,Unavailable
+VEH0999,Van,36,Maintenance
+VEH1000,Truck,43,Unavailable
